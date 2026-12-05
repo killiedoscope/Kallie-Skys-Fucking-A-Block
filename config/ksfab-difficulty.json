@@ -1,0 +1,96 @@
+{
+  "excludedMobs": [
+    "minecraft:warden",
+    "minecraft:elder_guardian",
+    "minecraft:ravager",
+    "draconicevolution:draconic_guardian",
+    "draconicevolution:guardian_wither"
+  ],
+  "armoredMobs": [
+    "minecraft:zombie",
+    "minecraft:husk",
+    "minecraft:drowned",
+    "minecraft:zombie_villager",
+    "minecraft:skeleton",
+    "minecraft:stray",
+    "minecraft:bogged",
+    "minecraft:wither_skeleton",
+    "minecraft:piglin",
+    "minecraft:piglin_brute",
+    "minecraft:zombified_piglin"
+  ],
+  "weaponMobs": [
+    "minecraft:zombie",
+    "minecraft:husk",
+    "minecraft:zombie_villager",
+    "minecraft:wither_skeleton",
+    "minecraft:zombified_piglin"
+  ],
+  "tiers": {
+    "nightmare": {
+      "health": 4,
+      "damage": 4,
+      "speed": 1.35,
+      "detection": 1.6,
+      "gearDropChance": 0.01,
+      "armorMaterials": [
+        "iron",
+        "diamond"
+      ],
+      "weapons": [],
+      "armorEnchantments": [],
+      "weaponEnchantments": [],
+      "enchantmentLevels": [
+        0,
+        0
+      ]
+    },
+    "apocalypse": {
+      "health": 6,
+      "damage": 6,
+      "speed": 1.55,
+      "detection": 1.85,
+      "gearDropChance": 0.01,
+      "armorMaterials": [
+        "diamond",
+        "netherite"
+      ],
+      "weapons": [],
+      "armorEnchantments": [
+        "minecraft:protection",
+        "minecraft:unbreaking"
+      ],
+      "weaponEnchantments": [
+        "minecraft:sharpness",
+        "minecraft:unbreaking"
+      ],
+      "enchantmentLevels": [
+        3,
+        4
+      ]
+    },
+    "impossible": {
+      "health": 8,
+      "damage": 8,
+      "speed": 1.75,
+      "detection": 2,
+      "gearDropChance": 0.01,
+      "armorMaterials": [
+        "netherite"
+      ],
+      "weapons": [],
+      "armorEnchantments": [
+        "minecraft:protection",
+        "minecraft:unbreaking"
+      ],
+      "weaponEnchantments": [
+        "minecraft:sharpness",
+        "minecraft:unbreaking"
+      ],
+      "enchantmentLevels": [
+        5,
+        7
+      ]
+    }
+  }
+}

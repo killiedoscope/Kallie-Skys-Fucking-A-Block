@@ -1,0 +1,13 @@
+name = "Mama's Happy Hallows"
+filename = "happyhallows-1.21.1-5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a0fd6ead587ae4a32ba40382bf0327847d59dff7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9834697
+project-id = 1334974

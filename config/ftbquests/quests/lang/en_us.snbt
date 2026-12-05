@@ -1,0 +1,549 @@
+{
+	chapter.12C7EF1EC898BBCC.title: "Welcome to KSFAB"
+	chapter.3BCFE86CD1850FE8.title: "The Aftermath"
+	chapter_group.53FBA8FDE6BD57C0.title: "The Remnants of Humanity"
+	chapter_group.5882785101E490D6.title: "Introduction"
+	quest.16A7172125CAA761.quest_desc: [
+		"The remnants of the old world are all you have left. Before attempting to rebuild civilisation, you must establish a renewable supply of &bbasic materials&r."
+		""
+		"Harvest your tree and collect its saplings. Be careful not to lose them to the void. Without renewable wood, your survival may become &cimpossible&r."
+		""
+		"Wood will provide your &bfirst tools, shelter and the components necessary to begin sieving&r."
+	]
+	quest.16A7172125CAA761.quest_subtitle: "Everything has a purpose."
+	quest.16A7172125CAA761.title: "Salvaging the Remnants"
+	quest.2A567C5FE7B53827.quest_desc: [
+		"&5&lWelcome to KSFAB!&r&r"
+		""
+		"A catastrophic nuclear reaction tore the world apart, leaving nothing but shattered remnants of a once-thriving civilisation."
+		""
+		"Against all odds, you survived."
+		""
+		"The radiation has mutated the creatures that once inhabited this world, making them significantly stronger, faster and more resilient. Even an ordinary zombie can kill an unprotected survivor in a single strike."
+		""
+		"As civilisation is rebuilt, the world may become increasingly hostile."
+		""
+		"Your immediate priorities are simple:"
+		""
+		"- Establish a renewable source of wood and stone."
+		"- Begin sieving for essential resources."
+		"- Secure your island before nightfall."
+		"- Obtain iron armour as soon as possible."
+		""
+		"Do not underestimate the darkness. Do not assume you are safe. Every resource matters, and every mistake could cost you your life."
+		""
+		"&e&lThe world ended. Your story didn't.&r&r"
+		""
+		"Good luck, survivor."
+	]
+	quest.2A567C5FE7B53827.quest_subtitle: "This world... Its not yours to control anymore."
+	quest.2A567C5FE7B53827.title: "Welcome."
+	quest.48DA0CA9DA1EA318.quest_desc: [
+		"Before civilisation fell, humanity relied on machinery to accomplish even the simplest of tasks. Those luxuries are long gone."
+		""
+		"Begin by converting your logs into wooden planks. Use four planks to create a &bcrafting table&r, unlocking more advanced crafting recipes."
+		""
+		"Craft a &bwooden axe&r to harvest trees more efficiently and a &bwooden pickaxe&r to salvage stone from your surroundings."
+		""
+		"These tools are primitive, but they will serve as the &efoundation for everything you build&r from here."
+		""
+		"Technology was once humanity's greatest achievement."
+		""
+		"It was also its &4downfall.&r"
+	]
+	quest.48DA0CA9DA1EA318.quest_subtitle: "Rebuilding begins with the simp;lest of tools."
+	quest.48DA0CA9DA1EA318.title: "Tools of Survival"
+	task.4A24FE5A447F78C9.title: "I Understand."
+	quest.3EFB8F7EE74417AF.quest_desc: [
+		"With conventional mining no longer possible, you must find alternative methods of obtaining resources."
+		""
+		"Begin by crafting a &bwooden crook&r using four sticks. Put two side by side at the top of the grid and stack the other two beneath the right-hand stick. Breaking leaves with a crook allows you to obtain &bsilkworms&r."
+		""
+		"Right-click a leaf block with a &bsilkworm&r to infest it. Over time, the infestation will spread to neighbouring leaves, gradually turning them white. Let it spread while you prepare for nightfall."
+		""
+		"Once the leaves are fully infested, harvest them with your crook to obtain &bstring&r."
+		""
+		"&cEnsure you have collected enough saplings&r before infesting your tree, as infested leaves are intended for string production."
+		""
+		"String may seem insignificant, but it is the &efirst step towards extracting valuable resources&r from seemingly worthless materials."
+		""
+		"&5Even in death, nature provides.&r"
+	]
+	quest.3EFB8F7EE74417AF.quest_subtitle: "Even the smallest creatures have their uses."
+	quest.3EFB8F7EE74417AF.title: "A Silken Beginning"
+	quest.386D7CB4003DA95F.quest_desc: [
+		"A pickaxe can pull a few useful blocks from the ruins. Every block you take from a walkway leaves a hole, and there is nothing beneath it to catch you."
+		""
+		"Build an &bOak Barrel&r. Put three oak planks down each side of the crafting grid and an oak slab between the bottom two. Let the quest register the barrel before placing it under a roof, where rain cannot fill it with water."
+		""
+		"Right-click the barrel with spare leaves or saplings until it is full. Keep enough saplings to plant the next tree. Wait for the compost to turn into &bdirt&r, then right-click with an empty hand to collect it."
+		""
+		"Feed the dirt into an &bOak Sieve fitted with a String Mesh&r and keep right-clicking until the dirt is gone. Follow &eA Silken Beginning&r into &eThrough the Mesh&r to make the sieve. You can start composting while the leaves infest."
+		""
+		"Keep &bfour Stone Pebbles&r long enough for the task to register, then craft them in a two-by-two square for one &bcobblestone&r. Sieve another batch if the first comes up short."
+		""
+		"You now have a &erenewable supply of stone&r. Put the first eight cobblestone towards a furnace if you still need one. Set aside the next batch for gravel."
+	]
+	quest.386D7CB4003DA95F.quest_subtitle: "Sooner or later, the ruins will run out."
+	quest.386D7CB4003DA95F.title: "Stone Cold"
+	quest.3E79FBB06158793E.quest_desc: [
+		"&cStart this before dusk.&r The dark corridor can wait. A single hit from a zombie can kill an unarmoured survivor. Retreat to the open work area if you see or hear movement inside."
+		""
+		"Use cobblestone you can safely salvage, or follow &eStone Cold&r for a renewable supply. Place eight cobblestone around the empty centre of the crafting grid for a &bfurnace&r. Leave the blocks supporting your route alone."
+		""
+		"Smelt a &blog&r in the upper furnace slot using spare planks as fuel below. Collect the &bcharcoal&r first so the quest can register it. Put one charcoal above one stick in the crafting grid for four &btorches&r."
+		""
+		"Light the work area and the route to your shelter first. Put a &broof and solid walls&r around a small space near your workbench. Close off any openings before nightfall and keep a clear route back inside."
+		""
+		"Work from the lit end when you return to the corridor. Place each new torch from ground you can already see and back away if anything is there. Leave the far end sealed if you still need more light."
+		""
+		"&4Something may already be waiting at the end of the passage.&r"
+	]
+	quest.3E79FBB06158793E.quest_subtitle: "The corridor can wait until morning."
+	quest.3E79FBB06158793E.title: "Fear the Dark"
+	task.3C592F4F3AB8E830.title: "Shelter closed and route lit"
+	quest.35F673856E8C39B8.quest_desc: [
+		"Make an &bOak Sieve&r with oak planks in both outer slots of the top two rows, an oak slab in the middle, and sticks in the two bottom corners."
+		""
+		"Fill all nine crafting slots with string to make a &bString Mesh&r. Let both items register before placing the sieve. Set it down somewhere lit with solid floor around it, then right-click the sieve with the mesh to fit it."
+		""
+		"For a first test, feed it dirt from your barrel. Right-click with the dirt to load one block, then keep right-clicking until the batch finishes. Pick up the drops. &bStone Pebbles&r go towards Stone Cold."
+		""
+		"For iron, switch to &bgravel&r. To make a &bWooden Hammer&r, put a plank in the top middle, a stick in the centre and a plank to its right. Put the second stick in the bottom left. Place cobblestone on the ground and break it with that hammer to turn it into gravel."
+		""
+		"Feed the gravel through the String Mesh and save both &bFlint&r and &bIron Ore Chunks&r. A batch can come up empty. Make more gravel and keep working the sieve."
+		""
+		"&eOnce the first batch is through, you have a way to find ore without digging beneath the island.&r"
+	]
+	quest.35F673856E8C39B8.quest_subtitle: "The first useful things are small enough to miss."
+	quest.35F673856E8C39B8.title: "Through the Mesh"
+	task.3A5E7E09B3D2C63D.title: "Run a batch through the sieve"
+	quest.39B1AF75A151BD9A.quest_desc: [
+		"Work from the lit side of the ruins. The sieve can keep you busy until dawn. It cannot keep a zombie out of an open doorway."
+		""
+		"Keep sieving &bgravel&r for &bIron Ore Chunks&r. The String Mesh already works. If you have four flint and five spare string, make a &bFlint Mesh&r for a better chance at iron. Put flint in the four edge-middle slots and string in the corners and centre."
+		""
+		"Save &bfour chunks&r for the quest to register. Put them in a two-by-two square to make &bIron Ore&r, then smelt that block in a furnace for one iron ingot. Repeat the gravel, sieve and smelt cycle."
+		""
+		"Make and equip a &bchestplate&r first. It takes eight ingots with the top middle slot empty. Finish the set with a helmet, leggings and boots. The full set costs &e24 ingots&r."
+		""
+		"&cKeep the corridor lit even after you have armour.&r The ruins have already taken enough from you."
+	]
+	quest.39B1AF75A151BD9A.quest_subtitle: "Put something solid between you and the next blow."
+	quest.39B1AF75A151BD9A.title: "Iron Before Nightfall"
+
+	quest.31EFCB81D0404767.title: "Fire in the Ruins"
+	quest.31EFCB81D0404767.quest_subtitle: "Heat is a tool."
+	quest.31EFCB81D0404767.quest_desc: [
+		"Arrange eight cobblestone around an empty centre to craft a &bfurnace&r. Place it on a stable floor."
+		"Put material in the upper slot and fuel in the lower slot. Logs can become charcoal; planks can fuel the first batch. Keep fuel separate from building stock."
+	]
+
+	quest.36955A5FF47E485D.title: "Between You and Death"
+	quest.36955A5FF47E485D.quest_subtitle: "Never meet a blow unprepared."
+	quest.36955A5FF47E485D.quest_desc: [
+		"Craft a &bshield&r with six planks and one iron ingot. Equip it in your offhand and hold use before an enemy strikes."
+		"A shield does not make you invulnerable. Back away from multiple enemies and watch for attacks that disable it."
+	]
+
+	quest.3AC84D0AB5A04DC5.title: "A Fighting Chance"
+	quest.3AC84D0AB5A04DC5.quest_subtitle: "Do not mistake steel for safety."
+	quest.3AC84D0AB5A04DC5.quest_desc: [
+		"Place two iron ingots above a stick to craft an iron sword. Wait for the attack cooldown between swings for full damage."
+		"Fight from a lit, enclosed position. Do not chase enemies across the broken walkway."
+	]
+
+	quest.343BC84102B249F9.title: "Ground Beneath Your Feet"
+	quest.343BC84102B249F9.quest_subtitle: "The void never misses."
+	quest.343BC84102B249F9.quest_desc: [
+		"Three planks in a horizontal row make six slabs. Use bottom-half slabs for expansion where you do not want normal hostile spawns."
+		"Crouch while placing blocks at the edge. Keep a solid working floor for machines and a protected path back to shelter."
+	]
+
+	quest.33F23525845B47EF.title: "A Place to Hide"
+	quest.33F23525845B47EF.quest_subtitle: "Close the gaps."
+	quest.33F23525845B47EF.quest_desc: [
+		"Six planks make doors; fences use planks and sticks. Use a door for access and fences along exposed edges."
+		"On hard settings zombies may break wooden doors. Add a solid block barrier at night if needed. Do not rely on fences alone against ranged attacks."
+	]
+
+	quest.3CB5084BC245403C.title: "Seeds of Tomorrow"
+	quest.3CB5084BC245403C.quest_subtitle: "Never spend the last one."
+	quest.3CB5084BC245403C.quest_desc: [
+		"Plant spare saplings on dirt with room above. Harvest leaves before infesting every tree."
+		"Keep a reserve of saplings in a chest away from the edge. Losing the last sapling can end your renewable wood supply."
+	]
+
+	quest.32ACB26CC66F43EF.title: "What Remains"
+	quest.32ACB26CC66F43EF.quest_subtitle: "Keep it somewhere safe."
+	quest.32ACB26CC66F43EF.quest_desc: [
+		"Eight planks around an empty centre make a chest. Place it inside your lit shelter."
+		"Store spare mesh materials, saplings and fuel here. Do not carry every essential resource into the ruins."
+	]
+
+	quest.3FDBEE0338B94DD8.title: "The Hunger"
+	quest.3FDBEE0338B94DD8.quest_subtitle: "Survival has a cost."
+	quest.3FDBEE0338B94DD8.quest_desc: [
+		"Oak leaves occasionally drop apples. Harvest multiple trees and collect drops before they fall into the void."
+		"Eat before hunger prevents regeneration. Save some food for recovery rather than waiting until you are desperate."
+	]
+
+	quest.3560E434EBD84875.title: "The Last Drop"
+	quest.3560E434EBD84875.quest_subtitle: "Water is worth protecting."
+	quest.3560E434EBD84875.quest_desc: [
+		"Use three iron ingots in a V shape to make a bucket. Collect a water source if available on the island."
+		"Do not let water flow into the void or wash away drops. Keep a source protected before experimenting with generators."
+	]
+
+	quest.3B3B244A7F534533.title: "Liquid Fire"
+	quest.3B3B244A7F534533.quest_subtitle: "One mistake can consume everything."
+	quest.3B3B244A7F534533.quest_desc: [
+		"Recover the starting lava if supplied, or check JEI for the installed crucible and heat-source recipes."
+		"Keep lava away from wooden floors and saplings. Never place your only source where water can turn it into obsidian."
+	]
+
+	quest.316100941ADC47EE.title: "Stone Without End"
+	quest.316100941ADC47EE.quest_subtitle: "Rebuild the ground."
+	quest.316100941ADC47EE.quest_desc: [
+		"Make a contained channel where flowing lava meets flowing water, not the lava source itself. A one-block depression on the water side helps control flow."
+		"Mine the resulting cobblestone and let it regenerate. Keep a barrier between yourself and the lava."
+	]
+
+	quest.305DCF4DAE254B9B.title: "A Sharper Mesh"
+	quest.305DCF4DAE254B9B.quest_subtitle: "Waste less effort."
+	quest.305DCF4DAE254B9B.quest_desc: [
+		"Gravel can yield flint when broken or processed through a compatible sieve. Check the sieve recipe in JEI for the exact mesh and chances."
+		"Reserve flint for mesh upgrades instead of using all of it for tools."
+	]
+
+	quest.36975870A7DE4A94.title: "Through a Finer Screen"
+	quest.36975870A7DE4A94.quest_subtitle: "Improve the odds."
+	quest.36975870A7DE4A94.quest_desc: [
+		"Keep a spare string mesh before upgrading. Search Flint Mesh in JEI and inspect its recipe and gravel outputs."
+		"Different meshes unlock different drops. Higher tiers are not always better for every resource; inspect the specific recipe."
+	]
+
+	quest.3449DDB7EF5C49F7.title: "Crushed Remnants"
+	quest.3449DDB7EF5C49F7.quest_subtitle: "Stone is only the beginning."
+	quest.3449DDB7EF5C49F7.quest_desc: [
+		"Use the Ex Deorum hammer on placed cobblestone to produce gravel, as introduced in Through the Mesh."
+		"Process a stack in a safe area. Keep some cobblestone for construction rather than crushing all of it."
+	]
+
+	quest.3298D8C43830447C.title: "Ground to Dust"
+	quest.3298D8C43830447C.quest_subtitle: "Every grain matters."
+	quest.3298D8C43830447C.quest_desc: [
+		"Hammer gravel into sand if the installed recipe supports it. Check JEI uses on gravel before processing your whole stock."
+		"Sand is useful for glass and different sieve outputs. Store each material separately."
+	]
+
+	quest.3EB2C22368F34810.title: "A Window to Nothing"
+	quest.3EB2C22368F34810.quest_subtitle: "See without stepping outside."
+	quest.3EB2C22368F34810.quest_desc: [
+		"Smelt sand in a furnace to make glass. Use planks or charcoal as fuel."
+		"Glass lets you inspect the outside from a protected room. It is not a substitute for a secure entrance."
+	]
+
+	quest.370B4DB226684391.title: "Keep the Fires Burning"
+	quest.370B4DB226684391.quest_subtitle: "Do not let the light die."
+	quest.370B4DB226684391.quest_desc: [
+		"Smelt renewable logs into charcoal. Reserve some charcoal to fuel the next batch."
+		"One charcoal smelts eight ordinary items in a vanilla furnace. Make torches before using the rest for processing."
+	]
+
+	quest.3B3375B6C1814B6B.title: "No More Shadows"
+	quest.3B3375B6C1814B6B.quest_subtitle: "The darkness is patient."
+	quest.3B3375B6C1814B6B.quest_desc: [
+		"Craft four torches per charcoal and stick. Walk your island and light the floor, corners and roof where mobs could spawn."
+		"Normal hostile spawning requires darkness and distance from players; the far ruins can become dangerous while you work elsewhere."
+	]
+
+	quest.3B41E9B9EFEA484E.title: "Still Breathing"
+	quest.3B41E9B9EFEA484E.quest_subtitle: "You have bought another dawn."
+	quest.3B41E9B9EFEA484E.quest_desc: [
+		"Equip your armour and shield, close the shelter and keep the work area lit. The task checks supplies, not whether you actually survived a night."
+		"If you hear enemies outside, wait or fight from cover. &4The world has not forgiven you.&r"
+	]
+
+	quest.33C40533B8DA44EA.title: "A Foundation of Stone"
+	quest.33C40533B8DA44EA.quest_subtitle: "Build for tomorrow."
+	quest.33C40533B8DA44EA.quest_desc: [
+		"Run the generator until you have two stacks. Reserve one for expansion and one for processing."
+		"A steady stock prevents you from dismantling your own island to craft machines."
+	]
+
+	quest.3E3AEC5C4BB24096.title: "The Living Remnant"
+	quest.3E3AEC5C4BB24096.quest_subtitle: "A renewable industry."
+	quest.3E3AEC5C4BB24096.quest_desc: [
+		"Plant several trees with room for leaves and collect saplings before harvesting."
+		"Keep a separate tree for silkworms and another for saplings. Expand with protected platforms."
+	]
+
+	quest.3E36D8BB3B1B45B9.title: "Nothing Goes to Waste"
+	quest.3E36D8BB3B1B45B9.quest_subtitle: "Feed the cycle."
+	quest.3E36D8BB3B1B45B9.quest_desc: [
+		"Craft extra barrels using the recipe in Stone Cold. Fill them with spare organic matter under a roof."
+		"Keep a barrel for dirt production and leave room for collecting output."
+	]
+
+	quest.392F736EB0244A91.title: "Reclaim the Soil"
+	quest.392F736EB0244A91.quest_subtitle: "Grow what was lost."
+	quest.392F736EB0244A91.quest_desc: [
+		"Compost spare leaves or saplings in barrels. Collect each finished batch before refilling."
+		"Reserve some dirt for farming and some for sieving. Do not compost your last sapling."
+	]
+
+	quest.388A9E32954E4914.title: "Life Finds a Way"
+	quest.388A9E32954E4914.quest_subtitle: "Start a food supply."
+	quest.388A9E32954E4914.quest_desc: [
+		"Inspect dirt sieve recipes in JEI for seed outputs. Alternatively use any accessible grass source if present."
+		"Plant seeds on hydrated farmland in a lit area. Keep some seeds for replanting."
+	]
+
+	quest.30300F9F31744CAF.title: "Cultivating Ruin"
+	quest.30300F9F31744CAF.quest_subtitle: "Make the ground useful."
+	quest.30300F9F31744CAF.quest_desc: [
+		"Craft a stone hoe with two cobblestone and two sticks. Use it on dirt to create farmland."
+		"Water within four horizontal blocks hydrates ordinary farmland. Protect crops from trampling."
+	]
+
+	quest.36993B6E5F52429C.title: "The First Harvest"
+	quest.36993B6E5F52429C.quest_subtitle: "Hunger is no longer inevitable."
+	quest.36993B6E5F52429C.quest_desc: [
+		"Wait until wheat is fully grown before harvesting. Replant seeds immediately."
+		"Use bone meal if available to accelerate growth. Keep the farm lit at night."
+	]
+
+	quest.3A28479C6A9F4E38.title: "A Meal Earned"
+	quest.3A28479C6A9F4E38.quest_subtitle: "Feed the survivors."
+	quest.3A28479C6A9F4E38.quest_desc: [
+		"Three wheat in a horizontal row make bread. Store spare food in your shelter."
+		"Keep planting while you work on other branches. Food is part of your industrial supply chain."
+	]
+
+	quest.34610197448E4C71.title: "An Endless Reservoir"
+	quest.34610197448E4C71.quest_subtitle: "Protect the source."
+	quest.34610197448E4C71.quest_desc: [
+		"If you have two water sources, place them in opposite corners of a contained two-by-two pool. Collect from a regenerated source."
+		"Verify the pool refills before moving water to machines. Never assume a flowing block is a source."
+	]
+
+	quest.39010BED5940446A.title: "Parallel Processing"
+	quest.39010BED5940446A.quest_subtitle: "One screen is not enough."
+	quest.39010BED5940446A.quest_desc: [
+		"Craft four sieves and place them together on a safe floor. Fit compatible meshes to each."
+		"Test whether your installed version processes adjacent sieves together; otherwise work each one separately."
+	]
+
+	quest.3682BCC946904580.title: "Screens of Industry"
+	quest.3682BCC946904580.quest_subtitle: "Keep replacements ready."
+	quest.3682BCC946904580.quest_desc: [
+		"Use nine string per mesh, as in Through the Mesh. Harvest infested leaves in batches."
+		"Keep a spare mesh and inspect JEI for upgrades before spending rare materials."
+	]
+
+	quest.370C242D529946E2.title: "A Mountain in Pieces"
+	quest.370C242D529946E2.quest_subtitle: "Prepare the feedstock."
+	quest.370C242D529946E2.quest_desc: [
+		"Hammer cobblestone into gravel in a dedicated processing area. Collect drops before they despawn."
+		"Use a chest to buffer raw gravel so sieving does not interrupt stone production."
+	]
+
+	quest.3DF3C72562234430.title: "The Sands of Industry"
+	quest.3DF3C72562234430.quest_subtitle: "Separate your materials."
+	quest.3DF3C72562234430.quest_desc: [
+		"Process gravel into sand using the supported hammer recipe. Check JEI before committing a large batch."
+		"Keep gravel and sand in separate storage because their sieve outputs differ."
+	]
+
+	quest.38B46B0BE7C34D85.title: "Fragments of Progress"
+	quest.38B46B0BE7C34D85.quest_subtitle: "Collect the useful scraps."
+	quest.38B46B0BE7C34D85.quest_desc: [
+		"Process gravel for flint using a compatible mesh or normal gravel breaking."
+		"Inspect Flint Mesh in JEI and upgrade only when the desired output benefits."
+	]
+
+	quest.35CF4E499D274114.title: "Iron Reserves"
+	quest.35CF4E499D274114.quest_subtitle: "Metal becomes infrastructure."
+	quest.35CF4E499D274114.quest_desc: [
+		"Sieve gravel for iron chunks, combine four into ore and smelt as taught earlier."
+		"Set aside iron for tools and buckets before investing in storage or automation."
+	]
+
+	quest.3C030D3254F64503.title: "A Different Metal"
+	quest.3C030D3254F64503.quest_subtitle: "Not all wealth is armour."
+	quest.3C030D3254F64503.quest_desc: [
+		"Search Gold Ingot in JEI and follow its ore or chunk source back to the correct sieve material and mesh."
+		"Smelt the resulting ore or raw gold as indicated. Gold is useful for later components; do not waste it on fragile tools."
+	]
+
+	quest.3881942B0C644717.title: "Conductive Remnants"
+	quest.3881942B0C644717.quest_subtitle: "The old world ran on metal."
+	quest.3881942B0C644717.quest_desc: [
+		"Use JEI to trace copper ingots to their ore source and the appropriate sieve recipe."
+		"Smelt the output and reserve copper for future technology. Check alternative recipes before using scarce materials."
+	]
+
+	quest.32771C30465948D2.title: "A Signal in the Silence"
+	quest.32771C30465948D2.quest_subtitle: "The first logic."
+	quest.32771C30465948D2.quest_desc: [
+		"Search redstone dust in JEI and inspect the sieve input and minimum mesh required. Upgrade the mesh if necessary."
+		"Redstone carries signals and appears in many machine recipes. Save a stock before experimenting."
+	]
+
+	quest.3A59E1C0E7704827.title: "Pressure Made Precious"
+	quest.3A59E1C0E7704827.quest_subtitle: "A rare beginning."
+	quest.3A59E1C0E7704827.quest_desc: [
+		"Inspect diamond sieve recipes in JEI and prepare the required material and mesh. Do not assume the string mesh can yield diamonds."
+		"Keep the first diamonds for progression tools or mesh upgrades rather than decoration."
+	]
+
+	quest.33A389F9CD4C4CA2.title: "Fuel for Industry"
+	quest.33A389F9CD4C4CA2.quest_subtitle: "Heat must not stop."
+	quest.33A389F9CD4C4CA2.quest_desc: [
+		"Run several furnaces on renewable logs. Reserve charcoal for torches and smelting."
+		"A steady fuel buffer keeps production running while you gather other resources."
+	]
+
+	quest.382E75946F174797.title: "A Furnace Bank"
+	quest.382E75946F174797.quest_subtitle: "Scale the heat."
+	quest.382E75946F174797.quest_desc: [
+		"Craft multiple furnaces from cobblestone and place them in a lit row."
+		"Divide ore and fuel between furnaces for parallel smelting. Leave access to their sides for later automation."
+	]
+
+	quest.37861DDC8A1C4D78.title: "Room for Everything"
+	quest.37861DDC8A1C4D78.quest_subtitle: "Order prevents waste."
+	quest.37861DDC8A1C4D78.quest_desc: [
+		"Craft chests from planks and pair adjacent chests where useful."
+		"Separate raw materials, processed metals, farming supplies and spare tools. Label them with signs if needed."
+	]
+
+	quest.3C3CE7B50F5C47EC.title: "Remember What Goes Where"
+	quest.3C3CE7B50F5C47EC.quest_subtitle: "Make the system readable."
+	quest.3C3CE7B50F5C47EC.quest_desc: [
+		"Craft signs from planks and sticks. Place labels on storage or beside processing stations."
+		"Consistent labels make it easier for other survivors to use the system without mixing inputs and outputs."
+	]
+
+	quest.37DF198213ED4E23.title: "Gravity Does the Work"
+	quest.37DF198213ED4E23.quest_subtitle: "The first automation."
+	quest.37DF198213ED4E23.quest_desc: [
+		"Craft a hopper using five iron ingots and a chest. Sneak-place it against a container to point its outlet there."
+		"Items entering the hopper move into the attached inventory when space is available. Test with cheap items first."
+	]
+
+	quest.39D84B8B033845FD.title: "Never Stop Smelting"
+	quest.39D84B8B033845FD.quest_subtitle: "Feed the fire."
+	quest.39D84B8B033845FD.quest_desc: [
+		"Place one hopper above a furnace for input, one pointing into its side for fuel, and one underneath for output."
+		"Connect chests and test with a small batch. A blocked output or empty fuel chest will stop production."
+	]
+
+	quest.3CE5E705CE2C48DE.title: "Compact Storage"
+	quest.3CE5E705CE2C48DE.quest_subtitle: "Every space matters."
+	quest.3CE5E705CE2C48DE.quest_desc: [
+		"Craft vanilla barrels using planks and slabs according to JEI. Unlike chests they can open beneath a solid block."
+		"Use them for compact storage beside your sieve station. These are storage barrels, not Ex Deorum composting barrels."
+	]
+
+	quest.3286909219D04F20.title: "Signals from the Ashes"
+	quest.3286909219D04F20.quest_subtitle: "Power without machinery."
+	quest.3286909219D04F20.quest_desc: [
+		"Craft a redstone torch from redstone dust and a stick. Place it to provide a constant redstone signal."
+		"A powered hopper stops transferring items. Use this property to pause a processing line."
+	]
+
+	quest.3B1CFC4732A34948.title: "Take Control"
+	quest.3B1CFC4732A34948.quest_subtitle: "Stop when you choose."
+	quest.3B1CFC4732A34948.quest_desc: [
+		"Craft a lever from a stick and cobblestone. Attach it to a block near a hopper and test whether the signal locks it."
+		"A manual cutoff lets you clear jams without dismantling the system."
+	]
+
+	quest.3552ACFBD08C4BD0.title: "A Signal Renewed"
+	quest.3552ACFBD08C4BD0.quest_subtitle: "Distance changes everything."
+	quest.3552ACFBD08C4BD0.quest_desc: [
+		"Craft a repeater with stone, redstone dust and redstone torches. Place it facing the direction you want the signal to travel."
+		"Repeaters refresh signal strength and add adjustable delay. Test a short line before building larger circuits."
+	]
+
+	quest.3EB97889499B4861.title: "Listen to the Machine"
+	quest.3EB97889499B4861.quest_subtitle: "Measure what remains."
+	quest.3EB97889499B4861.quest_desc: [
+		"Check JEI for the comparator recipe, including nether quartz. Obtain quartz through a supported recipe or leave this optional branch until later."
+		"A comparator can read container fullness. Use it to detect when a buffer is filling rather than guessing."
+	]
+
+	quest.37BE300B834349A5.title: "A Mechanical Hand"
+	quest.37BE300B834349A5.quest_subtitle: "Make the world respond."
+	quest.37BE300B834349A5.quest_desc: [
+		"Craft a dispenser using cobblestone, a bow and redstone. It uses items differently depending on their type."
+		"Test with harmless items in a contained area. Do not aim a loaded dispenser at your walkway."
+	]
+
+	quest.3493A6FA74D54B28.title: "Move the Pieces"
+	quest.3493A6FA74D54B28.quest_subtitle: "Transport without hands."
+	quest.3493A6FA74D54B28.quest_desc: [
+		"Craft a dropper using cobblestone and redstone. A pulse ejects an item or inserts it into a container it faces."
+		"Unlike a dispenser it generally does not activate the item. Use it for simple item movement."
+	]
+
+	quest.391B81C599B044E7.title: "A Path for Cargo"
+	quest.391B81C599B044E7.quest_subtitle: "Move supplies safely."
+	quest.391B81C599B044E7.quest_desc: [
+		"Craft rails using iron ingots and a stick. Build a short protected track on solid blocks."
+		"Keep rails away from exposed edges and test transport before adding valuable cargo."
+	]
+
+	quest.31E2F3C38E974401.title: "Mobile Storage"
+	quest.31E2F3C38E974401.quest_subtitle: "Carry more than hands can hold."
+	quest.31E2F3C38E974401.quest_desc: [
+		"Craft a minecart and combine it with a chest. Place it on a rail and load a few items."
+		"A storage minecart can move supplies between stations. Prevent it from rolling into the void."
+	]
+
+	quest.3BB98CD1EE33498E.title: "Stone That Endures"
+	quest.3BB98CD1EE33498E.quest_subtitle: "Contain the fire."
+	quest.3BB98CD1EE33498E.quest_desc: [
+		"Use water on a lava source to form obsidian, then mine it with a diamond pickaxe or obtain it through a supported recipe."
+		"Never convert your only lava source. Build a renewable supply first or use JEI to find an alternative."
+	]
+
+	quest.373242BA73CA487C.title: "A Harder Edge"
+	quest.373242BA73CA487C.quest_subtitle: "Tools for the next age."
+	quest.373242BA73CA487C.quest_desc: [
+		"Craft a diamond pickaxe with three diamonds and two sticks. It can mine obsidian and other tougher blocks."
+		"Keep it safe and repair or replace it before it breaks. Do not take it into the ruins unnecessarily."
+	]
+
+	quest.3343CAF908DA40B0.title: "Preserve Your Work"
+	quest.3343CAF908DA40B0.quest_subtitle: "Metal is not disposable."
+	quest.3343CAF908DA40B0.quest_desc: [
+		"Craft an anvil using three iron blocks and four ingots, for 31 iron total."
+		"Anvils can repair and combine equipment at an experience cost. Place it securely; it falls when unsupported."
+	]
+
+	quest.364D334A3685441E.title: "Knowledge Survives"
+	quest.364D334A3685441E.quest_subtitle: "Rebuild what was forgotten."
+	quest.364D334A3685441E.quest_desc: [
+		"Inspect JEI for renewable paper and leather sources. Grow sugar cane if available and use a supported leather source."
+		"Books are needed for enchanting and later recipes. This branch may require additional resource production."
+	]
+
+	quest.31A5732B822D4ECD.title: "Beyond the Remnants"
+	quest.31A5732B822D4ECD.quest_subtitle: "Not yet a departure."
+	quest.31A5732B822D4ECD.quest_desc: [
+		"Combine flint and an iron ingot to make flint and steel. Store it away from flammable construction."
+		"This is preparation only. Check the pack's dimension access recipes before attempting a portal."
+	]
+
+	quest.3404E64A8C9C422B.title: "The First Industry"
+	quest.3404E64A8C9C422B.quest_subtitle: "The old world begins again."
+	quest.3404E64A8C9C422B.quest_desc: [
+		"Build a repeatable flow from stone generation through crushing, sieving and smelting. Manual stages are acceptable for now."
+		"Keep input and output buffers and document what each station does. &eYou have built the foundation of an industry.&r"
+	]
+
+ chapter.3F20BBF7EACD4FBD.title: "From Nothing"
+}

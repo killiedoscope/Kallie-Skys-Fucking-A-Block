@@ -1,0 +1,13 @@
+name = "Kallie Skys Fucking a Block"
+author = "Kallie"
+version = "1.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "fa68967be9eb3ae6ce64eca667aca338c3960570d22001d0d699f5d92c7105bb"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.265"

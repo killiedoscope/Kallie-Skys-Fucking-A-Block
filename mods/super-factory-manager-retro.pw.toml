@@ -1,0 +1,13 @@
+name = "Super Factory Manager Retro"
+filename = "retrofactorymanager-1.21.1-1.0.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c650c9d58d388bcbe5ab96f37269719e2b9546cf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9394516
+project-id = 1632863

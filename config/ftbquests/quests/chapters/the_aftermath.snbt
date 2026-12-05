@@ -1,0 +1,543 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_aftermath"
+	group: "53FBA8FDE6BD57C0"
+	id: "3BCFE86CD1850FE8"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2A567C5FE7B53827"]
+			id: "16A7172125CAA761"
+			tasks: [
+				{
+					count: 16L
+					id: "2C59FE50A509D769"
+					item: { count: 1, id: "minecraft:oak_log" }
+					type: "item"
+				}
+				{
+					id: "2182FDE71BF6BF4C"
+					item: { count: 1, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["16A7172125CAA761"]
+			id: "48DA0CA9DA1EA318"
+			tasks: [
+				{
+					id: "57B6F92D29F090A6"
+					item: { count: 1, id: "minecraft:crafting_table" }
+					type: "item"
+				}
+				{
+					id: "14DEEC0B05CA7EBA"
+					item: { count: 1, id: "minecraft:wooden_axe" }
+					type: "item"
+				}
+				{
+					id: "4A6BFD0391DBA34A"
+					item: { count: 1, id: "minecraft:wooden_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["48DA0CA9DA1EA318"]
+			icon: {
+				id: "exdeorum:silkworm"
+			}
+			id: "3EFB8F7EE74417AF"
+			require_sequential_tasks: true
+			shape: "square"
+			tasks: [
+				{
+					id: "3BF578F75E34CC63"
+					item: { count: 1, id: "exdeorum:crook" }
+					type: "item"
+				}
+				{
+					id: "3E23ABB3F7317663"
+					item: { count: 1, id: "exdeorum:silkworm" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3C01251B6B5F0E31"
+					item: { count: 1, id: "minecraft:string" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["48DA0CA9DA1EA318"]
+			icon: {
+				id: "minecraft:cobblestone"
+			}
+			id: "386D7CB4003DA95F"
+			require_sequential_tasks: true
+			shape: "square"
+			tasks: [
+				{
+					id: "3117FA3E4FE64F5F"
+					item: { count: 1, id: "exdeorum:oak_barrel" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3D583C0351D43B67"
+					item: { count: 1, id: "exdeorum:stone_pebble" }
+					type: "item"
+				}
+				{
+					id: "30D0AB658DD22C52"
+					item: { count: 1, id: "minecraft:cobblestone" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["48DA0CA9DA1EA318"]
+			icon: {
+				id: "minecraft:torch"
+			}
+			id: "3E79FBB06158793E"
+			require_sequential_tasks: true
+			shape: "square"
+			tasks: [
+				{
+					id: "30B4B0BDBE7E9273"
+					item: { count: 1, id: "minecraft:charcoal" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "37B4FA7A57CD30FA"
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+				{
+					id: "3C592F4F3AB8E830"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3EFB8F7EE74417AF"]
+			icon: {
+				id: "exdeorum:oak_sieve"
+			}
+			id: "35F673856E8C39B8"
+			require_sequential_tasks: true
+			shape: "square"
+			tasks: [
+				{
+					id: "34C483F78B9D7B80"
+					item: { count: 1, id: "exdeorum:oak_sieve" }
+					type: "item"
+				}
+				{
+					id: "3E12C24F57372561"
+					item: { count: 1, id: "exdeorum:string_mesh" }
+					type: "item"
+				}
+				{
+					id: "3A5E7E09B3D2C63D"
+					type: "checkmark"
+				}
+			]
+			x: -2.5d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"35F673856E8C39B8"
+				"386D7CB4003DA95F"
+			]
+			icon: {
+				id: "minecraft:iron_chestplate"
+			}
+			id: "39B1AF75A151BD9A"
+			require_sequential_tasks: true
+			shape: "square"
+			tasks: [
+				{
+					count: 4L
+					id: "33290B10B7F17420"
+					item: { count: 1, id: "exdeorum:iron_ore_chunk" }
+					type: "item"
+				}
+				{
+					id: "3069B6220D825C2D"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "3164E154D6E3CDAC"
+					item: { count: 1, id: "minecraft:iron_chestplate" }
+					type: "item"
+				}
+				{
+					id: "3CA7767C16B34C54"
+					item: { count: 1, id: "minecraft:iron_helmet" }
+					type: "item"
+				}
+				{
+					id: "310E477DC6B02B6D"
+					item: { count: 1, id: "minecraft:iron_leggings" }
+					type: "item"
+				}
+				{
+					id: "35E1AA65ED821E28"
+					item: { count: 1, id: "minecraft:iron_boots" }
+					type: "item"
+				}
+			]
+			x: -1.25d
+			y: 7.5d
+		}
+		{
+			dependencies: ["386D7CB4003DA95F"]
+			icon: {
+				id: "minecraft:furnace"
+			}
+			id: "31EFCB81D0404767"
+			shape: "square"
+			tasks: [{
+				id: "3E17B3BC824A4F66"
+				item: { count: 1, id: "minecraft:furnace" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["39B1AF75A151BD9A"]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "36955A5FF47E485D"
+			shape: "square"
+			tasks: [{
+				id: "38819574E5C148A1"
+				item: { count: 1, id: "minecraft:shield" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["39B1AF75A151BD9A"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "3AC84D0AB5A04DC5"
+			shape: "square"
+			tasks: [{
+				id: "3EA37E564FC74F5C"
+				item: { count: 1, id: "minecraft:iron_sword" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["48DA0CA9DA1EA318"]
+			icon: {
+				id: "minecraft:oak_slab"
+			}
+			id: "343BC84102B249F9"
+			shape: "square"
+			tasks: [{
+				count: 32L
+				id: "31EC01A3203946B2"
+				item: { count: 1, id: "minecraft:oak_slab" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3E79FBB06158793E"]
+			icon: {
+				id: "minecraft:oak_door"
+			}
+			id: "33F23525845B47EF"
+			shape: "square"
+			tasks: [
+				{
+					id: "3C062C16AE644AE1"
+					item: { count: 1, id: "minecraft:oak_door" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3557EF3D4A8A4B41"
+					item: { count: 1, id: "minecraft:oak_fence" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["48DA0CA9DA1EA318"]
+			icon: {
+				id: "minecraft:oak_sapling"
+			}
+			id: "3CB5084BC245403C"
+			shape: "square"
+			tasks: [{
+				count: 4L
+				id: "33EE181B5A4F40B1"
+				item: { count: 1, id: "minecraft:oak_sapling" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["48DA0CA9DA1EA318"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "32ACB26CC66F43EF"
+			shape: "square"
+			tasks: [{
+				id: "36D45A2C8A374CB9"
+				item: { count: 1, id: "minecraft:chest" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["3CB5084BC245403C"]
+			icon: {
+				id: "minecraft:apple"
+			}
+			id: "3FDBEE0338B94DD8"
+			shape: "square"
+			tasks: [{
+				count: 2L
+				id: "304C302272944A9F"
+				item: { count: 1, id: "minecraft:apple" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["39B1AF75A151BD9A"]
+			icon: {
+				id: "minecraft:water_bucket"
+			}
+			id: "3560E434EBD84875"
+			shape: "square"
+			tasks: [{
+				id: "319DC7C6B6ED4719"
+				item: { count: 1, id: "minecraft:water_bucket" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["3560E434EBD84875"]
+			icon: {
+				id: "minecraft:lava_bucket"
+			}
+			id: "3B3B244A7F534533"
+			shape: "square"
+			tasks: [{
+				id: "3DCB17C31AB34284"
+				item: { count: 1, id: "minecraft:lava_bucket" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"3B3B244A7F534533"
+				"386D7CB4003DA95F"
+			]
+			icon: {
+				id: "minecraft:cobblestone"
+			}
+			id: "316100941ADC47EE"
+			shape: "square"
+			tasks: [{
+				count: 64L
+				id: "398E91CFB4174EF9"
+				item: { count: 1, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["35F673856E8C39B8"]
+			icon: {
+				id: "minecraft:flint"
+			}
+			id: "305DCF4DAE254B9B"
+			shape: "square"
+			tasks: [{
+				count: 8L
+				id: "3881B8E15F5C4296"
+				item: { count: 1, id: "minecraft:flint" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["305DCF4DAE254B9B"]
+			icon: {
+				id: "exdeorum:string_mesh"
+			}
+			id: "36975870A7DE4A94"
+			shape: "square"
+			tasks: [{
+				count: 2L
+				id: "3F5A41E94F5946DA"
+				item: { count: 1, id: "exdeorum:string_mesh" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["316100941ADC47EE"]
+			icon: {
+				id: "minecraft:gravel"
+			}
+			id: "3449DDB7EF5C49F7"
+			shape: "square"
+			tasks: [{
+				count: 32L
+				id: "3541B12293264D2B"
+				item: { count: 1, id: "minecraft:gravel" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["3449DDB7EF5C49F7"]
+			icon: {
+				id: "minecraft:sand"
+			}
+			id: "3298D8C43830447C"
+			shape: "square"
+			tasks: [{
+				count: 16L
+				id: "38BED8303B65406A"
+				item: { count: 1, id: "minecraft:sand" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"3298D8C43830447C"
+				"31EFCB81D0404767"
+			]
+			icon: {
+				id: "minecraft:glass"
+			}
+			id: "3EB2C22368F34810"
+			shape: "square"
+			tasks: [{
+				count: 8L
+				id: "3D3FF070078D4147"
+				item: { count: 1, id: "minecraft:glass" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 19.0d
+		}
+		{
+			dependencies: ["31EFCB81D0404767"]
+			icon: {
+				id: "minecraft:charcoal"
+			}
+			id: "370B4DB226684391"
+			shape: "square"
+			tasks: [{
+				count: 16L
+				id: "379939DEFACE4E16"
+				item: { count: 1, id: "minecraft:charcoal" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"370B4DB226684391"
+				"3E79FBB06158793E"
+			]
+			icon: {
+				id: "minecraft:torch"
+			}
+			id: "3B3375B6C1814B6B"
+			shape: "square"
+			tasks: [{
+				count: 32L
+				id: "31F8C2B85E90442F"
+				item: { count: 1, id: "minecraft:torch" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"36955A5FF47E485D"
+				"3B3375B6C1814B6B"
+			]
+			icon: {
+				id: "minecraft:iron_chestplate"
+			}
+			id: "3B41E9B9EFEA484E"
+			shape: "square"
+			tasks: [
+				{
+					id: "326F93B26CF24601"
+					item: { count: 1, id: "minecraft:iron_chestplate" }
+					type: "item"
+				}
+				{
+					id: "34C2AD9A83114909"
+					item: { count: 1, id: "minecraft:shield" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "38BA1C933B144EBF"
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 19.0d
+		}
+	]
+}

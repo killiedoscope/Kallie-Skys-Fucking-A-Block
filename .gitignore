@@ -1,0 +1,9 @@
+packwiz.exe
+*.jar
+logs/
+crash-reports/
+saves/
+/pack-assets/
+/.pack-assets-*/
+/.wrangler/
+/node_modules/

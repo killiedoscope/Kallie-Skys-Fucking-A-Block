@@ -1,0 +1,88 @@
+{
+  id: "560091191CFEEF92"
+  filename: "industrial_rebirth"
+  order_index: 2
+  icon: { id: "mekanism:metallurgic_infuser" }
+  quests: [
+    {
+      id: "038DFD70E8AEC4A8"
+      icon: { id: "create:water_wheel" }
+      x: 0.0d
+      y: -2.0d
+      dependencies: ["39B1AF75A151BD9A"]
+      tasks: [{ id: "6232DA37A306C7B0", type: "item", item: { count: 1, id: "create:water_wheel" } }]
+    },
+    {
+      id: "383C8953FCAE8AC8"
+      icon: { id: "create:mechanical_press" }
+      x: 2.0d
+      y: -2.0d
+      dependencies: ["038DFD70E8AEC4A8"]
+      tasks: [{ id: "0C2A7E95E7F05128", type: "item", item: { count: 1, id: "create:mechanical_press" } }]
+      rewards: [{ id: "337B41901BC15C06", type: "xp", xp: 20 }]
+    },
+    {
+      id: "51E1415F29EC5EC6"
+      icon: { id: "create:mechanical_mixer" }
+      x: 2.0d
+      y: -4.0d
+      dependencies: ["038DFD70E8AEC4A8"]
+      tasks: [{ id: "5D1C26936E4F50FE", type: "item", item: { count: 1, id: "create:mechanical_mixer" } }]
+      rewards: [{ id: "36B9DC0CCA482AB0", type: "xp", xp: 20 }]
+    },
+    {
+      id: "5C7C84B87A84C9A2"
+      icon: { id: "create:precision_mechanism" }
+      x: 4.0d
+      y: -2.0d
+      optional: true
+      dependencies: ["383C8953FCAE8AC8"]
+      tasks: [{ id: "4C607EE14843280A", type: "item", item: { count: 1, id: "create:precision_mechanism" } }]
+      rewards: [{ id: "4D18327347BE9D94", type: "xp", xp: 35 }]
+    },
+    {
+      id: "7D60E800A1028E52"
+      icon: { id: "powah:thermo_generator_starter" }
+      x: 0.0d
+      y: 1.0d
+      dependencies: ["3B3B244A7F534533"]
+      tasks: [{ id: "1C3AE3C33428BF38", type: "item", item: { count: 1, id: "powah:thermo_generator_starter" } }]
+      rewards: [{ id: "6A00709CFE1663AE", type: "xp", xp: 20 }]
+    },
+    {
+      id: "1E40DC99D657E896"
+      icon: { id: "powah:energizing_orb" }
+      x: 2.0d
+      y: 1.0d
+      dependencies: ["7D60E800A1028E52"]
+      tasks: [{ id: "4B1C1C6334CC03A2", type: "item", item: { count: 1, id: "powah:energizing_orb" } }]
+      rewards: [{ id: "139849D5F904DE94", type: "xp", xp: 20 }]
+    },
+    {
+      id: "2B254604F1C7288B"
+      icon: { id: "mekanism:ingot_osmium" }
+      x: 0.0d
+      y: 4.0d
+      dependencies: ["39B1AF75A151BD9A"]
+      tasks: [{ id: "15479AE26975403D", type: "item", item: { count: 1, id: "mekanism:ingot_osmium" }, count: 4L }]
+    },
+    {
+      id: "26646C5C90B75197"
+      icon: { id: "mekanism:metallurgic_infuser" }
+      x: 2.0d
+      y: 4.0d
+      dependencies: ["2B254604F1C7288B"]
+      tasks: [{ id: "71F5E44A6DCDC2FF", type: "item", item: { count: 1, id: "mekanism:metallurgic_infuser" } }]
+      rewards: [{ id: "15AC723175C0018F", type: "xp", xp: 25 }]
+    },
+    {
+      id: "2BB1704EB1FDD4D0"
+      icon: { id: "mekanism:enrichment_chamber" }
+      x: 4.0d
+      y: 4.0d
+      dependencies: ["26646C5C90B75197", "7D60E800A1028E52"]
+      tasks: [{ id: "05F54C624808B2EA", type: "item", item: { count: 1, id: "mekanism:enrichment_chamber" } }]
+      rewards: [{ id: "1F4698800325CBD4", type: "xp", xp: 30 }]
+    }
+  ]
+}

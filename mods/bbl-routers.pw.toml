@@ -1,0 +1,13 @@
+name = "BBL Routers"
+filename = "routers-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ea22779b82bd4c71ceffa20d5307e4c1167848b3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9253965
+project-id = 1334500

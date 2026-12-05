@@ -1,0 +1,11 @@
+# Packwiz hashes the exact published bytes.
+pack.toml -text
+index.toml -text
+config/** -text
+defaultconfigs/** -text
+kubejs/** -text
+mods/** -text
+resourcepacks/** -text
+shaderpacks/** -text
+datapacks/** -text
+moonlight-global-datapacks/** -text

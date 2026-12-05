@@ -1,0 +1,64 @@
+{
+  id: "2C40E91EDC318576"
+  filename: "breaking_reality"
+  order_index: 7
+  icon: { id: "mekanism:pellet_antimatter" }
+  quests: [
+    {
+      id: "23E16A846FE04054"
+      icon: { id: "mekanismgenerators:fission_reactor_casing" }
+      x: 0.0d
+      y: 0.0d
+      dependencies: ["2BB1704EB1FDD4D0"]
+      tasks: [{ id: "60673AC22552F164", type: "item", item: { count: 1, id: "mekanismgenerators:fission_reactor_casing" }, count: 32L }]
+      rewards: [{ id: "064DD341B3013212", type: "xp", xp: 50 }]
+    },
+    {
+      id: "2F25B0C0C57268C6"
+      icon: { id: "mekanism:pellet_polonium" }
+      x: 2.0d
+      y: 0.0d
+      dependencies: ["23E16A846FE04054"]
+      tasks: [{ id: "15BCE418F4376AF8", type: "item", item: { count: 1, id: "mekanism:pellet_polonium" }, count: 4L }]
+      rewards: [{ id: "2CD869E55B5A2E8A", type: "xp", xp: 70 }]
+    },
+    {
+      id: "35E9F1999B22B61B"
+      icon: { id: "mekanism:sps_casing" }
+      x: 4.0d
+      y: 0.0d
+      dependencies: ["2F25B0C0C57268C6"]
+      tasks: [{ id: "307C991DA4D9C71F", type: "item", item: { count: 1, id: "mekanism:sps_casing" }, count: 24L }]
+      rewards: [{ id: "758065B51564DA1F", type: "xp", xp: 75 }]
+    },
+    {
+      id: "1F363944E8BCA7B4"
+      icon: { id: "mekanism:pellet_antimatter" }
+      x: 6.0d
+      y: 0.0d
+      dependencies: ["35E9F1999B22B61B"]
+      tasks: [{ id: "64AD54D293C6509A", type: "item", item: { count: 1, id: "mekanism:pellet_antimatter" } }]
+      rewards: [{ id: "0026C27D91D14F64", type: "xp", xp: 100 }]
+    },
+    {
+      id: "3D85AEE257BB7B72"
+      icon: { id: "draconicevolution:awakened_draconium_ingot" }
+      x: 2.0d
+      y: 3.0d
+      optional: true
+      dependencies: ["7F76F363A87AA572"]
+      tasks: [{ id: "5475B4945BFCC7A8", type: "item", item: { count: 1, id: "draconicevolution:awakened_draconium_ingot" }, count: 4L }]
+      rewards: [{ id: "4C6C7027CC0DDC1A", type: "xp", xp: 80 }]
+    },
+    {
+      id: "18CBD02CFA61F813"
+      icon: { id: "draconicevolution:chaos_shard" }
+      x: 4.0d
+      y: 3.0d
+      optional: true
+      dependencies: ["3D85AEE257BB7B72"]
+      tasks: [{ id: "3476AA31A34CF90F", type: "item", item: { count: 1, id: "draconicevolution:chaos_shard" } }]
+      rewards: [{ id: "1417D68C59C1AFB3", type: "xp", xp: 100 }]
+    }
+  ]
+}

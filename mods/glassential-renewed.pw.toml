@@ -1,0 +1,13 @@
+name = "Glassential Renewed"
+filename = "Glassential-renewed-1.21.1-3.4.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "27d11f5d418be382f2c196f5afbd68678e1c5108"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9967397
+project-id = 945149

@@ -1,0 +1,55 @@
+{
+  id: "3914A4A650165672"
+  filename: "the_void_beckons"
+  order_index: 5
+  icon: { id: "minecraft:dragon_breath" }
+  quests: [
+    {
+      id: "7A926F85DC554DE5"
+      icon: { id: "exdeorum:end_cake" }
+      x: 0.0d
+      y: 0.0d
+      dependencies: ["1FA225979B87639F"]
+      tasks: [{ id: "2BCFF4FE450A1623", type: "item", item: { count: 1, id: "exdeorum:end_cake" } }]
+      rewards: [{ id: "4248551329186FE7", type: "xp", xp: 35 }]
+    },
+    {
+      id: "5145C899F2F9391E"
+      icon: { id: "minecraft:end_stone" }
+      x: 2.0d
+      y: 0.0d
+      dependencies: ["7A926F85DC554DE5"]
+      tasks: [{ id: "5DD072BA59AFD54A", type: "advancement", advancement: "minecraft:end/root" }]
+      rewards: [{ id: "119B2D3F2BFDF86C", type: "xp", xp: 35 }]
+    },
+    {
+      id: "7F76F363A87AA572"
+      icon: { id: "minecraft:dragon_egg" }
+      x: 4.0d
+      y: 0.0d
+      dependencies: ["5145C899F2F9391E"]
+      tasks: [{ id: "239D1477B896A4D4", type: "advancement", advancement: "minecraft:end/kill_dragon" }]
+      rewards: [{ id: "446D7F1F7291C32A", type: "xp", xp: 100 }]
+    },
+    {
+      id: "6504D7561313A85B"
+      icon: { id: "minecraft:dragon_breath" }
+      x: 4.0d
+      y: -2.0d
+      optional: true
+      dependencies: ["5145C899F2F9391E"]
+      tasks: [{ id: "360EC27505B69135", type: "item", item: { count: 1, id: "minecraft:dragon_breath" }, count: 8L }]
+      rewards: [{ id: "0870B2B0BC753975", type: "xp", xp: 40 }]
+    },
+    {
+      id: "4F2F9E2FEDD72AA7"
+      icon: { id: "minecraft:shulker_shell" }
+      x: 4.0d
+      y: 2.0d
+      optional: true
+      dependencies: ["5145C899F2F9391E"]
+      tasks: [{ id: "13C6608AA8712D57", type: "item", item: { count: 1, id: "minecraft:shulker_shell" }, count: 2L }]
+      rewards: [{ id: "1C562C5514F971A3", type: "xp", xp: 45 }]
+    }
+  ]
+}
