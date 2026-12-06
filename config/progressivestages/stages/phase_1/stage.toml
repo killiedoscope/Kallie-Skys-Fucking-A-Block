@@ -1,0 +1,24 @@
+[schema]
+version = 4
+
+[stage]
+id = "ksfab:phase_1"
+display_name = "Phase I - Survival"
+description = "Prove that you can survive the remnants of humanity."
+icon = "minecraft:netherite_sword"
+dependencies = []
+dependency_mode = "all"
+category = "KSFAB Progression"
+color = "#B22222"
+slot_group = ""
+slot_limit = 0
+slot_policy = "deny"
+duration = ""
+hidden = false
+scope = "team"
+tags = ["ksfab", "progression"]
+
+[display]
+frame = "challenge"
+reveal = "always"
+background = "minecraft:textures/gui/advancements/backgrounds/stone.png"

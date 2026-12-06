@@ -1,0 +1,13 @@
+name = "ProgressiveStages"
+filename = "progressivestages-3.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "54def2125d3690a0ee98aeadf1458ff1bf05a142"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9380815
+project-id = 1460273

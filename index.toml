@@ -93,6 +93,42 @@ file = "config/ksfab-difficulty.json"
 hash = "e83d31094a52bcac965a9162cbc0d4d2ecbb18eaa5bad3255defd761376274d0"
 
 [[files]]
+file = "config/progressivestages/.editor-backups/20261206051917033_578061b7/audit.json"
+hash = "90835a1412ecdc3728c5573304545ca4f754e72699ce6de54af63425fbf9b5a2"
+
+[[files]]
+file = "config/progressivestages/.editor-backups/20261206052133275_578061b7/audit.json"
+hash = "03d542713cc5aab5c81274d2aa778161e8697d668a70bb3ff0cecf4a88302b81"
+
+[[files]]
+file = "config/progressivestages/.editor-backups/20261206052133275_578061b7/stages/phase_1/rules.toml"
+hash = "63288d59e428c873350c24bd233fa45f8889c241fba94f7a8285edc8a485a528"
+
+[[files]]
+file = "config/progressivestages/.editor-drafts/af3769a6-d3b1-4ba6-95e2-f8cece1bd3a7.json"
+hash = "1fe3d73b19997c17a034b8a43569b1e2e6df976170594d84cc1d474d4ccf27db"
+
+[[files]]
+file = "config/progressivestages/progressivestages.toml"
+hash = "552352b7ae96bc5b2f1878bb86ab8e1f786208bc7011eb5645bca7f985c01e99"
+
+[[files]]
+file = "config/progressivestages/rules.toml"
+hash = "89e77a0a51c48cabcd73d4f4aac060a59c456b5f9611c40f8729abfbbda13543"
+
+[[files]]
+file = "config/progressivestages/stages/phase_1/rules.toml"
+hash = "21c0a2be09cb3b1ebc1e25522aab80eb208e00aecf25e655821cfdc35d508783"
+
+[[files]]
+file = "config/progressivestages/stages/phase_1/stage.toml"
+hash = "3430ece8fa1fb4b5abbf793eca935d22ac7e1b65f61564159b7c4f6adcc72f4f"
+
+[[files]]
+file = "config/progressivestages/stages/rules.toml"
+hash = "a4d71ef13c0d35c8ccd87e81a333e1fcbfe54b788cde56ac9398dc103749923c"
+
+[[files]]
 file = "config/skyblockbuilder/client.json5"
 hash = "a4fa9e40ce06cc986d7fc203abb14c1a237f6922a10657fb92f64e6e037cad13"
 
@@ -710,6 +746,11 @@ hash = "11eb9b7e512837a8c14136c04bd1597c0adc15856b25577a26993c0824029b7a"
 metafile = true
 
 [[files]]
+file = "mods/experiencelib.pw.toml"
+hash = "832116ba3f826af7f8ccfc56d11c19a350cd152fe194f0d27c1b1c9f3db30ed7"
+metafile = true
+
+[[files]]
 file = "mods/explorers-compass.pw.toml"
 hash = "e206e53e79c196615bebfc9f5dfa943c11c1361e1c7dc4f8f952c86b95e0f0ca"
 metafile = true
@@ -1260,6 +1301,11 @@ hash = "005b6b7f6a70abc5b3ce6cb0afe46fca187ce2eb36915cbacf18fb93e841bda4"
 metafile = true
 
 [[files]]
+file = "mods/modular-machinery-reborn.pw.toml"
+hash = "979ab08eb187d2755755070ddc69d42846aaa2f66ed9f8fe65e6aa8831c1cbca"
+metafile = true
+
+[[files]]
 file = "mods/modular-routers.pw.toml"
 hash = "ad352efffdd37b46fc9f0f696098c20bce9afb472eb698bb525e29e6fe2b085b"
 metafile = true
@@ -1455,6 +1501,11 @@ hash = "715c7de99440fc5c5b4df757b4b23d1186888d3d63d4214764197a3fb0027d90"
 metafile = true
 
 [[files]]
+file = "mods/progressivestages.pw.toml"
+hash = "268b9b8c3c77101b682fc169d747f37c326bdeb1be58c8276951402778f833bd"
+metafile = true
+
+[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "611f589f0874ce5db4a2241421ce4453f9efb5bedf57e3f24c039a16a0e604c5"
 metafile = true
@@ -1572,6 +1623,16 @@ metafile = true
 [[files]]
 file = "mods/simply-light.pw.toml"
 hash = "64faee9ca0fb7655cf90fde3e5abc93f38f43faf4fb3c6dd328ca90ce764c247"
+metafile = true
+
+[[files]]
+file = "mods/simply-swords.pw.toml"
+hash = "e963d7f0df4c955e8a96cd9fe716257dd7d6d5ca20a29d52c16fba9ead943f5b"
+metafile = true
+
+[[files]]
+file = "mods/simply-tooltips.pw.toml"
+hash = "891ad3905947e6742a1bf10fbe098457f6cd487641eff26f6da322600fcf1dcd"
 metafile = true
 
 [[files]]

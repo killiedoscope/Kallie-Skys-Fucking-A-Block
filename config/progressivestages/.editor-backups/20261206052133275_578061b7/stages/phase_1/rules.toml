@@ -1,0 +1,47 @@
+[[rules]]
+id = "ksfab:phase_1/rule_mxbe56nj"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["netherite_sword"]
+
+[[rules]]
+id = "ksfab:phase_1/rule_mxbe5gx5"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["netherite_helmet"]
+
+[[rules]]
+id = "ksfab:phase_1/rule_mxbe5o9m"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["netherite_chestplate"]
+
+[[rules]]
+id = "ksfab:phase_1/rule_mxbe5sqf"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["netherite_leggings"]
+
+[[rules]]
+id = "ksfab:phase_1/rule_mxbe5wyj"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["netherite_boots"]
+
+[[rules]]
+id = "ksfab:phase_1/rule_mxbe60yk"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["netherite_pickaxe"]

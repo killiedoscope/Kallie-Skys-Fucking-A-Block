@@ -1,12 +1,12 @@
 name = "Kallie Skys Fucking a Block"
 author = "Kallie"
-version = "1.2.0-dev"
+version = "1.2.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "c927b5858238cd7fad72dfcce0f8de2d281a07b405fec94648966b7948631fde"
+hash = "3e58347d4aa9854476b351da40d2099a0fdbe0fbdbf95b073715daaa94d9b20b"
 
 [versions]
 minecraft = "1.21.1"
