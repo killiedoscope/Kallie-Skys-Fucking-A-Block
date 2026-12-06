@@ -27,3 +27,5 @@ packwiz.json
 *.db
 
 config/progressivestages/.editor-backups/
+
+config/progressivestages/.*

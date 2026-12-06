@@ -93,10 +93,6 @@ file = "config/ksfab-difficulty.json"
 hash = "e83d31094a52bcac965a9162cbc0d4d2ecbb18eaa5bad3255defd761376274d0"
 
 [[files]]
-file = "config/progressivestages/.editor-drafts/af3769a6-d3b1-4ba6-95e2-f8cece1bd3a7.json"
-hash = "1fe3d73b19997c17a034b8a43569b1e2e6df976170594d84cc1d474d4ccf27db"
-
-[[files]]
 file = "config/progressivestages/progressivestages.toml"
 hash = "552352b7ae96bc5b2f1878bb86ab8e1f786208bc7011eb5645bca7f985c01e99"
 

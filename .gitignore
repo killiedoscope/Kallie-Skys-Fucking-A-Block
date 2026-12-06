@@ -9,3 +9,5 @@ saves/
 /node_modules/
 
 config/progressivestages/.editor-backups/
+
+config/progressivestages/.*
