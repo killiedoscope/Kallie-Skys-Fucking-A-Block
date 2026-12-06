@@ -65,40 +65,12 @@ file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "b0742c119e578daa84d6d6f01d322de9f5448b780a385c1f3610187837a47346"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/against_all_odds.snbt"
-hash = "e7ba08d6775ad6530b58b70794c7fd9b00ca3d3b4c88d3c77f8a5c88336ce9a5"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/beyond_the_ashes.snbt"
-hash = "66aae4285fbd7dffe0fb7390ab336351e502faf065ad0d717221e9639d2ecdb9"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/breaking_reality.snbt"
-hash = "891105a952cd72d760717e8ea84080f23db6c8a183fcbc96ce463d8e782df4fa"
-
-[[files]]
 file = "config/ftbquests/quests/chapters/from_nothing.snbt"
 hash = "57903179878d4aff8d9355df63d577b6a81365358101f9d826e3f3069ff41ff8"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/industrial_rebirth.snbt"
-hash = "88b01bb40af3cd4b72a35ed76af2d4e37a27c1751be591567437e8a7b9aabac1"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/mechanical_ascension.snbt"
-hash = "32e792f22652e8195429a983e4f40eaaf18e6eedec82e4fef21bf8ddb0daec1f"
-
-[[files]]
 file = "config/ftbquests/quests/chapters/the_aftermath.snbt"
 hash = "3037ee0348b949829d3f10846b1bf48d56eb36b3115e89f89dd1da52689c7d43"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/the_last_frontier.snbt"
-hash = "f98853a6fbd3dfc0fc657d313fa31f9cd98c1ea0d91bc09fe568afc5eece1d40"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/the_void_beckons.snbt"
-hash = "dda6ada2fcd92381caba8729fe25ff34c75dd04a1802dec2cf1fb0d6cf3d49c6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome_to_ksfab.snbt"
@@ -163,6 +135,10 @@ hash = "f98fbb1eba563f436fd777b920b8c5a5b841c16cbea9cfb77fe94f3cdb54e69e"
 [[files]]
 file = "config/skyblockbuilder/world.json5"
 hash = "6e03efde86f44492919b77eeadd7ebe8fd94dd9ab25015fbdc4cdc346c36d8bd"
+
+[[files]]
+file = "kubejs/server_scripts/ksfab_pebbles.js"
+hash = "6eae549d04d2d3f84f87790cfe2b71f1ab82b13043ce6ee1a9f13e35ad38fcec"
 
 [[files]]
 file = "kubejs/startup_scripts/ksfab_difficulty.js"
