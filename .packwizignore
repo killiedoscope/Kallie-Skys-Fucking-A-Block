@@ -25,3 +25,5 @@ packwiz.json
 /options.txt
 /servers.dat
 *.db
+
+config/progressivestages/.editor-backups/

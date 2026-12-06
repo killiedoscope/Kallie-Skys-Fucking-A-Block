@@ -7,3 +7,5 @@ saves/
 /.pack-assets-*/
 /.wrangler/
 /node_modules/
+
+config/progressivestages/.editor-backups/
