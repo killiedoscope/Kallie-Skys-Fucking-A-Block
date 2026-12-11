@@ -1,5 +1,6 @@
 package dev.ksfab.core.death;
 
+import dev.ksfab.core.statistics.EmployeeStatistics;
 import dev.ksfab.core.events.NightmareDirector;
 import dev.ksfab.core.difficulty.DifficultyState;
 import dev.ksfab.core.handbook.Handbooks;
@@ -67,6 +68,7 @@ public final class VoidRecovery {
     }
 
     public static void prepare(ServerPlayer player, DamageSource source) {
+        EmployeeStatistics.increment(player, EmployeeStatistics.Counter.DEATHS);
         if (!source.is(DamageTypes.FELL_OUT_OF_WORLD) || player.isCreative()) {
             retainHandbook(player);
             return;
@@ -110,6 +112,9 @@ public final class VoidRecovery {
         pending.add(encode(player, report(player, tier, retained, destroyed, losses.toString()), -1));
         persisted.put(PENDING, pending);
         inventory.setChanged();
+        EmployeeStatistics.increment(player, EmployeeStatistics.Counter.VOID_DEATHS);
+        EmployeeStatistics.add(player, EmployeeStatistics.Counter.VOID_ITEMS_DESTROYED, destroyed);
+        EmployeeStatistics.increment(player, EmployeeStatistics.Counter.REPORTS_ISSUED);
     }
 
     public static Map<String, ?> incidentSummary(ServerPlayer player) {

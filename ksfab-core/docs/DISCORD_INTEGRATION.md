@@ -42,7 +42,7 @@ retrying a mutating request.
 | Action | Result |
 | --- | --- |
 | `server.status` | Visible online count, capacity and global difficulty |
-| `employee.inspect` | Effective tier, override flag and stone milestone |
+| `employee.inspect` | Effective tier, override flag, stone milestone and measured employee counters |
 | `employee.difficulty` | Set or reset a personal tier |
 | `employee.incidents` | Latest recorded void loss summary and total |
 | `handbook.issue` | Issue a replacement and return its copy number |

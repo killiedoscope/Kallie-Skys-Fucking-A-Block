@@ -49,3 +49,8 @@ status, and vanilla join/leave announcements are filtered. Administrator
 selectors and other authoritative server tools retain access. Third-party maps,
 mod-specific announcements and commands that broadcast player names can expose
 an operator's presence.
+
+## Employee statistics
+
+- /employee-stats shows your measured counters.
+- /ksfab stats &lt;player&gt; lets operators inspect a connected employee.

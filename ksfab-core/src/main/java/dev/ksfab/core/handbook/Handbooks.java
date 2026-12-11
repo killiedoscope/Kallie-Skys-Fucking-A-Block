@@ -1,5 +1,6 @@
 package dev.ksfab.core.handbook;
 
+import dev.ksfab.core.statistics.EmployeeStatistics;
 import com.mojang.logging.LogUtils;
 import dev.ksfab.core.KSFABCore;
 import dev.ksfab.core.advancements.CompanyAdvancements;
@@ -104,6 +105,7 @@ public final class Handbooks {
     public static int issueReplacement(ServerPlayer player) {
         issue(player);
         CompanyAdvancements.award(player, "misappropriation");
+        EmployeeStatistics.increment(player, EmployeeStatistics.Counter.HANDBOOK_REPLACEMENTS);
         return record(player).getInt("copy");
     }
 

@@ -27,3 +27,5 @@ The installed Immersive Engineering 12.4.2-194, Functional Storage 1.5.8,
 Sophisticated Storage 1.6.27.2261 and Sophisticated Backpacks 3.26.26.2281
 assets supplied the new objective identifiers. Ex Deorum 3.12 remains
 required for the relevant geology and sieving branches.
+
+[Installed mod coverage](MOD_COVERAGE.md)

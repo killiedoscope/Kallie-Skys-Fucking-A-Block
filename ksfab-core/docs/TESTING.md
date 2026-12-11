@@ -154,3 +154,12 @@ pack checks, launch the existing **KSFAB Development** instance with the JAR.
   restored a clean 75-quest validation result.
 - Actual formation triggers are defined by the installed IE assets; a full
   survival playthrough and production automation proof remain open.
+
+## Employee statistics
+
+- A disposable integrated-server save with an existing player initially
+  reported no measured statistics. Issuing a handbook replacement, earning
+  its displayed advancement and dying once recorded one of each.
+- Both the player command and the administrator lookup returned the measured
+  counters. Saving and quitting persisted all three as long values in the
+  save data.

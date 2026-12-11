@@ -1,5 +1,6 @@
 package dev.ksfab.core;
 
+import dev.ksfab.core.statistics.EmployeeStatistics;
 import dev.ksfab.core.events.NightmareDirector;
 import dev.ksfab.core.coffee.Coffee;
 import dev.ksfab.core.vanish.Vanish;
@@ -56,6 +57,7 @@ public final class KSFABCore {
         DiscordBridge.register();
         container.registerConfig(ModConfig.Type.SERVER, Coffee.SPEC, "ksfab_core-coffee.toml");
         Quests.register();
+        EmployeeStatistics.register();
         CompanyAdvancements.register();
         NeoForge.EVENT_BUS.addListener(Diagnostics::register);
         container.getEventBus().addListener(QuestNetwork::register);

@@ -29,11 +29,11 @@ The source tree is in `ksfab-core/` inside the existing KSFAB modpack repository
 | Phase | Status | Evidence and next unit |
 | --- | --- | --- |
 | A · Audit and stabilisation | Baseline build verified | Packwiz index and Prism mod filenames agree; Core is installed separately. See [Expansion audit](EXPANSION_AUDIT.md). Remaining regression work includes spawn thresholds, protection and 50-player testing. |
-| B · Shared infrastructure | In progress | Quest reload now rejects invalid catalogues as a unit, and administrator validation and CI content checks are present. Next unit is UUID-scoped persistent employee statistics and event contracts. |
+| B · Shared infrastructure | In progress | Quest reload now rejects invalid catalogues as a unit, and administrator validation and CI content checks are present. Versioned employee statistics record ten fixed counters. Machine, production and island telemetry still need event contracts. |
 | C · Quest expansion | Partially implemented and runtime loaded | Four chapters, including 27 industry and 22 storage quests. Installed mod references verified. Chapters V–X, independent completion evidence for energy and production, and complete survival playthroughs remain open. |
 | D · Advancement expansion | Not started | Existing ten KSFAB advancements retained. Chapter III consumes IE's native achievement triggers. |
 | E · Difficulty and environmental systems | Not started | Industrial hazards, powered suppression, modifiers and additional Nightmare incidents. |
-| F · Employee experience | Not started | Employee reports and ranks, dashboard, incident archive, mail, tip/audio framework, leaderboards and performance accounting. |
+| F · Employee experience | In progress | Player and operator statistics commands are available. Ranks, handbook dashboard, incident archive, mail, tip/audio framework, leaderboards and performance accounting remain open. |
 | G · Custom endgame | Not started | Component recipes, qualification evidence, completion tracking and replayability. |
 | H · Discord and administration | Not started | Existing bridge retained; expanded operations, notifications and correspondence integrations remain open. |
 | I · Final validation | In progress | Unit coverage for content and dedicated catalogue startup. Full-pack multiplayer, migrations and performance targets still require verification. |

@@ -1,5 +1,6 @@
 package dev.ksfab.core.events;
 
+import dev.ksfab.core.statistics.EmployeeStatistics;
 import dev.ksfab.core.administration.Audit;
 import dev.ksfab.core.difficulty.DifficultyState;
 import dev.ksfab.core.difficulty.Tier;
@@ -95,6 +96,7 @@ public final class NightmareDirector {
     private static void start(State state, Timeline timeline, Incident incident, ServerPlayer player, long now) {
         timeline.end.put(incident, now + 20L * DURATIONS.get(incident).get());
         state.setDirty();
+        EmployeeStatistics.increment(player, EmployeeStatistics.Counter.NIGHTMARE_EVENTS_STARTED);
         player.sendSystemMessage(Component.literal("Management notice · " + incident.title));
     }
 

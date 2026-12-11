@@ -1,5 +1,6 @@
 package dev.ksfab.core.coffee;
 
+import dev.ksfab.core.statistics.EmployeeStatistics;
 import dev.ksfab.core.KSFABCore;
 import dev.ksfab.core.advancements.CompanyAdvancements;
 import net.minecraft.server.level.ServerPlayer;
@@ -124,6 +125,7 @@ public final class Coffee {
             ItemStack remainder = super.finishUsingItem(stack, level, entity);
             if (entity instanceof ServerPlayer player) {
                 CompanyAdvancements.award(player, "fresh_pot");
+                EmployeeStatistics.increment(player, EmployeeStatistics.Counter.COFFEES_CONSUMED);
             }
             return remainder.isEmpty() ? new ItemStack(EMPTY_POT.get()) : remainder;
         }

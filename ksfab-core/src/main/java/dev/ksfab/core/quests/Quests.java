@@ -1,5 +1,6 @@
 package dev.ksfab.core.quests;
 
+import dev.ksfab.core.statistics.EmployeeStatistics;
 import com.google.gson.Gson;
 import com.google.gson.JsonParser;
 import com.mojang.logging.LogUtils;
@@ -68,6 +69,7 @@ public final class Quests {
         bus.<LivingDropsEvent>addListener(event -> {
             if (event.getSource().getEntity() instanceof ServerPlayer player
                     && event.getEntity().getType().getCategory() == MobCategory.MONSTER) {
+                EmployeeStatistics.increment(player, EmployeeStatistics.Counter.HOSTILES_KILLED);
                 recordProgress(player, "kill", BuiltInRegistries.ENTITY_TYPE.getKey(event.getEntity().getType()).toString(), 1);
             }
         });
@@ -158,6 +160,7 @@ public final class Quests {
         }
         // Reward and claim marker live in the same player's save.
         progress.putBoolean("claimed", true);
+        EmployeeStatistics.increment(player, EmployeeStatistics.Counter.QUESTS_CLAIMED);
     }
 
     private static Reward reward(Definition definition, CompoundTag progress) {
