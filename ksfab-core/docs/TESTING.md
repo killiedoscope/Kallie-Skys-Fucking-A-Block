@@ -163,3 +163,22 @@ pack checks, launch the existing **KSFAB Development** instance with the JAR.
 - Both the player command and the administrator lookup returned the measured
   counters. Saving and quitting persisted all three as long values in the
   save data.
+
+## Chapter V production and dispatch
+
+- Java 21 clean build and the six quest validator tests passed. Installed-JAR
+  validation resolved every Industrial Foregoing and LaserIO item objective.
+- The existing KSFAB Development Prism instance on NeoForge 21.1.268 loaded
+  85 valid quests in five chapters. A disposable copy of a save opened
+  Chapter V in the handbook and claimed the opening objectives in order.
+- In the final JAR smoke test, a Fluid Extractor drew latex from an oak log.
+  A Latex Processing Unit with fixture-supplied FE, water and latex produced
+  four Dry Rubber. A furnace smelted the rubber into four Plastic.
+- One Laser Node with matching-channel Extract and Insert Item Cards moved
+  two batches of two Plastic between chests. The server checked that the
+  source emptied and all four reached the destination. The dispatch
+  acknowledgement then showed as claimed in the handbook. The run used
+  a creative test fixture.
+- The disposable save contained all ten claimed Chapter V objectives after
+  the pause save. The client stalled during disconnect and was closed
+  after the save was written.

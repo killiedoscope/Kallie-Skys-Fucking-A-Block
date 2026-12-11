@@ -1,7 +1,7 @@
 # Quest data
 
 Define quests in a datapack resource under `data/<namespace>/employee_quests/`.
-Each JSON file is an ordered array of records. The bundled two chapters show
+Each JSON file is an ordered array of records. The bundled chapters show
 working examples. Unique `id` values are lowercase letters, digits or
 underscores. Keep IDs stable across releases to preserve progress.
 

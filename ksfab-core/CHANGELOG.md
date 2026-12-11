@@ -27,3 +27,5 @@
 - Added Chapter III for Immersive Engineering and Chapter IV for storage and backpacks.
 - Added strict quest catalog reloads, administrator validation, and automated content checks.
 - Added persistent employee counters and player and operator report commands.
+- Added the first ten Chapter V quests covering Industrial Foregoing plastic
+  production and an optional LaserIO dispatch checklist.

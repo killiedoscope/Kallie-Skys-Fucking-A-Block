@@ -1,0 +1,151 @@
+[
+  {
+    "id": "automation_intro",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Somebody Else's Fucking Problem",
+    "description": "Set up repeatable production and a dispatch buffer. The Industrial Foregoing branch turns logs into Plastic. The optional LaserIO branch moves finished stock to dispatch.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": null
+  },
+  {
+    "id": "automation_frame",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Pity Is a Building Material",
+    "description": "Craft a Pity Machine Frame from logs, iron and a redstone block. Budget one frame for each machine.",
+    "kind": "obtain",
+    "target": "industrialforegoing:machine_frame_pity",
+    "count": 1,
+    "requires": [
+      "automation_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "industrialforegoing"
+  },
+  {
+    "id": "automation_extractor",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Tree on the Payroll",
+    "description": "Place the Fluid Extractor so its working face points into a log. It can collect latex without power. Replace the log as it is stripped or consumed.",
+    "kind": "obtain",
+    "target": "industrialforegoing:fluid_extractor",
+    "count": 1,
+    "requires": [
+      "automation_frame"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "industrialforegoing"
+  },
+  {
+    "id": "automation_latex",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Collect the Evidence",
+    "description": "Collect a full bucket of latex from the extractor. A buffer or fluid transfer can replace bucket trips once the machines are running.",
+    "kind": "obtain",
+    "target": "industrialforegoing:latex_bucket",
+    "count": 1,
+    "requires": [
+      "automation_extractor"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "industrialforegoing"
+  },
+  {
+    "id": "automation_processor",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Rubber Department",
+    "description": "Build a Latex Processing Unit and supply FE. Connect or fill its separate water and latex tanks. Use the side configuration if an input is blocked.",
+    "kind": "obtain",
+    "target": "industrialforegoing:latex_processing_unit",
+    "count": 1,
+    "requires": [
+      "automation_frame"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "industrialforegoing"
+  },
+  {
+    "id": "automation_rubber",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Procurement Gets Sticky",
+    "description": "Run the powered unit with 750 mB of latex and 500 mB of water per operation. This version produces Dry Rubber directly. Take one from the output.",
+    "kind": "obtain",
+    "target": "industrialforegoing:dryrubber",
+    "count": 1,
+    "requires": [
+      "automation_latex",
+      "automation_processor"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "industrialforegoing"
+  },
+  {
+    "id": "automation_plastic",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "A Permanent Fixture",
+    "description": "Smelt Dry Rubber in a furnace into Plastic. Leave room for a repeat batch before sending stock to dispatch.",
+    "kind": "obtain",
+    "target": "industrialforegoing:plastic",
+    "count": 1,
+    "requires": [
+      "automation_rubber"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "industrialforegoing"
+  },
+  {
+    "id": "automation_laser_node",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Logistics for the Chronically Unavailable",
+    "description": "Optional LaserIO branch. Put one Laser Node between two chests so each chest touches a separate face. This short route needs no linked nodes. Ex Deorum can supply quartz from sieved soul sand and clay from dust mixed with water.",
+    "kind": "obtain",
+    "target": "laserio:laser_node",
+    "count": 1,
+    "requires": [
+      "automation_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "laserio"
+  },
+  {
+    "id": "automation_item_cards",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Assign the Blame by Channel",
+    "description": "Obtain two Item Cards. Configure Extract on the face touching the source chest and Insert on the destination face. Use the same channel on both cards.",
+    "kind": "obtain",
+    "target": "laserio:card_item",
+    "count": 2,
+    "requires": [
+      "automation_laser_node"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "laserio"
+  },
+  {
+    "id": "automation_dispatch",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Irreconcilable Inventory Differences",
+    "description": "Player checklist. Start with an empty receiving chest. Load at least two Plastic (or another finished product) into the source. Watch LaserIO move both, then reload the source and confirm the transfer repeats. Claim once dispatch works without hand-carrying.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "automation_item_cards"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "laserio"
+  }
+]

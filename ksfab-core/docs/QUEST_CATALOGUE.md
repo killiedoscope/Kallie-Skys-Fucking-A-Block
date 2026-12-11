@@ -107,3 +107,21 @@ Chapter III’s nether-brick and magma-block access needs a full-pack survival c
 | The Floor Is Not Storage | storage_pickup | obtain sophisticatedbackpacks:pickup_upgrade | storage_backpack |
 | Expense Report, Physical Copy | storage_deposit | obtain sophisticatedbackpacks:deposit_upgrade | storage_backpack |
 | Inventory Acceptance Test | storage_finish | acknowledge | storage_intro |
+
+## V · Somebody Else's Fucking Problem
+
+10 bundled quests in the first slice. Industrial Foregoing and LaserIO have independently optional branches.
+The LaserIO dispatch milestone is a player checklist for repeated delivery. It can use the plastic from the production branch.
+
+| Quest | ID | Objective | Prerequisites |
+| --- | --- | --- | --- |
+| Somebody Else's Fucking Problem | automation_intro | acknowledge | None |
+| Pity Is a Building Material | automation_frame | obtain industrialforegoing:machine_frame_pity | automation_intro |
+| Tree on the Payroll | automation_extractor | obtain industrialforegoing:fluid_extractor | automation_frame |
+| Collect the Evidence | automation_latex | obtain industrialforegoing:latex_bucket | automation_extractor |
+| Rubber Department | automation_processor | obtain industrialforegoing:latex_processing_unit | automation_frame |
+| Procurement Gets Sticky | automation_rubber | obtain industrialforegoing:dryrubber | automation_latex, automation_processor |
+| A Permanent Fixture | automation_plastic | obtain industrialforegoing:plastic | automation_rubber |
+| Logistics for the Chronically Unavailable | automation_laser_node | obtain laserio:laser_node | automation_intro |
+| Assign the Blame by Channel | automation_item_cards | obtain laserio:card_item × 2 | automation_laser_node |
+| Irreconcilable Inventory Differences | automation_dispatch | acknowledge | automation_item_cards |
