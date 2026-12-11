@@ -206,3 +206,10 @@ pack checks, launch the existing **KSFAB Development** instance with the JAR.
   and seven at 2560×1440 (4), where the quest graph has that many rows.
 - The scaled drawing and click transforms were checked at multiple pan
   offsets. The build was staged in the existing KSFAB Development profile.
+
+## Industrial and technical advancements
+
+- Java 21 build and all six content validator tests passed. The installed-JAR
+  asset check resolved the new advancement icons in KSFAB Development.
+- The full dedicated probe booted and validated 283 quests. The ten new
+  placement and acquisition triggers still need in-game unlock checks.

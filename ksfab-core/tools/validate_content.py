@@ -102,7 +102,7 @@ def validate_advancements():
     return advancements
 
 
-def verify_installed(quests, mods):
+def verify_installed(quests, advancements, mods):
     """Cross-check new modded content against exact installed assets and advancement resources."""
     entries = set()
     for jar in sorted(mods.glob("*.jar")):
@@ -118,10 +118,17 @@ def verify_installed(quests, mods):
             reference = f"assets/{namespace}/models/item/{name}.json"
         require(reference in entries, f"{quest['id']}: installed JARs lack {reference}")
 
+    for identifier, advancement in advancements.items():
+        icon = advancement.get("display", {}).get("icon", {}).get("id", "")
+        if icon and not icon.startswith(("minecraft:", "ksfab_core:")):
+            namespace, name = icon.split(":", 1)
+            reference = f"assets/{namespace}/models/item/{name}.json"
+            require(reference in entries, f"{identifier}: installed JARs lack {reference}")
+
 
 def main():
     args = argparse.ArgumentParser(description=__doc__)
-    args.add_argument("--mods", type=Path, help="Cross-check new quest identifiers against installed JARs")
+    args.add_argument("--mods", type=Path, help="Cross-check quest and advancement references against installed JARs")
     options = args.parse_args()
     for path in RESOURCES.rglob("*.json"):
         load(path)
@@ -132,7 +139,7 @@ def main():
         if quest["kind"] == "advancement" and quest["target"].startswith("ksfab_core:"):
             require(quest["target"] in advancement_catalog, f"{quest['id']}: missing local advancement")
     if options.mods:
-        verify_installed(quests, options.mods)
+        verify_installed(quests, advancement_catalog, options.mods)
     for chapter, count in Counter(q["chapter"] for q in quests.values()).items():
         print(f"{count:3}  {chapter}")
     print(f"{len(quests)} quests, {len(advancement_catalog)} KSFAB advancements")

@@ -31,10 +31,10 @@ The source tree is in `ksfab-core/` inside the existing KSFAB modpack repository
 | A · Audit and stabilisation | Baseline build verified | Packwiz index and Prism mod filenames agree; Core is installed separately. See [Expansion audit](EXPANSION_AUDIT.md). Remaining regression work includes spawn thresholds, protection and 50-player testing. |
 | B · Shared infrastructure | In progress | Quest reload now rejects invalid catalogues as a unit, and administrator validation and CI content checks are present. Versioned employee statistics record ten fixed counters. Machine, production and island telemetry still need event contracts. |
 | C · Quest expansion | Partially implemented and runtime loaded | All ten chapters have content. Chapter V has 38 quests and Chapters VI–X have 28, 32, 24, 44 and 42. Automated operation proof and pack survival checks remain open. Chapter VII and VIII are under their target counts. |
-| D · Advancement expansion | Not started | Existing ten KSFAB advancements retained. Chapter III consumes IE's native achievement triggers. |
-| E · Difficulty and environmental systems | Not started | Industrial hazards, powered suppression, modifiers and additional Nightmare incidents. |
+| D · Advancement expansion | In progress | Twenty KSFAB advancements. New milestones detect actual block placement or item acquisition. Chapter III consumes IE's native achievement triggers. |
+| E · Difficulty and environmental systems | Deferred in part | Industrial hazards, powered spawn suppression and expanded Nightmare incidents are outside the current scope. |
 | F · Employee experience | In progress | Player and operator statistics commands are available. Configurable cosmetic ranks and audited assignment, handbook overview and measured statistics, and a bounded void report archive are available. Rank chat and tab presentation, correspondence, the remaining handbook pages, tip/audio framework, leaderboards and performance accounting remain open. |
-| G · Custom endgame | Not started | Component recipes, qualification evidence, completion tracking and replayability. |
+| G · Custom endgame | Deferred | Awaiting additional content before questbook and JEI integration. |
 | H · Discord and administration | Not started | Existing bridge retained; expanded operations, notifications and correspondence integrations remain open. |
 | I · Final validation | In progress | Unit coverage for content and full-pack dedicated Skyblock startup. Multiplayer coverage, migrations and performance targets still require verification. |
 
