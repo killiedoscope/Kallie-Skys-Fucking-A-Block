@@ -198,3 +198,11 @@ pack checks, launch the existing **KSFAB Development** instance with the JAR.
 - The test client later disconnected with a flying-disabled message. The Profile
   action and incident archive still need a complete in-game interaction test.
   The probe was saved and shut down.
+
+## Responsive quest map
+
+- Java 21 build passed. Layout math checked three complete node rows at
+  640×360 (GUI scale 2), five at 854×480 (2), 1280×720 (3) and 1920×1080 (4),
+  and seven at 2560×1440 (4), where the quest graph has that many rows.
+- The scaled drawing and click transforms were checked at multiple pan
+  offsets. The build was staged in the existing KSFAB Development profile.

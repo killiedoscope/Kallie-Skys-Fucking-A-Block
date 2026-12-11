@@ -42,14 +42,17 @@ public final class HandbookScreen extends Screen {
     private int listWidth;
     private int visibleRows;
     private boolean graph = true;
-    private int panX;
-    private int panY;
+    private double panX;
+    private double panY;
+    private float graphScale;
     private boolean dragging;
     private Map<String, Node> nodes = Map.of();
     private static final int NODE_WIDTH = 104;
     private static final int NODE_HEIGHT = 26;
     private static final int COLUMN_STEP = 122;
     private static final int ROW_STEP = 38;
+    private static final int GRAPH_PADDING = 6;
+    private static final int TARGET_MAP_ROWS = 5;
 
     private HandbookScreen(Screen parent, List<Row> rows, EmployeeProfile profile) {
         super(Component.translatable("item.ksfab_core.employee_handbook"));
@@ -60,16 +63,20 @@ public final class HandbookScreen extends Screen {
 
     @Override
     protected void init() {
-        panelWidth = Math.min(440, width - 12);
+        int margin = Math.clamp(width / 40, 6, 24);
+        panelWidth = width - 2 * margin;
         left = (width - panelWidth) / 2;
         top = 6;
-        listWidth = panelWidth * 45 / 100;
         visibleRows = Math.max(1, (height - 104) / 23);
         rebuild();
     }
 
     private void rebuild() {
         clearWidgets();
+        int detailsWidth = Math.clamp(panelWidth / 3, Math.min(132, panelWidth / 2), 300);
+        listWidth = graph ? panelWidth - detailsWidth : Math.min(300, panelWidth * 45 / 100);
+        int targetHeight = 2 * GRAPH_PADDING + (TARGET_MAP_ROWS - 1) * ROW_STEP + NODE_HEIGHT;
+        graphScale = Math.clamp((float) graphHeight() / targetHeight, 0.65f, 1.0f);
         if (profile != null) {
             addRenderableWidget(Button.builder(Component.literal(profilePage == null ? "Profile" : "Quests"), button -> {
                 profilePage = profilePage == null ? ProfilePage.OVERVIEW : null;
@@ -132,6 +139,7 @@ public final class HandbookScreen extends Screen {
                 .bounds(left + 6, height - 31, half, 20).build());
         addRenderableWidget(Button.builder(Component.literal(graph ? "List" : "Map"), button -> {
                     graph = !graph;
+                    detailOffset = 0;
                     rebuild();
                 }).bounds(left + 9 + half, height - 31, half, 20).build());
     }
@@ -160,8 +168,8 @@ public final class HandbookScreen extends Screen {
             return true;
         }
         if (graph && inGraph(x, y)) {
-            panX -= (int) (horizontal * 30 + (hasShiftDown() ? vertical * 40 : 0));
-            panY -= hasShiftDown() ? 0 : (int) (vertical * 30);
+            panX -= (horizontal * 30 + (hasShiftDown() ? vertical * 40 : 0)) / graphScale;
+            panY -= hasShiftDown() ? 0 : vertical * 30 / graphScale;
             clampPan();
             return true;
         }
@@ -207,8 +215,24 @@ public final class HandbookScreen extends Screen {
         return row.requires() == null ? List.of() : row.requires();
     }
 
+    private int graphLeft() {
+        return left + 6;
+    }
+
+    private int graphTop() {
+        return top + 52;
+    }
+
+    private int graphBottom() {
+        return height - 36;
+    }
+
+    private int graphHeight() {
+        return graphBottom() - graphTop();
+    }
+
     private boolean inGraph(double x, double y) {
-        return x >= left + 6 && x < left + 6 + listWidth && y >= top + 52 && y < height - 36;
+        return x >= graphLeft() && x < graphLeft() + listWidth && y >= graphTop() && y < graphBottom();
     }
 
     private void clampPan() {
@@ -218,19 +242,20 @@ public final class HandbookScreen extends Screen {
             endX = Math.max(endX, node.x + NODE_WIDTH);
             endY = Math.max(endY, node.y + NODE_HEIGHT);
         }
-        panX = Math.clamp(panX, 0, Math.max(0, endX + 12 - listWidth));
-        panY = Math.clamp(panY, 0, Math.max(0, endY + 12 - (height - top - 88)));
+        panX = Math.clamp(panX, 0, Math.max(0, endX + 2 * GRAPH_PADDING - listWidth / graphScale));
+        panY = Math.clamp(panY, 0, Math.max(0, endY + 2 * GRAPH_PADDING - graphHeight() / graphScale));
     }
 
     @Override
     public boolean mouseClicked(double x, double y, int button) {
-        if (graph && inGraph(x, y) && (button == 0 || button == 2)) {
+        if (profilePage == null && graph && inGraph(x, y) && (button == 0 || button == 2)) {
             dragging = true;
             if (button == 0) {
+                double mapX = (x - graphLeft()) / graphScale + panX - GRAPH_PADDING;
+                double mapY = (y - graphTop()) / graphScale + panY - GRAPH_PADDING;
                 for (Node node : nodes.values()) {
-                    int nx = left + 12 + node.x - panX;
-                    int ny = top + 58 + node.y - panY;
-                    if (x >= nx && x < nx + NODE_WIDTH && y >= ny && y < ny + NODE_HEIGHT) {
+                    if (mapX >= node.x && mapX < node.x + NODE_WIDTH
+                            && mapY >= node.y && mapY < node.y + NODE_HEIGHT) {
                         selected = node.row.id();
                         detailOffset = 0;
                         rebuild();
@@ -246,8 +271,8 @@ public final class HandbookScreen extends Screen {
     @Override
     public boolean mouseDragged(double x, double y, int button, double dx, double dy) {
         if (dragging) {
-            panX -= (int) dx;
-            panY -= (int) dy;
+            panX -= dx / graphScale;
+            panY -= dy / graphScale;
             clampPan();
             return true;
         }
@@ -264,20 +289,22 @@ public final class HandbookScreen extends Screen {
     }
 
     private void renderGraph(GuiGraphics g) {
-        int originX = left + 12 - panX;
-        int originY = top + 58 - panY;
-        g.enableScissor(left + 6, top + 52, left + 6 + listWidth, height - 36);
-        g.fill(left + 6, top + 52, left + 6 + listWidth, height - 36, 0xff181b1c);
+        g.enableScissor(graphLeft(), graphTop(), graphLeft() + listWidth, graphBottom());
+        g.fill(graphLeft(), graphTop(), graphLeft() + listWidth, graphBottom(), 0xff181b1c);
+        g.pose().pushPose();
+        g.pose().translate(graphLeft(), graphTop(), 0);
+        g.pose().scale(graphScale, graphScale, 1);
+        g.pose().translate(GRAPH_PADDING - panX, GRAPH_PADDING - panY, 0);
         for (Node node : nodes.values()) {
             for (String requirement : requirements(node.row)) {
                 Node parent = nodes.get(requirement);
                 if (parent == null) {
                     continue;
                 }
-                int fromX = originX + parent.x + NODE_WIDTH;
-                int fromY = originY + parent.y + NODE_HEIGHT / 2;
-                int toX = originX + node.x;
-                int toY = originY + node.y + NODE_HEIGHT / 2;
+                int fromX = parent.x + NODE_WIDTH;
+                int fromY = parent.y + NODE_HEIGHT / 2;
+                int toX = node.x;
+                int toY = node.y + NODE_HEIGHT / 2;
                 int bend = fromX + 8;
                 int colour = parent.row.status().equals("Claimed") ? 0xff72ab8a : 0xff596064;
                 g.fill(fromX, fromY, bend + 1, fromY + 1, colour);
@@ -286,8 +313,8 @@ public final class HandbookScreen extends Screen {
             }
         }
         for (Node node : nodes.values()) {
-            int x = originX + node.x;
-            int y = originY + node.y;
+            int x = node.x;
+            int y = node.y;
             int colour = switch (node.row.status()) {
                 case "Claimed" -> 0xff72ab8a;
                 case "Ready to claim" -> 0xffefbd6e;
@@ -299,6 +326,7 @@ public final class HandbookScreen extends Screen {
             g.drawString(font, font.plainSubstrByWidth(node.row.title(), NODE_WIDTH - 10), x + 5, y + 4, 0xfff3eee1, false);
             g.drawString(font, node.row.status(), x + 5, y + 15, colour, false);
         }
+        g.pose().popPose();
         g.disableScissor();
     }
 
