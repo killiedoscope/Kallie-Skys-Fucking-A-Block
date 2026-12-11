@@ -1,13 +1,13 @@
 name = "AdvancedAE"
-filename = "AdvancedAE-1.6.10-1.21.1.jar"
+filename = "AdvancedAE-1.6.12-1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "1b2269a2e2c9fbe465295f9cc50d1cefbd7b1414"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/rxYaglEe/versions/ablTMAjP/AdvancedAE-1.6.12-1.21.1.jar"
+hash-format = "sha512"
+hash = "ab61c57355649a967a0bcf6b9413cd6b62728d26e914543b3231eea33bde5571536bd589ae1ac026d46799711508c942284c3419e19ff5d5bf80f1045442f33a"
 
 [update]
-[update.curseforge]
-file-id = 7668664
-project-id = 1084104
+[update.modrinth]
+mod-id = "rxYaglEe"
+version = "ablTMAjP"
