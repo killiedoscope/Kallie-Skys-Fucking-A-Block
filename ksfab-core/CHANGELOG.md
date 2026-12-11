@@ -24,3 +24,5 @@
 - Added the Employee Handbook's pannable prerequisite map and starter coffee supply quest.
 - Made void penalties permanent for survival void deaths and enabled KSFAB advancement chat announcements.
 - Added a KSFAB Coffee creative inventory tab.
+- Added Chapter III for Immersive Engineering and Chapter IV for storage and backpacks.
+- Added strict quest catalog reloads, administrator validation, and automated content checks.

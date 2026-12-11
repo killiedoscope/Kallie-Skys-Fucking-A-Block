@@ -19,6 +19,11 @@ jobs:
           distribution: temurin
           java-version: '21'
       - uses: gradle/actions/setup-gradle@v4
+      - name: Validate quest and advancement resources
+        run: |
+          python3 -m unittest discover -s tools -v
+          python3 tools/validate_content.py
+        working-directory: ksfab-core
       - run: ./gradlew clean build
         working-directory: ksfab-core
       - uses: actions/upload-artifact@v4

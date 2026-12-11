@@ -1,0 +1,331 @@
+[
+  {
+    "id": "storage_intro",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "Premeditated Hoarding",
+    "description": "Set aside receiving, bulk storage and outgoing stock. Follow the storage branch that suits your factory. The others are optional.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": null
+  },
+  {
+    "id": "storage_drawer",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "Allocate the Blame",
+    "description": "Make an oak drawer for one bulk input. Install it separately from miscellaneous storage.",
+    "kind": "obtain",
+    "target": "functionalstorage:oak_1",
+    "count": 1,
+    "requires": [
+      "storage_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "functionalstorage"
+  },
+  {
+    "id": "storage_split",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "Two Places to Lose It",
+    "description": "Try a two-compartment drawer when your input has a small number of distinct products.",
+    "kind": "obtain",
+    "target": "functionalstorage:oak_2",
+    "count": 1,
+    "requires": [
+      "storage_drawer"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "functionalstorage"
+  },
+  {
+    "id": "storage_config",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "Lock the Filing Cabinet",
+    "description": "Obtain the Configuration Tool. Lock the drawer after assigning a representative item so an empty slot keeps its assignment.",
+    "kind": "obtain",
+    "target": "functionalstorage:configuration_tool",
+    "count": 1,
+    "requires": [
+      "storage_drawer"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "functionalstorage"
+  },
+  {
+    "id": "storage_link",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "Establish a Formal Relationship",
+    "description": "Make the Linking Tool. Set a controller as the destination and use the tool to link drawers as described by its tooltip.",
+    "kind": "obtain",
+    "target": "functionalstorage:linking_tool",
+    "count": 1,
+    "requires": [
+      "storage_drawer"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "functionalstorage"
+  },
+  {
+    "id": "storage_controller",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "The Department of Drawers",
+    "description": "Make a Storage Controller. Link the configured drawers before inserting anything into the controller.",
+    "kind": "obtain",
+    "target": "functionalstorage:storage_controller",
+    "count": 1,
+    "requires": [
+      "storage_link",
+      "storage_config"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "functionalstorage"
+  },
+  {
+    "id": "storage_extent",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "Management Expansion",
+    "description": "Add a controller extension where machines need an access point. Keep the link layout legible for troubleshooting.",
+    "kind": "obtain",
+    "target": "functionalstorage:controller_extension",
+    "count": 1,
+    "requires": [
+      "storage_controller"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "functionalstorage"
+  },
+  {
+    "id": "storage_upgrade",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "A Problem of Considerable Capacity",
+    "description": "Install a storage upgrade on a drawer with growing demand and compare the new capacity to its input rate.",
+    "kind": "obtain",
+    "target": "functionalstorage:copper_upgrade",
+    "count": 1,
+    "requires": [
+      "storage_drawer"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "functionalstorage"
+  },
+  {
+    "id": "storage_compact",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "Compacted Accounting",
+    "description": "Try a compacting drawer with a material that has reversible compression. Check the forms shown before committing a stockpile.",
+    "kind": "obtain",
+    "target": "functionalstorage:compacting_drawer",
+    "count": 1,
+    "requires": [
+      "storage_controller"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "functionalstorage"
+  },
+  {
+    "id": "storage_drawer_finish",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "Bulk Acceptance Test",
+    "description": "Obtain a Puller Upgrade. Configure it with a small test inventory before routing a live production line.",
+    "kind": "obtain",
+    "target": "functionalstorage:puller_upgrade",
+    "count": 1,
+    "requires": [
+      "storage_controller"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "functionalstorage"
+  },
+  {
+    "id": "storage_chest",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "Your Entire Net Worth, Categorised",
+    "description": "Try a Sophisticated Chest for mixed stock. Assign a clear position for factory output.",
+    "kind": "obtain",
+    "target": "sophisticatedstorage:chest",
+    "count": 1,
+    "requires": [
+      "storage_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "sophisticatedstorage"
+  },
+  {
+    "id": "storage_barrel",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "One Barrel per Department",
+    "description": "Compare a barrel layout with a chest layout. Keep the transfer faces accessible.",
+    "kind": "obtain",
+    "target": "sophisticatedstorage:barrel",
+    "count": 1,
+    "requires": [
+      "storage_chest"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "sophisticatedstorage"
+  },
+  {
+    "id": "storage_stack",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "Capacity Is a Management Decision",
+    "description": "Make a stack upgrade. Check how it changes capacity before increasing the number of units in the bus.",
+    "kind": "obtain",
+    "target": "sophisticatedstorage:stack_upgrade_tier_1",
+    "count": 1,
+    "requires": [
+      "storage_chest"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "sophisticatedstorage"
+  },
+  {
+    "id": "storage_filter",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "Organised Financial Misconduct",
+    "description": "Make a filter upgrade and test accepted and rejected items in a low-volume setup.",
+    "kind": "obtain",
+    "target": "sophisticatedstorage:filter_upgrade",
+    "count": 1,
+    "requires": [
+      "storage_chest"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "sophisticatedstorage"
+  },
+  {
+    "id": "storage_storage_controller",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "An Organisational Chart with Ports",
+    "description": "Make a Sophisticated Storage Controller. Connect only the containers you intend to expose to automation.",
+    "kind": "obtain",
+    "target": "sophisticatedstorage:controller",
+    "count": 1,
+    "requires": [
+      "storage_chest"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "sophisticatedstorage"
+  },
+  {
+    "id": "storage_storage_link",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "An Off-site Filing Cabinet",
+    "description": "Obtain a Storage Link for a disconnected container. Verify its connection in the storage interface.",
+    "kind": "obtain",
+    "target": "sophisticatedstorage:storage_link",
+    "count": 1,
+    "requires": [
+      "storage_storage_controller"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "sophisticatedstorage"
+  },
+  {
+    "id": "storage_hopper",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "Inventory Management Has Entered Management",
+    "description": "Obtain a Hopper Upgrade. Test its configured direction and filter before hooking up manufacturing.",
+    "kind": "obtain",
+    "target": "sophisticatedstorage:hopper_upgrade",
+    "count": 1,
+    "requires": [
+      "storage_filter"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "sophisticatedstorage"
+  },
+  {
+    "id": "storage_backpack",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "Portable Real Estate",
+    "description": "Craft a backpack for tools and repair stock. It is separate from fixed factory storage.",
+    "kind": "obtain",
+    "target": "sophisticatedbackpacks:backpack",
+    "count": 1,
+    "requires": [
+      "storage_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "sophisticatedbackpacks"
+  },
+  {
+    "id": "storage_iron_pack",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "One More Pocket",
+    "description": "Upgrade the backpack to iron if you need more room. Keep frequently used tools in a predictable location.",
+    "kind": "obtain",
+    "target": "sophisticatedbackpacks:iron_backpack",
+    "count": 1,
+    "requires": [
+      "storage_backpack"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "sophisticatedbackpacks"
+  },
+  {
+    "id": "storage_pickup",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "The Floor Is Not Storage",
+    "description": "Obtain a Pickup Upgrade and test it with low-value items first. Configure exclusions if it competes with your normal hotbar workflow.",
+    "kind": "obtain",
+    "target": "sophisticatedbackpacks:pickup_upgrade",
+    "count": 1,
+    "requires": [
+      "storage_backpack"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "sophisticatedbackpacks"
+  },
+  {
+    "id": "storage_deposit",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "Expense Report, Physical Copy",
+    "description": "Use a Deposit Upgrade to send a known set of items to a test container. Compare the inventory before and after.",
+    "kind": "obtain",
+    "target": "sophisticatedbackpacks:deposit_upgrade",
+    "count": 1,
+    "requires": [
+      "storage_backpack"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "sophisticatedbackpacks"
+  },
+  {
+    "id": "storage_finish",
+    "chapter": "IV · Premeditated Hoarding",
+    "title": "Inventory Acceptance Test",
+    "description": "Choose a storage branch, then test one routed input, one retrieval, and one overflow case. Acknowledge once your chosen setup passes.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "storage_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": null
+  }
+]

@@ -25,3 +25,5 @@ Operators can replace a pending quest's item reward for an online player with
 `/ksfab quest reward override <player> <quest> <item> <count>`. `inspect`
 and `reset` take the player and quest. The override uses the player's quest
 record and keeps prior claim status.
+
+Run /ksfab quests validate as an operator after /reload. Malformed JSON, missing advancement resources, and invalid graph relationships retain the last valid catalogue. See [Quest catalogue](QUEST_CATALOGUE.md).

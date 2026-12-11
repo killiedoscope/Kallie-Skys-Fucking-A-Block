@@ -139,3 +139,18 @@ pack checks, launch the existing **KSFAB Development** instance with the JAR.
 - A disposable test configuration still contained the previous false void
   toggle before launch. A survival void death applied the configured penalty,
   returned survivors and the handbook, and produced a new incident report.
+
+## Major expansion quest slice
+
+- The clean baseline and expansion Java 21 builds passed.
+- All six content validator tests passed. The installed-JAR cross-check
+  confirmed all new item model and advancement resource identifiers.
+- A dedicated NeoForge 21.1.265 development run with Immersive Engineering,
+  Ex Deorum, Functional Storage, Sophisticated Storage, Sophisticated Backpacks,
+  Sophisticated Core and Titanium loaded 75 quests across four chapters.
+- A disposable datapack replaced Chapter III with malformed JSON. Reload
+  logged the failing file, retained the active catalogue and made the
+  administrator validation command report the error. Disabling the fixture
+  restored a clean 75-quest validation result.
+- Actual formation triggers are defined by the installed IE assets; a full
+  survival playthrough and production automation proof remain open.

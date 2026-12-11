@@ -1,7 +1,7 @@
 package dev.ksfab.core.quests;
 
 import com.google.gson.Gson;
-import com.google.gson.JsonElement;
+import com.google.gson.JsonParser;
 import com.mojang.logging.LogUtils;
 import dev.ksfab.core.handbook.Handbooks;
 import dev.ksfab.core.administration.Audit;
@@ -26,7 +26,9 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.server.packs.resources.ResourceManager;
-import net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener;
+import net.minecraft.server.packs.resources.SimplePreparableReloadListener;
+import net.minecraft.resources.FileToIdConverter;
+import net.neoforged.neoforge.event.server.ServerStoppedEvent;
 import net.minecraft.util.profiling.ProfilerFiller;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.item.ItemStack;
@@ -42,6 +44,9 @@ public final class Quests {
     private static final int MAX_QUESTS = 128;
     private static final Map<ServerPlayer, Integer> INVENTORY_STATE = new WeakHashMap<>();
     private static volatile Map<String, Definition> definitions = Map.of();
+    private static volatile String validationError;
+    private static final FileToIdConverter QUEST_FILES = FileToIdConverter.json("employee_quests");
+    private static final FileToIdConverter ADVANCEMENT_FILES = FileToIdConverter.json("advancement");
 
     private Quests() {}
 
@@ -49,6 +54,11 @@ public final class Quests {
         var bus = NeoForge.EVENT_BUS;
         bus.addListener(Quests::commands);
         bus.<AddReloadListenerEvent>addListener(event -> event.addListener(new Loader()));
+        bus.<ServerStoppedEvent>addListener(event -> {
+            definitions = Map.of();
+            validationError = null;
+            INVENTORY_STATE.clear();
+        });
         bus.<PlayerEvent.ItemCraftedEvent>addListener(event -> {
             if (event.getEntity() instanceof ServerPlayer player) {
                 ItemStack stack = event.getCrafting();
@@ -168,6 +178,18 @@ public final class Quests {
     }
 
     private static void commands(RegisterCommandsEvent event) {
+        event.getDispatcher().register(Commands.literal("ksfab").requires(source -> source.hasPermission(2))
+                .then(Commands.literal("quests").then(Commands.literal("validate").executes(context -> {
+                    if (validationError != null) {
+                        context.getSource().sendFailure(Component.literal("Quest reload rejected: " + validationError));
+                        return 0;
+                    }
+                    int quests = definitions.size();
+                    long chapters = definitions.values().stream().map(Definition::chapter).distinct().count();
+                    context.getSource().sendSuccess(() -> Component.literal("Validated " + quests
+                            + " active quests in " + chapters + " chapters."), false);
+                    return quests;
+                }))));
         var root = Commands.literal("reward");
         for (String action : List.of("inspect", "override", "reset")) {
             var quest = Commands.argument("quest", StringArgumentType.word());
@@ -249,17 +271,19 @@ public final class Quests {
         return quests.getCompound(id);
     }
 
-    private static void validate(Definition q) {
-        if (q.id == null || !q.id.matches("[a-z0-9_]{1,48}") || q.chapter == null || q.chapter.length() > 64
-                || q.title == null || q.title.length() > 96 || q.description == null || q.description.length() > 512
-                || q.requires == null || q.requires.size() > 32 || q.count < 1 || q.count > 10_000 || q.rewardCount < 0 || q.rewardCount > 64) {
+    private static void validate(Definition q, ResourceManager resources) {
+        if (q.id == null || !q.id.matches("[a-z0-9_]{1,48}") || q.chapter == null || q.chapter.isBlank() || q.chapter.length() > 64
+                || q.title == null || q.title.isBlank() || q.title.length() > 96 || q.description == null || q.description.length() > 512
+                || q.kind == null || q.target == null || q.requires == null || q.requires.size() > 32
+                || new HashSet<>(q.requires).size() != q.requires.size() || q.count < 1 || q.count > 10_000 || q.rewardCount < 0 || q.rewardCount > 64) {
             throw new IllegalArgumentException("Invalid quest fields: " + q.id);
         }
         boolean valid = switch (q.kind) {
             case "obtain", "craft" -> BuiltInRegistries.ITEM.containsKey(ResourceLocation.parse(q.target));
             case "kill" -> "*".equals(q.target) || BuiltInRegistries.ENTITY_TYPE.containsKey(ResourceLocation.parse(q.target));
             case "acknowledge" -> q.count == 1;
-            case "advancement" -> q.count == 1 && ResourceLocation.tryParse(q.target) != null;
+            case "advancement" -> q.count == 1
+                    && resources.getResource(ADVANCEMENT_FILES.idToFile(ResourceLocation.parse(q.target))).isPresent();
             case "milestone" -> q.count == 1 && "renewable_stone".equals(q.target);
             default -> false;
         };
@@ -290,36 +314,53 @@ public final class Quests {
         done.add(id);
     }
 
-    private static final class Loader extends SimpleJsonResourceReloadListener {
-        Loader() {
-            super(GSON, "employee_quests");
-        }
+    private record ReloadResult(Map<String, Definition> catalog, String error) {}
 
+    private static final class Loader extends SimplePreparableReloadListener<ReloadResult> {
         @Override
-        protected void apply(Map<ResourceLocation, JsonElement> resources, ResourceManager manager, ProfilerFiller profiler) {
-            try {
-                Map<String, Definition> loaded = new LinkedHashMap<>();
-                for (var entry : resources.entrySet().stream().sorted(Map.Entry.comparingByKey()).toList()) {
-                    for (var element : entry.getValue().getAsJsonArray()) {
+        protected ReloadResult prepare(ResourceManager resources, ProfilerFiller profiler) {
+            Map<String, Definition> loaded = new LinkedHashMap<>();
+            for (var entry : QUEST_FILES.listMatchingResources(resources).entrySet().stream()
+                    .sorted(Map.Entry.comparingByKey()).toList()) {
+                try (var reader = entry.getValue().openAsReader()) {
+                    for (var element : JsonParser.parseReader(reader).getAsJsonArray()) {
                         Definition definition = GSON.fromJson(element, Definition.class);
                         if (definition.mod != null && !net.neoforged.fml.ModList.get().isLoaded(definition.mod)) {
                             continue;
                         }
-                        validate(definition);
+                        validate(definition, resources);
                         if (loaded.putIfAbsent(definition.id, definition) != null || loaded.size() > MAX_QUESTS) {
                             throw new IllegalArgumentException("Duplicate quest ID or too many quests: " + definition.id);
                         }
                     }
+                } catch (java.io.IOException | RuntimeException exception) {
+                    return new ReloadResult(Map.of(), entry.getKey() + " · " + exception.getMessage());
+                }
+            }
+            try {
+                if (loaded.isEmpty()) {
+                    throw new IllegalArgumentException("No active quests found");
                 }
                 Set<String> done = new HashSet<>();
                 for (String id : loaded.keySet()) {
                     visit(id, loaded, new HashSet<>(), done);
                 }
-                definitions = java.util.Collections.unmodifiableMap(loaded);
-                INVENTORY_STATE.clear();
+                return new ReloadResult(java.util.Collections.unmodifiableMap(loaded), null);
             } catch (RuntimeException exception) {
-                LogUtils.getLogger().error("Keeping previous KSFAB quest definitions because validation failed", exception);
+                return new ReloadResult(Map.of(), exception.getMessage());
             }
+        }
+
+        @Override
+        protected void apply(ReloadResult result, ResourceManager resources, ProfilerFiller profiler) {
+            validationError = result.error;
+            if (result.error != null) {
+                LogUtils.getLogger().error("Keeping previous KSFAB quest definitions because validation failed: {}", result.error);
+                return;
+            }
+            definitions = result.catalog;
+            INVENTORY_STATE.clear();
+            LogUtils.getLogger().info("Loaded {} validated KSFAB quests", definitions.size());
         }
     }
 

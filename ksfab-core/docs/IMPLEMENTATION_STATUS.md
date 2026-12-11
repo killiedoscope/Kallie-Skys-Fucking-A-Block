@@ -11,7 +11,7 @@ This is a development build. See [Testing](TESTING.md) for what was exercised.
 | Islands | Partially implemented | Skyblock Builder solo allocation and island index. Invitations, join requests and leaving are restricted. Legacy shared teams require explicit administrator migration |
 | Geology | Partially implemented | Ex Deorum pebble drops and recipe integration, lava/water generator proof, persistent milestone and administrator controls. Modded generator recognition and transaction-level mining tests remain open |
 | Handbook | Partially tested | Custom UUID-bound item, first-join issuance, queued delivery when inventory is full, online issue/inspect/revoke and ordinary-death retention. Offline replacement commands and access audit review remain open |
-| Quests | Partially implemented | Two JSON chapters, a pannable prerequisite map and scrollable list, obtain/craft/kill/acknowledge/milestone/advancement tracking, and one inventory item reward per quest. Online item reward overrides are available. Chapter artwork, advanced objectives/rewards, offline tooling, and restart/reload regression coverage remain open |
+| Quests | Partially implemented | Four JSON chapters and 75 bundled quests, a pannable prerequisite map and scrollable list, obtain/craft/kill/acknowledge/milestone/advancement tracking, and one inventory item reward per quest. Online item reward overrides are available. Chapter artwork, advanced objectives/rewards, offline tooling, and playthrough coverage remain open |
 | Void and incident reports | Enabled for survival void deaths | Inventory loss and recovery modes, personal tiers, protected items and written reports. Curios, report statistics, full-inventory, disconnect and crash cases need coverage |
 | Nightmare events | Partially implemented | Saved, weighted player schedules, two concurrent events per player, and six events. Population-cap increase, full starter inventory policy and scheduler validation remain open |
 | Administration | Partially implemented | Player and location diagnostics and audit entries for implemented administrative actions. Troll commands and advanced diagnostics remain open |
@@ -22,3 +22,20 @@ This is a development build. See [Testing](TESTING.md) for what was exercised.
 | Full modpack and production capacity | Untested | Full pack on a dedicated host and 50 concurrent players on 12 GB remain unverified |
 
 The source tree is in `ksfab-core/` inside the existing KSFAB modpack repository.
+
+
+## Major expansion ledger
+
+| Phase | Status | Evidence and next unit |
+| --- | --- | --- |
+| A · Audit and stabilisation | Baseline build verified | Packwiz index and Prism mod filenames agree; Core is installed separately. See [Expansion audit](EXPANSION_AUDIT.md). Remaining regression work includes spawn thresholds, protection and 50-player testing. |
+| B · Shared infrastructure | In progress | Quest reload now rejects invalid catalogues as a unit, and administrator validation and CI content checks are present. Next unit is UUID-scoped persistent employee statistics and event contracts. |
+| C · Quest expansion | Partially implemented and runtime loaded | Four chapters, including 27 industry and 22 storage quests. Installed mod references verified. Chapters V–X, independent completion evidence for energy and production, and complete survival playthroughs remain open. |
+| D · Advancement expansion | Not started | Existing ten KSFAB advancements retained. Chapter III consumes IE's native achievement triggers. |
+| E · Difficulty and environmental systems | Not started | Industrial hazards, powered suppression, modifiers and additional Nightmare incidents. |
+| F · Employee experience | Not started | Employee reports and ranks, dashboard, incident archive, mail, tip/audio framework, leaderboards and performance accounting. |
+| G · Custom endgame | Not started | Component recipes, qualification evidence, completion tracking and replayability. |
+| H · Discord and administration | Not started | Existing bridge retained; expanded operations, notifications and correspondence integrations remain open. |
+| I · Final validation | In progress | Unit coverage for content and dedicated catalogue startup. Full-pack multiplayer, migrations and performance targets still require verification. |
+
+[Quest catalogue](QUEST_CATALOGUE.md)
