@@ -225,3 +225,13 @@ pack checks, launch the existing **KSFAB Development** instance with the JAR.
   the server listed all three retained messages with their expected statuses.
 - The JAR was staged in KSFAB Development. Prism's component metadata failure
   prevented checking the inbox and mark-as-read interaction in the client.
+
+## Discord presence and chat ranks
+
+- The Java 21 build and six content-validator tests passed. The full dedicated
+  probe booted on NeoForge 21.1.268 and loaded 283 quests.
+- The Java IPC implementation completed a live handshake with desktop Discord
+  using the KSFAB Application ID. Discord acknowledged the test activity with
+  both the expected title and state.
+- The rank prefix is applied to the chat sender component. A player-to-player
+  chat exchange with the updated JAR remains to be tested in-game.

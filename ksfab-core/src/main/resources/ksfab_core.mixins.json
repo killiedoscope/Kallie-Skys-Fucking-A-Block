@@ -17,7 +17,8 @@
     "VanishJoinMixin",
     "VanishLeaveMixin",
     "VanishListMixin",
-    "VanishStatusMixin"
+    "VanishStatusMixin",
+    "RankChatMixin"
   ],
   "injectors": {
     "defaultRequire": 1

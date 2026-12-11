@@ -11,6 +11,8 @@ import java.util.Locale;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.commands.arguments.EntityArgument;
+import net.minecraft.ChatFormatting;
+import net.minecraft.network.chat.ChatType;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.ListTag;
 import net.minecraft.nbt.Tag;
@@ -29,9 +31,14 @@ public final class EmployeeRanks {
     private static final EnumMap<Rank, ModConfigSpec.ConfigValue<List<? extends String>>> REQUIRED =
             new EnumMap<>(Rank.class);
     public static final ModConfigSpec SPEC;
+    private static final ModConfigSpec.BooleanValue SHOW_IN_CHAT;
+    private static final ModConfigSpec.EnumValue<ChatFormatting> CHAT_COLOR;
 
     static {
         var builder = new ModConfigSpec.Builder();
+        SHOW_IN_CHAT = builder.define("showInChat", true);
+        CHAT_COLOR = builder.defineEnum("chatRankColor", ChatFormatting.GOLD,
+                java.util.Arrays.stream(ChatFormatting.values()).filter(ChatFormatting::isColor).toArray(ChatFormatting[]::new));
         builder.comment("Quest IDs that must be claimed together. Empty lists disable automatic qualification.")
                 .push("requiredQuests");
         requirement(builder, Rank.LABOURER, "independence", "labour", "iron");
@@ -70,6 +77,16 @@ public final class EmployeeRanks {
         var data = player.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG).getCompound(DATA);
         String override = data.getString("override");
         return Rank.read(override.isEmpty() ? data.getString("earned") : override).label;
+    }
+
+    public static ChatType.Bound decorateChat(ServerPlayer player, ChatType.Bound chat) {
+        if (!SHOW_IN_CHAT.get()) {
+            return chat;
+        }
+        var name = Component.empty()
+                .append(Component.literal("[" + label(player) + "] ").withStyle(CHAT_COLOR.get()))
+                .append(chat.name());
+        return new ChatType.Bound(chat.chatType(), name, chat.targetName());
     }
 
     public static void refresh(ServerPlayer player) {

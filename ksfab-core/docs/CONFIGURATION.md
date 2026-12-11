@@ -104,3 +104,7 @@ Earned ranks persist, and operator overrides and their removal are audited.
 default of 24. Each world keeps mail in `data/ksfab_management_mail.dat`.
 Archived mail counts toward retention. Delivery removes the oldest records
 after the mailbox exceeds the configured limit.
+
+The ranks config also exposes `showInChat` and `chatRankColor`. The
+prefix decorates the sender's display name in ordinary player chat.
+Private messages, announcements and command output keep their own formatting.

@@ -11,6 +11,7 @@ import dev.ksfab.core.advancements.CompanyAdvancements;
 import dev.ksfab.core.administration.Diagnostics;
 import dev.ksfab.core.configuration.CombatConfig;
 import dev.ksfab.core.configuration.MutationConfig;
+import dev.ksfab.core.configuration.PresenceConfig;
 import dev.ksfab.core.mutations.AeronauticalEngineer;
 import dev.ksfab.core.mutations.Demolitionist;
 import dev.ksfab.core.mutations.MutationCommands;
@@ -38,6 +39,7 @@ public final class KSFABCore {
 
     public KSFABCore(ModContainer container) {
         container.registerConfig(ModConfig.Type.SERVER, CombatConfig.SPEC);
+        container.registerConfig(ModConfig.Type.CLIENT, PresenceConfig.SPEC, "ksfab_core-presence.toml");
         container.registerConfig(ModConfig.Type.SERVER, MutationConfig.SPEC, "ksfab_core-mutations.toml");
         NeoForge.EVENT_BUS.addListener(AeronauticalEngineer::onJoin);
         NeoForge.EVENT_BUS.addListener(Demolitionist::onJoin);

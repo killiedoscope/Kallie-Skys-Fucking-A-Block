@@ -34,3 +34,5 @@
   profile with measured statistics and a persistent archive of void reports.
 - Added management correspondence with an Employee Handbook inbox, persistent
   read and archive status, and audited staff delivery commands.
+- Added configurable employee rank prefixes in normal player chat.
+- Added client Rich Presence for desktop Discord on Linux and macOS.
