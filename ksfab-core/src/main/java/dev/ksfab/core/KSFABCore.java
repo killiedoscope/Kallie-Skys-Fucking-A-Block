@@ -1,5 +1,6 @@
 package dev.ksfab.core;
 
+import dev.ksfab.core.statistics.EmployeeRanks;
 import dev.ksfab.core.statistics.EmployeeStatistics;
 import dev.ksfab.core.events.NightmareDirector;
 import dev.ksfab.core.coffee.Coffee;
@@ -58,6 +59,8 @@ public final class KSFABCore {
         container.registerConfig(ModConfig.Type.SERVER, Coffee.SPEC, "ksfab_core-coffee.toml");
         Quests.register();
         EmployeeStatistics.register();
+        container.registerConfig(ModConfig.Type.SERVER, EmployeeRanks.SPEC, "ksfab_core-ranks.toml");
+        EmployeeRanks.register();
         CompanyAdvancements.register();
         NeoForge.EVENT_BUS.addListener(Diagnostics::register);
         container.getEventBus().addListener(QuestNetwork::register);

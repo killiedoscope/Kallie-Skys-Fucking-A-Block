@@ -2,6 +2,9 @@ package dev.ksfab.core.client;
 
 import dev.ksfab.core.KSFABCore;
 import dev.ksfab.core.quests.QuestNetwork;
+import dev.ksfab.core.quests.QuestNetwork.EmployeeProfile;
+import java.time.Instant;
+import java.util.ArrayList;
 import dev.ksfab.core.quests.Quests.Row;
 import java.util.Arrays;
 import java.util.List;
@@ -25,8 +28,13 @@ import net.neoforged.neoforge.network.PacketDistributor;
 public final class HandbookScreen extends Screen {
     private final Screen parent;
     private List<Row> rows;
+    private EmployeeProfile profile;
+    private ProfilePage profilePage;
+    private int profileOffset;
     private int chapter;
     private int offset;
+    private int detailOffset;
+    private int detailMaxOffset;
     private String selected;
     private int left;
     private int top;
@@ -43,10 +51,11 @@ public final class HandbookScreen extends Screen {
     private static final int COLUMN_STEP = 122;
     private static final int ROW_STEP = 38;
 
-    private HandbookScreen(Screen parent, List<Row> rows) {
+    private HandbookScreen(Screen parent, List<Row> rows, EmployeeProfile profile) {
         super(Component.translatable("item.ksfab_core.employee_handbook"));
         this.parent = parent;
         this.rows = rows;
+        this.profile = profile;
     }
 
     @Override
@@ -61,6 +70,26 @@ public final class HandbookScreen extends Screen {
 
     private void rebuild() {
         clearWidgets();
+        if (profile != null) {
+            addRenderableWidget(Button.builder(Component.literal(profilePage == null ? "Profile" : "Quests"), button -> {
+                profilePage = profilePage == null ? ProfilePage.OVERVIEW : null;
+                profileOffset = 0;
+                rebuild();
+            }).bounds(left + 7, top + 6, 46, 18).build());
+        }
+        if (profilePage != null) {
+            int tabWidth = (panelWidth - 14) / ProfilePage.values().length;
+            for (ProfilePage page : ProfilePage.values()) {
+                var tab = Button.builder(Component.literal(page.title), button -> {
+                    profilePage = page;
+                    profileOffset = 0;
+                    rebuild();
+                }).bounds(left + 7 + page.ordinal() * tabWidth, top + 28, tabWidth - 2, 18).build();
+                tab.active = profilePage != page;
+                addRenderableWidget(tab);
+            }
+            return;
+        }
         var chapters = rows.stream().map(Row::chapter).distinct().toList();
         if (chapters.isEmpty()) {
             return;
@@ -82,6 +111,7 @@ public final class HandbookScreen extends Screen {
             String text = font.plainSubstrByWidth(row.title(), listWidth - 17);
             addRenderableWidget(Button.builder(Component.literal(text), button -> {
                         selected = row.id();
+                        detailOffset = 0;
                         rebuild();
                     }).bounds(left + 6, top + 52 + 23 * (i - offset), listWidth, 20)
                     .tooltip(net.minecraft.client.gui.components.Tooltip.create(Component.literal(row.title() + " · " + row.status())))
@@ -112,11 +142,23 @@ public final class HandbookScreen extends Screen {
         panX = 0;
         panY = 0;
         selected = null;
+        detailOffset = 0;
         rebuild();
     }
 
     @Override
     public boolean mouseScrolled(double x, double y, double horizontal, double vertical) {
+        if (profilePage != null) {
+            if (vertical != 0) {
+                profileOffset = Math.clamp(profileOffset + (vertical > 0 ? -1 : 1),
+                        0, Math.max(0, profileLines().size() - visibleProfileLines()));
+            }
+            return true;
+        }
+        if (x >= left + listWidth + 13 && x < left + panelWidth && y >= top + 52 && y < height - 37) {
+            detailOffset = Math.clamp(detailOffset - (int) Math.signum(vertical) * 20, 0, detailMaxOffset);
+            return true;
+        }
         if (graph && inGraph(x, y)) {
             panX -= (int) (horizontal * 30 + (hasShiftDown() ? vertical * 40 : 0));
             panY -= hasShiftDown() ? 0 : (int) (vertical * 30);
@@ -190,6 +232,7 @@ public final class HandbookScreen extends Screen {
                     int ny = top + 58 + node.y - panY;
                     if (x >= nx && x < nx + NODE_WIDTH && y >= ny && y < ny + NODE_HEIGHT) {
                         selected = node.row.id();
+                        detailOffset = 0;
                         rebuild();
                         break;
                     }
@@ -271,6 +314,20 @@ public final class HandbookScreen extends Screen {
         graphics.fill(left, top, left + panelWidth, height - 6, 0xf0232627);
         graphics.fill(left, top, left + panelWidth, top + 3, 0xffd49030);
         graphics.drawCenteredString(font, title, width / 2, top + 10, 0xf9ddb1);
+        if (profilePage != null) {
+            var lines = profileLines();
+            profileOffset = Math.min(profileOffset, Math.max(0, lines.size() - visibleProfileLines()));
+            int y = top + 54;
+            for (int i = profileOffset; i < lines.size() && i < profileOffset + visibleProfileLines(); i++) {
+                graphics.drawString(font, font.plainSubstrByWidth(lines.get(i), panelWidth - 20),
+                        left + 10, y, 0xffffff, false);
+                y += 13;
+            }
+            for (var renderable : renderables) {
+                renderable.render(graphics, mouseX, mouseY, partialTick);
+            }
+            return;
+        }
         var chapters = rows.stream().map(Row::chapter).distinct().toList();
         if (chapters.isEmpty()) {
             graphics.drawCenteredString(font, "No quest chapters loaded.", width / 2, top + 35, 0xffffff);
@@ -283,9 +340,10 @@ public final class HandbookScreen extends Screen {
         }
         detail().ifPresent(row -> {
             int x = left + listWidth + 17;
-            int y = top + 54;
+            int contentTop = top + 54;
+            int y = contentTop - detailOffset;
             int space = panelWidth - listWidth - 22;
-            graphics.enableScissor(x, y, left + panelWidth - 5, height - 37);
+            graphics.enableScissor(x, contentTop, left + panelWidth - 5, height - 37);
             for (var line : font.split(Component.literal(row.title()), space)) {
                 graphics.drawString(font, line, x, y, 0xf9ddb1, false);
                 y += 10;
@@ -315,10 +373,57 @@ public final class HandbookScreen extends Screen {
                     graphics.drawString(font, stack.getHoverName(), x + 19, y + 22, 0xd5d9d9, false);
                 }
             }
+            detailMaxOffset = Math.max(0, y + detailOffset + (row.rewardCount() > 0 ? 36 : 17) - (height - 37));
+            detailOffset = Math.min(detailOffset, detailMaxOffset);
             graphics.disableScissor();
         });
         for (var renderable : renderables) {
             renderable.render(graphics, mouseX, mouseY, partialTick);
+        }
+    }
+
+    private int visibleProfileLines() {
+        return Math.max(1, (height - top - 65) / 13);
+    }
+
+    private List<String> profileLines() {
+        List<String> lines = new ArrayList<>();
+        switch (profilePage) {
+            case OVERVIEW -> {
+                lines.add("Employee · " + profile.name());
+                lines.add("Rank · " + profile.rank());
+                lines.add("Difficulty · " + profile.difficulty());
+                lines.add("Handbook copy · " + profile.issue());
+                lines.add("Quests claimed · " + profile.claimed() + " / " + profile.quests());
+            }
+            case STATISTICS -> {
+                profile.statistics().forEach((label, count) -> lines.add(label + " · " + count));
+                if (lines.isEmpty()) {
+                    lines.add("No employee statistics measured yet.");
+                }
+            }
+            case INCIDENTS -> {
+                for (var incident : profile.incidents()) {
+                    lines.add("Void report #" + incident.number() + " · " + Instant.ofEpochSecond(incident.timestamp()));
+                    lines.add(incident.difficulty() + " · " + incident.retained() + " returned · "
+                            + incident.destroyed() + " permanently lost");
+                    lines.add("");
+                }
+                if (lines.isEmpty()) {
+                    lines.add("No void reports on file.");
+                }
+            }
+        }
+        return lines;
+    }
+
+    private enum ProfilePage {
+        OVERVIEW("Overview"), STATISTICS("Statistics"), INCIDENTS("Void reports");
+
+        private final String title;
+
+        ProfilePage(String title) {
+            this.title = title;
         }
     }
 
@@ -344,15 +449,28 @@ public final class HandbookScreen extends Screen {
                 return;
             }
             var payload = QuestNetwork.take(connection.getConnection());
+            if (payload == null && !(minecraft.screen instanceof HandbookScreen)) {
+                return;
+            }
+            var profilePayload = QuestNetwork.takeProfile(connection.getConnection());
+            EmployeeProfile profile = profilePayload == null ? null
+                    : QuestNetwork.JSON.fromJson(profilePayload.json(), EmployeeProfile.class);
             if (payload == null) {
+                if (profile != null && minecraft.screen instanceof HandbookScreen screen) {
+                    screen.profile = profile;
+                    screen.rebuild();
+                }
                 return;
             }
             List<Row> rows = Arrays.asList(QuestNetwork.JSON.fromJson(payload.rows(), Row[].class));
             if (minecraft.screen instanceof HandbookScreen screen) {
                 screen.rows = rows;
+                if (profile != null) {
+                    screen.profile = profile;
+                }
                 screen.rebuild();
             } else if (payload.open()) {
-                minecraft.setScreen(new HandbookScreen(minecraft.screen, rows));
+                minecraft.setScreen(new HandbookScreen(minecraft.screen, rows, profile));
             }
         }
     }

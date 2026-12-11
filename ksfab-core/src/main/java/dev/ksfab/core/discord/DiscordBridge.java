@@ -1,5 +1,6 @@
 package dev.ksfab.core.discord;
 
+import dev.ksfab.core.statistics.EmployeeRanks;
 import dev.ksfab.core.statistics.EmployeeStatistics;
 import com.google.gson.Gson;
 import com.google.gson.JsonObject;
@@ -241,7 +242,7 @@ public final class DiscordBridge {
         Map<String, ?> body = switch (request.action) {
             case "employee.inspect" -> Map.of("uuid", target.getUUID().toString(), "difficulty", state.effective(target.getUUID()).id,
                     "personalOverride", state.hasOverride(target.getUUID()), "renewableStone", Geology.hasRenewableStone(target),
-                    "statistics", EmployeeStatistics.snapshot(target));
+                    "statistics", EmployeeStatistics.snapshot(target), "rank", EmployeeRanks.label(target));
             case "employee.incidents" -> VoidRecovery.incidentSummary(target);
             case "handbook.issue" -> {
                 int copy = Handbooks.issueReplacement(target);

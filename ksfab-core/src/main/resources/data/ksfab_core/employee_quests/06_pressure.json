@@ -1,0 +1,420 @@
+[
+  {
+    "id": "pressure_intro",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Under Considerable Pressure",
+    "description": "Build and monitor a small pneumatic installation. Keep the in-game manual open for machine pressure limits and multiblock diagrams.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": null
+  },
+  {
+    "id": "pressure_iron",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Internal Affairs Have Become External Affairs",
+    "description": "Review the in-game guide to obtain a starter supply of Compressed Iron. Once you have a chamber, use its iron conversion recipe for repeat batches.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:ingot_iron_compressed",
+    "count": 1,
+    "requires": [
+      "pressure_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_compressor",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Pressure Is a Management Technique",
+    "description": "Place a fuel-powered Air Compressor. Check its pressure display and plan a way to shut it off before connecting equipment.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:air_compressor",
+    "count": 1,
+    "requires": [
+      "pressure_iron"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_tube",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "A Highly Strung Pipe",
+    "description": "Use rated Pressure Tubes. The lowest-rated component on a line limits the pressure you may safely run.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:pressure_tube",
+    "count": 1,
+    "requires": [
+      "pressure_compressor"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_gauge",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Put a Number on It",
+    "description": "Fit a Pressure Gauge Module and track line pressure. Compare readings before and after opening a downstream valve.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:pressure_gauge_module",
+    "count": 1,
+    "requires": [
+      "pressure_tube"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_safety",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "An Unscheduled Decompression",
+    "description": "Fit a Safety Tube Module and make sure the line stays within its ratings. Use compressor shutdown to avoid routinely venting air.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:safety_tube_module",
+    "count": 1,
+    "requires": [
+      "pressure_gauge"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_valve",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Pressurise the Paperwork",
+    "description": "Install the chamber valve in a valid pressure chamber shell. Check the manual diagram and confirm the formed chamber before pressurising.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:pressure_chamber_valve",
+    "count": 1,
+    "requires": [
+      "pressure_safety"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_wall",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "The Walls Are Closing In",
+    "description": "Use chamber-compatible wall blocks. Verify the shell is hollow and the interior chamber accepts recipes before raising pressure.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:pressure_chamber_wall",
+    "count": 1,
+    "requires": [
+      "pressure_valve"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_interface",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Approved Entry and Exit",
+    "description": "Configure chamber interfaces for separate input and output. Filter output so unfinished inputs cannot leave through the wrong side.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:pressure_chamber_interface",
+    "count": 1,
+    "requires": [
+      "pressure_wall"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_batch",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Mass Compression",
+    "description": "Player checklist. Feed iron through the chamber and verify two repeat batches of Compressed Iron reach output storage.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "pressure_interface"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_canister",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Carry the Atmosphere",
+    "description": "Charge an Air Canister from your pressure system and reserve it for tools or field work.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:air_canister",
+    "count": 1,
+    "requires": [
+      "pressure_tube"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_charger",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Refill Before Reuse",
+    "description": "Use a Charging Station to refill a pneumatic item. Verify charging stops when the source pressure falls.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:charging_station",
+    "count": 1,
+    "requires": [
+      "pressure_canister"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_heat",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "The Heat Has Been Delegated",
+    "description": "Use a Heat Sink where the machine needs cooling. Observe its temperature under load, not just when idle.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:heat_sink",
+    "count": 1,
+    "requires": [
+      "pressure_safety"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_heatpipe",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Separate Hot and Cold",
+    "description": "Use Heat Pipes to move heat between components. Keep heating and cooling loops distinct and verify the direction of heat flow.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:heat_pipe",
+    "count": 1,
+    "requires": [
+      "pressure_heat"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_vortex",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Two Sides to the Argument",
+    "description": "Supply pressure to a Vortex Tube. Identify the hot and cold faces before connecting either to production.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:vortex_tube",
+    "count": 1,
+    "requires": [
+      "pressure_heatpipe"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_refinery",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Unrefined Business",
+    "description": "Optional oil route. Confirm a renewable crude-oil source in the pack before investing in a production refinery.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:refinery",
+    "count": 1,
+    "requires": [
+      "pressure_heat"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_plastic",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Polymer With Benefits",
+    "description": "Use JEI to choose a supported route to PneumaticCraft Plastic. Check temperature and fluid inputs separately instead of using an Industrial Foregoing sheet by name.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:plastic",
+    "count": 1,
+    "requires": [
+      "pressure_heat"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_uv",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Exposure Has Been Approved",
+    "description": "Expose an Empty PCB in the UV Light Box. Check the success percentage before submitting a production batch.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:uv_light_box",
+    "count": 1,
+    "requires": [
+      "pressure_plastic"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_etch",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Leave It to Develop",
+    "description": "Supply Etching Acid and process an exposed PCB. Provide a separate buffer for successful boards.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:etching_tank",
+    "count": 1,
+    "requires": [
+      "pressure_uv"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_pcb",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Printed Circuit Misconduct",
+    "description": "Finish the board with the components shown in JEI. Keep one board for the assembly system.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:printed_circuit_board",
+    "count": 1,
+    "requires": [
+      "pressure_etch"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_assembly",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Assemble the Assembly Line",
+    "description": "Connect an Assembly Controller to the appropriate platform, tools and IO units. The program must match the operation your recipe needs.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:assembly_controller",
+    "count": 1,
+    "requires": [
+      "pressure_pcb"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_platform",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "The Floor Is a Fixture",
+    "description": "Position the platform so the drill or laser and the IO units can all reach it.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:assembly_platform",
+    "count": 1,
+    "requires": [
+      "pressure_assembly"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_import",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Materials In",
+    "description": "Put an import IO unit beside the input buffer. Confirm the controller sees the unit before starting.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:assembly_io_unit_import",
+    "count": 1,
+    "requires": [
+      "pressure_platform"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_export",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Paperwork Out",
+    "description": "Use a dedicated output buffer. Make sure the export unit has room before running another item.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:assembly_io_unit_export",
+    "count": 1,
+    "requires": [
+      "pressure_import"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_program",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Workflow Approval",
+    "description": "Try a recipe that requires the combined drill and laser program. Include the corresponding tools and confirm actual output.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:assembly_program_drill_laser",
+    "count": 1,
+    "requires": [
+      "pressure_export"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_programmer",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Autonomous Workplace Violation",
+    "description": "Build a test program with a small work area before supplying a drone. Include a defined stopping condition.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:programmer",
+    "count": 1,
+    "requires": [
+      "pressure_pcb"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_drone",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "The Drone Has Replaced You",
+    "description": "Charge and program a drone. Run a safe bounded job and verify it returns or stops once complete.",
+    "kind": "obtain",
+    "target": "pneumaticcraft:drone",
+    "count": 1,
+    "requires": [
+      "pressure_programmer"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  },
+  {
+    "id": "pressure_finish",
+    "chapter": "VI · Under Considerable Pressure",
+    "title": "Pressure Has Been Contained",
+    "description": "Player checklist. Run two automated assembly jobs through their input and output buffers without a manual transfer in the middle.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "pressure_program"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "pneumaticcraft"
+  }
+]

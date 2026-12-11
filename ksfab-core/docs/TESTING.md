@@ -182,3 +182,19 @@ pack checks, launch the existing **KSFAB Development** instance with the JAR.
 - The disposable save contained all ten claimed Chapter V objectives after
   the pause save. The client stalled during disconnect and was closed
   after the save was written.
+
+## Ten-chapter catalogue and handbook profile
+
+- Java 21 clean build and all six content-validator tests passed.
+  Installed-JAR validation resolved all new item objectives. This checks the
+  content references and graph, with survival acquisition routes still open.
+- A fresh local dedicated probe on NeoForge 21.1.268 loaded the 80 Packwiz
+  server-side artifacts and Core, generated a Skyblock spawn, and validated
+  283 active quests across 10 chapters.
+- The existing KSFAB Development client joined the dedicated probe and opened
+  the updated handbook, reached Chapter X, and received the Profile action.
+  Console commands assigned Management and restored the automatic title.
+  The saved player data retained the earned title and both history entries.
+- The test client later disconnected with a flying-disabled message. The Profile
+  action and incident archive still need a complete in-game interaction test.
+  The probe was saved and shut down.

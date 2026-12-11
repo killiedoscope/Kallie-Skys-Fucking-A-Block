@@ -1,0 +1,637 @@
+[
+  {
+    "id": "digital_intro",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Digitally Misplacing Your Net Worth",
+    "description": "Build a small recoverable ME network, then add crafting and routing after storage is proven. Keep a written record of important channels and patterns.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": null
+  },
+  {
+    "id": "digital_certus",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "A Clear Investment",
+    "description": "Check the Ex Deorum sand sieve outputs for Certus Quartz. Keep enough to start making Fluix and inscriber parts.",
+    "kind": "obtain",
+    "target": "ae2:certus_quartz_crystal",
+    "count": 1,
+    "requires": [
+      "digital_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_charged",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "A Charged Subject",
+    "description": "Obtain Charged Certus Quartz from the pack's sieve route or an AE2 Charger. Keep it separate from ordinary Certus.",
+    "kind": "obtain",
+    "target": "ae2:charged_certus_quartz_crystal",
+    "count": 1,
+    "requires": [
+      "digital_certus"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_fluix",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "The Water Is Working",
+    "description": "Use the Fluix recipe shown in JEI. Ex Deorum's soul-sand sieve route can provide Nether Quartz.",
+    "kind": "obtain",
+    "target": "ae2:fluix_crystal",
+    "count": 1,
+    "requires": [
+      "digital_charged"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_inscriber",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Printing Has Been Outsourced",
+    "description": "Power an Inscriber and check the pack's press recipes and loot routes. Do not assume a plains meteorite exists.",
+    "kind": "obtain",
+    "target": "ae2:inscriber",
+    "count": 1,
+    "requires": [
+      "digital_fluix"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_logic",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Logic Has Been Printed",
+    "description": "Use a Logic Press and the appropriate printed silicon and redstone inputs. Keep finished processors segregated from unfinished circuits.",
+    "kind": "obtain",
+    "target": "ae2:logic_processor",
+    "count": 1,
+    "requires": [
+      "digital_inscriber"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_calculation",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "The Numbers Are in the Machine",
+    "description": "Run the Calculation Processor recipe in a separate batch. Confirm the press stays in its slot across cycles.",
+    "kind": "obtain",
+    "target": "ae2:calculation_processor",
+    "count": 1,
+    "requires": [
+      "digital_inscriber"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_engineering",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Engineering by Stamp",
+    "description": "Use the Engineering Press and reserve the resulting processor for higher-tier ME components.",
+    "kind": "obtain",
+    "target": "ae2:engineering_processor",
+    "count": 1,
+    "requires": [
+      "digital_inscriber"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_acceptor",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "The Power Has Been Accepted",
+    "description": "Use an Energy Acceptor to supply an ME network. Confirm power and connectivity before installing storage.",
+    "kind": "obtain",
+    "target": "ae2:energy_acceptor",
+    "count": 1,
+    "requires": [
+      "digital_fluix"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_drive",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Where the Inventory Went",
+    "description": "Install an ME Drive and keep track of the cells inside. A drive needs cells before it provides storage.",
+    "kind": "obtain",
+    "target": "ae2:drive",
+    "count": 1,
+    "requires": [
+      "digital_logic",
+      "digital_acceptor"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_cell",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "A Small Amount of Everything",
+    "description": "Add a 1k Item Storage Cell. Check bytes and item types before dumping mixed stock into it.",
+    "kind": "obtain",
+    "target": "ae2:item_storage_cell_1k",
+    "count": 1,
+    "requires": [
+      "digital_drive"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_terminal",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "The Face of the Inventory",
+    "description": "Connect an ME Terminal and verify deposit and withdrawal with one expendable stack.",
+    "kind": "obtain",
+    "target": "ae2:terminal",
+    "count": 1,
+    "requires": [
+      "digital_cell"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_controller",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "A Controller Has Been Appointed",
+    "description": "Move beyond an ad hoc network with a controller. Plan the channel allowance of each cable path before expanding.",
+    "kind": "obtain",
+    "target": "ae2:controller",
+    "count": 1,
+    "requires": [
+      "digital_terminal",
+      "digital_engineering"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_p2p",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "The Channels Needed Their Own Channels",
+    "description": "Use a Memory Card to link an ME P2P pair. Count the tunnel endpoints and the channels carried through them separately.",
+    "kind": "obtain",
+    "target": "ae2:me_p2p_tunnel",
+    "count": 1,
+    "requires": [
+      "digital_controller"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_import",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Send It to the Computer",
+    "description": "Filter an Import Bus for a test inventory and check the item becomes available at the terminal.",
+    "kind": "obtain",
+    "target": "ae2:import_bus",
+    "count": 1,
+    "requires": [
+      "digital_terminal"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_export",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Return the Merchandise",
+    "description": "Filter an Export Bus for an isolated receiving chest. Avoid exporting back into an import loop.",
+    "kind": "obtain",
+    "target": "ae2:export_bus",
+    "count": 1,
+    "requires": [
+      "digital_terminal"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_storage",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "External Affairs, Literally",
+    "description": "Use a Storage Bus to expose external storage. Check access and priority before connecting your bulk drawers.",
+    "kind": "obtain",
+    "target": "ae2:storage_bus",
+    "count": 1,
+    "requires": [
+      "digital_terminal"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_storage_test",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Bookkeeping Acceptance Test",
+    "description": "Player checklist. Verify a test item imports, exports and remains retrievable across a controlled power cycle.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "digital_import",
+      "digital_export",
+      "digital_storage"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_pattern_terminal",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "The Pattern Has Been Approved",
+    "description": "Encode a crafting pattern for a simple recipe, then a processing pattern with exact machine input and output.",
+    "kind": "obtain",
+    "target": "ae2:pattern_encoding_terminal",
+    "count": 1,
+    "requires": [
+      "digital_calculation",
+      "digital_terminal"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_provider",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "The Pattern Has Been Distributed",
+    "description": "Use a Pattern Provider beside the destination. Make sure the expected result returns to the ME network.",
+    "kind": "obtain",
+    "target": "ae2:pattern_provider",
+    "count": 1,
+    "requires": [
+      "digital_pattern_terminal"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_assembler",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Molecular Middle Management",
+    "description": "Place a Molecular Assembler next to a provider and test a small crafting pattern before adding parallel requests.",
+    "kind": "obtain",
+    "target": "ae2:molecular_assembler",
+    "count": 1,
+    "requires": [
+      "digital_provider"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_cpu",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Time to Allocate Memory",
+    "description": "Build an ME crafting CPU with crafting storage. Check job size and available execution slots before scaling.",
+    "kind": "obtain",
+    "target": "ae2:1k_crafting_storage",
+    "count": 1,
+    "requires": [
+      "digital_provider"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_processing",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "A Remote Machine Did It",
+    "description": "Player checklist. Complete a crafting request and a processing request. Verify neither job stalls waiting for an output to return.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "digital_cpu",
+      "digital_assembler"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_fluid_cell",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Digitise the Spill",
+    "description": "Install a Fluid Storage Cell and try a small reversible fluid transfer. Keep ordinary storage and critical fluids on intentional priorities.",
+    "kind": "obtain",
+    "target": "ae2:fluid_storage_cell_1k",
+    "count": 1,
+    "requires": [
+      "digital_terminal"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_ap",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "The Terminal Has Left the Building",
+    "description": "Install a wireless access point. Check its coverage and power use before expanding range.",
+    "kind": "obtain",
+    "target": "ae2:wireless_access_point",
+    "count": 1,
+    "requires": [
+      "digital_terminal"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_wireless",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Yes, It Works Over There",
+    "description": "Link a Wireless Terminal to the correct network. Verify it works within range and that you can recover stock from the wired terminal too.",
+    "kind": "obtain",
+    "target": "ae2:wireless_terminal",
+    "count": 1,
+    "requires": [
+      "digital_ap"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_digital_finish",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Digitally Misplacing Your Net Worth",
+    "description": "Player checklist. Request two batches of a useful component and verify the network draws stock, crafts intermediates and returns output without hand-feeding.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "digital_processing",
+      "digital_storage_test"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2"
+  },
+  {
+    "id": "digital_wt",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Pattern Approval From the Field",
+    "description": "Optional wireless expansion. Check your installed upgrades and encode a spare pattern while in range of a powered network.",
+    "kind": "obtain",
+    "target": "ae2wtlib:wireless_pattern_encoding_terminal",
+    "count": 1,
+    "requires": [
+      "digital_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ae2wtlib"
+  },
+  {
+    "id": "digital_extended",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Inventory Growth Required a Committee",
+    "description": "Optional Extended AE branch. Test an Extended Pattern Provider with one known processing recipe before moving active production patterns.",
+    "kind": "obtain",
+    "target": "extendedae:ex_pattern_provider",
+    "count": 1,
+    "requires": [
+      "digital_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "extendedae"
+  },
+  {
+    "id": "digital_ex_assembler",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "More Molecules per Meeting",
+    "description": "Pair the extended assembler with a provider and compare queued crafts with your standard assembler.",
+    "kind": "obtain",
+    "target": "extendedae:ex_molecular_assembler",
+    "count": 1,
+    "requires": [
+      "digital_extended"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "extendedae"
+  },
+  {
+    "id": "digital_matrix_frame",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "A Larger Meeting Room",
+    "description": "Use JEI and the mod guide to check the Assembler Matrix shell and internal parts. Scale only after an ordinary crafting job returns items.",
+    "kind": "obtain",
+    "target": "extendedae:assembler_matrix_frame",
+    "count": 1,
+    "requires": [
+      "digital_ex_assembler"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "extendedae"
+  },
+  {
+    "id": "digital_matrix_crafter",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Matrix Management",
+    "description": "Install a crafter in a valid matrix and verify the completed multiblock appears on your network.",
+    "kind": "obtain",
+    "target": "extendedae:assembler_matrix_crafter",
+    "count": 1,
+    "requires": [
+      "digital_matrix_frame"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "extendedae"
+  },
+  {
+    "id": "digital_advanced",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "More Advanced Than the Paperwork",
+    "description": "Optional Advanced AE branch. Test an Advanced Pattern Provider with a recipe that has measurable input and output.",
+    "kind": "obtain",
+    "target": "advanced_ae:adv_pattern_provider",
+    "count": 1,
+    "requires": [
+      "digital_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "advanced_ae"
+  },
+  {
+    "id": "digital_advanced_encoding",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "A Better Template for Mistakes",
+    "description": "Use the advanced encoder to review a processing pattern and check whether its inputs suit the target machine.",
+    "kind": "obtain",
+    "target": "advanced_ae:adv_pattern_encoder",
+    "count": 1,
+    "requires": [
+      "digital_advanced"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "advanced_ae"
+  },
+  {
+    "id": "digital_quantum",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Quantum Management",
+    "description": "Test a Quantum Crafter on a repeatable recipe. Keep a stock limit and verify the job ends when it reaches that limit.",
+    "kind": "obtain",
+    "target": "advanced_ae:quantum_crafter",
+    "count": 1,
+    "requires": [
+      "digital_advanced_encoding"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "advanced_ae"
+  },
+  {
+    "id": "digital_mega",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "The Million-Unit Question",
+    "description": "Optional MEGA Cells branch. Test a larger item cell and distinguish byte capacity from the number of stored types.",
+    "kind": "obtain",
+    "target": "megacells:item_storage_cell_1m",
+    "count": 1,
+    "requires": [
+      "digital_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "megacells"
+  },
+  {
+    "id": "digital_mega_fluid",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "The Ocean Fits in a Drive",
+    "description": "Test a small fluid batch before putting large volumes on the network. Leave room to drain it for maintenance.",
+    "kind": "obtain",
+    "target": "megacells:fluid_storage_cell_1m",
+    "count": 1,
+    "requires": [
+      "digital_mega"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "megacells"
+  },
+  {
+    "id": "digital_mega_chemical",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Chemicals Have an Address",
+    "description": "Use a nonradioactive demonstration chemical first. Check capability support and the network's actual import/export settings.",
+    "kind": "obtain",
+    "target": "megacells:chemical_storage_cell_1m",
+    "count": 1,
+    "requires": [
+      "digital_mega"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "megacells"
+  },
+  {
+    "id": "digital_mega_provider",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "A Lot of Instructions",
+    "description": "Move test patterns to the MEGA Pattern Provider in small batches and confirm a processing output returns.",
+    "kind": "obtain",
+    "target": "megacells:mega_pattern_provider",
+    "count": 1,
+    "requires": [
+      "digital_mega"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "megacells"
+  },
+  {
+    "id": "digital_crafting",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "The Grid Has Been Enlarged",
+    "description": "Optional Extended Crafting branch. Use JEI to identify a recipe for the Basic Table and test it manually first.",
+    "kind": "obtain",
+    "target": "extendedcrafting:basic_table",
+    "count": 1,
+    "requires": [
+      "digital_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "extendedcrafting"
+  },
+  {
+    "id": "digital_advanced_table",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "More Slots for More Mistakes",
+    "description": "Use a larger table for the recipes that require it. Check the exact shaped arrangement before bulk loading.",
+    "kind": "obtain",
+    "target": "extendedcrafting:advanced_table",
+    "count": 1,
+    "requires": [
+      "digital_crafting"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "extendedcrafting"
+  },
+  {
+    "id": "digital_ultimate_table",
+    "chapter": "X · Digitally Misplacing Your Net Worth",
+    "title": "Every Square Is Now a Liability",
+    "description": "Verify one valid recipe in the Ultimate Table. Keep expensive catalysts or rare components in a staging inventory until all ingredients are ready.",
+    "kind": "obtain",
+    "target": "extendedcrafting:ultimate_table",
+    "count": 1,
+    "requires": [
+      "digital_advanced_table"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "extendedcrafting"
+  }
+]

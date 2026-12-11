@@ -54,3 +54,9 @@ an operator's presence.
 
 - /employee-stats shows your measured counters.
 - /ksfab stats &lt;player&gt; lets operators inspect a connected employee.
+
+### Employee ranks
+
+- `/ksfab rank inspect <player>` reads an online employee's current title and recent promotions or manual changes.
+- `/ksfab rank assign <player> <rank>` applies a cosmetic override. Choose `automatic` to resume the stored progression title. `management` requires an explicit operator assignment.
+- `/employee-stats` and the handbook Profile show the effective title. Ordinary ranks never change command permissions.

@@ -3,6 +3,11 @@ package dev.ksfab.core.quests;
 import com.google.gson.Gson;
 import dev.ksfab.core.KSFABCore;
 import dev.ksfab.core.handbook.Handbooks;
+import dev.ksfab.core.death.VoidRecovery;
+import dev.ksfab.core.difficulty.DifficultyState;
+import dev.ksfab.core.statistics.EmployeeRanks;
+import dev.ksfab.core.statistics.EmployeeStatistics;
+import java.util.List;
 import io.netty.buffer.ByteBuf;
 import java.util.Map;
 import java.util.WeakHashMap;
@@ -20,6 +25,7 @@ public final class QuestNetwork {
     public static final Gson JSON = new Gson();
     private static final int MAX_SNAPSHOT = 512 * 1024;
     private static final Map<Connection, Snapshot> INCOMING = new WeakHashMap<>();
+    private static final Map<Connection, Profile> INCOMING_PROFILES = new WeakHashMap<>();
     private static final Map<ServerPlayer, Long> LAST_REQUEST = new WeakHashMap<>();
 
     private QuestNetwork() {}
@@ -28,6 +34,8 @@ public final class QuestNetwork {
         var registrar = event.registrar("1").optional();
         registrar.playToClient(Snapshot.TYPE, Snapshot.CODEC,
                 (payload, context) -> INCOMING.put(context.connection(), payload));
+        registrar.playToClient(Profile.TYPE, Profile.CODEC,
+                (payload, context) -> INCOMING_PROFILES.put(context.connection(), payload));
         registrar.playToServer(Request.TYPE, Request.CODEC, (request, context) -> {
             if (!(context.player() instanceof ServerPlayer player) || !player.isAlive() || !Handbooks.hasAuthorized(player)) {
                 return;
@@ -53,10 +61,37 @@ public final class QuestNetwork {
         return INCOMING.remove(connection);
     }
 
+    public static Profile takeProfile(Connection connection) {
+        return INCOMING_PROFILES.remove(connection);
+    }
+
     private static void send(ServerPlayer player, boolean open) {
-        if (NetworkRegistry.hasChannel(player.connection, Snapshot.TYPE.id())) {
-            String rows = JSON.toJson(Quests.rows(player));
-            PacketDistributor.sendToPlayer(player, new Snapshot(rows, open));
+        if (!NetworkRegistry.hasChannel(player.connection, Snapshot.TYPE.id())) {
+            return;
+        }
+        var rows = Quests.rows(player);
+        if (NetworkRegistry.hasChannel(player.connection, Profile.TYPE.id())) {
+            EmployeeRanks.refresh(player);
+            var profile = new EmployeeProfile(player.getScoreboardName(), EmployeeRanks.label(player),
+                    DifficultyState.get(player.serverLevel().getServer()).effective(player.getUUID()).title,
+                    Handbooks.issueNumber(player), (int) rows.stream().filter(row -> row.status().equals("Claimed")).count(),
+                    rows.size(), EmployeeStatistics.labelledSnapshot(player), VoidRecovery.archive(player));
+            PacketDistributor.sendToPlayer(player, new Profile(JSON.toJson(profile)));
+        }
+        PacketDistributor.sendToPlayer(player, new Snapshot(JSON.toJson(rows), open));
+    }
+
+    public record EmployeeProfile(String name, String rank, String difficulty, int issue, int claimed, int quests,
+                                  Map<String, Long> statistics, List<VoidRecovery.Incident> incidents) {}
+
+    public record Profile(String json) implements CustomPacketPayload {
+        public static final Type<Profile> TYPE = new Type<>(ResourceLocation.fromNamespaceAndPath(KSFABCore.ID, "handbook_profile"));
+        public static final StreamCodec<ByteBuf, Profile> CODEC =
+                ByteBufCodecs.stringUtf8(16 * 1024).map(Profile::new, Profile::json);
+
+        @Override
+        public Type<Profile> type() {
+            return TYPE;
         }
     }
 

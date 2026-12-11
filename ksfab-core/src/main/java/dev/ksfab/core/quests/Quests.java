@@ -42,7 +42,7 @@ import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 public final class Quests {
     private static final Gson GSON = new Gson();
     private static final String RECORD = "ksfab_core:quests_v1";
-    private static final int MAX_QUESTS = 128;
+    private static final int MAX_QUESTS = 320;
     private static final Map<ServerPlayer, Integer> INVENTORY_STATE = new WeakHashMap<>();
     private static volatile Map<String, Definition> definitions = Map.of();
     private static volatile String validationError;
@@ -256,6 +256,11 @@ public final class Quests {
             }
         }
         return state.getInt("count");
+    }
+
+    public static boolean hasClaimed(ServerPlayer player, String id) {
+        return player.getPersistentData().getCompound(net.minecraft.world.entity.player.Player.PERSISTED_NBT_TAG)
+                .getCompound(RECORD).getCompound(id).getBoolean("claimed");
     }
 
     private static boolean unlocked(ServerPlayer player, Definition quest) {

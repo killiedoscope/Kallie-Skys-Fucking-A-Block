@@ -109,7 +109,7 @@ def verify_installed(quests, mods):
         with ZipFile(jar) as archive:
             entries.update(archive.namelist())
     for quest in quests.values():
-        if not quest["id"].startswith(("ie_", "storage_", "automation_")) or quest["kind"] == "acknowledge":
+        if not quest["id"].startswith(("ie_", "storage_", "automation_", "pressure_", "magic_", "enhancement_", "power_", "digital_")) or quest["kind"] == "acknowledge":
             continue
         namespace, name = quest["target"].split(":", 1)
         if quest["kind"] == "advancement":

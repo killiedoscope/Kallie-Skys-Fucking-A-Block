@@ -1,0 +1,363 @@
+[
+  {
+    "id": "enhancement_intro",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "Numbers Undergoing Puberty",
+    "description": "Improve equipment through enchanting and affixes. Try each system first on gear you can replace.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": null
+  },
+  {
+    "id": "enhancement_basic",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "A Small Amount of Knowledge",
+    "description": "Use the table preview to compare a basic shelf against an empty setup. Eterna, Quanta and Arcana affect different parts of the enchantment roll.",
+    "kind": "obtain",
+    "target": "apothic_enchanting:basic_bookshelf",
+    "count": 1,
+    "requires": [
+      "enhancement_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apothic_enchanting"
+  },
+  {
+    "id": "enhancement_melon",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "Agricultural Scholarship",
+    "description": "Test a Melonshelf and compare its stats with the basic setup. Leave clearance so the table can see the shelves.",
+    "kind": "obtain",
+    "target": "apothic_enchanting:melonshelf",
+    "count": 1,
+    "requires": [
+      "enhancement_basic"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apothic_enchanting"
+  },
+  {
+    "id": "enhancement_stone",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "A Sound Academic Foundation",
+    "description": "Try a Stoneshelf with an expendable item and track how the displayed stats respond. Rebuild the shelf layout based on the enchants you want.",
+    "kind": "obtain",
+    "target": "apothic_enchanting:stoneshelf",
+    "count": 1,
+    "requires": [
+      "enhancement_basic"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apothic_enchanting"
+  },
+  {
+    "id": "enhancement_hell",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "The Stacks Are on Fire",
+    "description": "Optional upgrade. Confirm the pack's nether-material routes before choosing Hellshelves and use the table preview to compare them.",
+    "kind": "obtain",
+    "target": "apothic_enchanting:hellshelf",
+    "count": 1,
+    "requires": [
+      "enhancement_basic"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apothic_enchanting"
+  },
+  {
+    "id": "enhancement_infused",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "Under Peer Review",
+    "description": "Use the infusion recipe and match every shown stat requirement before committing experience to an Infused Hellshelf.",
+    "kind": "obtain",
+    "target": "apothic_enchanting:infused_hellshelf",
+    "count": 1,
+    "requires": [
+      "enhancement_hell"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apothic_enchanting"
+  },
+  {
+    "id": "enhancement_sight",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "Preview the Fine Print",
+    "description": "Add a Sightshelf to improve information about available enchantments. Check the preview before spending experience.",
+    "kind": "obtain",
+    "target": "apothic_enchanting:sightshelf",
+    "count": 1,
+    "requires": [
+      "enhancement_basic"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apothic_enchanting"
+  },
+  {
+    "id": "enhancement_filter",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "Outcomes Subject to Review",
+    "description": "Configure a Filtering Shelf to narrow the enchantment selection. Compare the preview with and without your filter.",
+    "kind": "obtain",
+    "target": "apothic_enchanting:filtering_shelf",
+    "count": 1,
+    "requires": [
+      "enhancement_sight"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apothic_enchanting"
+  },
+  {
+    "id": "enhancement_library",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "The Library Accepts Returns",
+    "description": "Store enchanted books in an Enchantment Library and withdraw a spare book to verify how levels and points convert.",
+    "kind": "obtain",
+    "target": "apothic_enchanting:library",
+    "count": 1,
+    "requires": [
+      "enhancement_basic"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apothic_enchanting"
+  },
+  {
+    "id": "enhancement_extract",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "Extract the Value",
+    "description": "Try an Extraction Tome on a replaceable item. Read its tooltip before using it on equipment you intend to keep.",
+    "kind": "obtain",
+    "target": "apothic_enchanting:extraction_tome",
+    "count": 1,
+    "requires": [
+      "enhancement_library"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apothic_enchanting"
+  },
+  {
+    "id": "enhancement_enchant_finish",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "An Inappropriate Amount of Sharpness",
+    "description": "Player checklist. Explain your shelf layout through the stats screen, enchant a tool, and retain a useful spare enchantment in the library.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "enhancement_library",
+      "enhancement_sight"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apothic_enchanting"
+  },
+  {
+    "id": "enhancement_salvage",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "The Equipment Is a Depreciating Asset",
+    "description": "Salvage a surplus affix item and check the material tier it yields. Secure your equipped items first.",
+    "kind": "obtain",
+    "target": "apotheosis:salvaging_table",
+    "count": 1,
+    "requires": [
+      "enhancement_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apotheosis"
+  },
+  {
+    "id": "enhancement_gem",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "Weaponised Financial Irresponsibility",
+    "description": "Obtain an affix gem and read its tooltip for sockets, applicable equipment, and effect.",
+    "kind": "obtain",
+    "target": "apotheosis:gem",
+    "count": 1,
+    "requires": [
+      "enhancement_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apotheosis"
+  },
+  {
+    "id": "enhancement_cutting",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "A Cut Above the Budget",
+    "description": "Use the cutting table to inspect gem upgrades. Keep a spare compatible gem and match the material requirement.",
+    "kind": "obtain",
+    "target": "apotheosis:gem_cutting_table",
+    "count": 1,
+    "requires": [
+      "enhancement_gem",
+      "enhancement_salvage"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apotheosis"
+  },
+  {
+    "id": "enhancement_socket",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "Finance Has Authorised a Hole",
+    "description": "Inspect how the sigil adds a socket. Use a spare affix item and check the displayed socket limit for that gear.",
+    "kind": "obtain",
+    "target": "apotheosis:sigil_of_socketing",
+    "count": 1,
+    "requires": [
+      "enhancement_gem"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apotheosis"
+  },
+  {
+    "id": "enhancement_withdraw",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "Reverse the Investment",
+    "description": "Compare the tooltips for recovering gems and clearing sockets before committing valuable gear.",
+    "kind": "obtain",
+    "target": "apotheosis:sigil_of_withdrawal",
+    "count": 1,
+    "requires": [
+      "enhancement_socket"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apotheosis"
+  },
+  {
+    "id": "enhancement_forge",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "Statistically Unreasonable",
+    "description": "Compare the cost and effects of reforging on spare gear. Reserve enough material for a second roll.",
+    "kind": "obtain",
+    "target": "apotheosis:simple_reforging_table",
+    "count": 1,
+    "requires": [
+      "enhancement_salvage"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apotheosis"
+  },
+  {
+    "id": "enhancement_reforge",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "Advanced Fiscal Irresponsibility",
+    "description": "Reforge a usable equipment piece and compare rarity, affixes and sockets before replacing your current gear.",
+    "kind": "obtain",
+    "target": "apotheosis:reforging_table",
+    "count": 1,
+    "requires": [
+      "enhancement_forge"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apotheosis"
+  },
+  {
+    "id": "enhancement_augment",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "Materially Better Terms",
+    "description": "Inspect an affix with the augmenting table and verify the price of upgrading it. Keep a record of the before and after values.",
+    "kind": "obtain",
+    "target": "apotheosis:augmenting_table",
+    "count": 1,
+    "requires": [
+      "enhancement_reforge"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apotheosis"
+  },
+  {
+    "id": "enhancement_spawner",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "An Emergency Stop for Skeletons",
+    "description": "Optional spawner control. Apply a redstone-control upgrade only on a contained spawner if your island has an accessible source.",
+    "kind": "obtain",
+    "target": "apotheosis:redstone_control_spawner_rune",
+    "count": 1,
+    "requires": [
+      "enhancement_salvage"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apotheosis"
+  },
+  {
+    "id": "enhancement_affix_finish",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "Equipment Enhancement Acceptance Test",
+    "description": "Player checklist. Compare two affix rolls, fit a compatible gem to spare gear and verify the resulting stats before field testing.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "enhancement_reforge",
+      "enhancement_cutting"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "apotheosis"
+  },
+  {
+    "id": "enhancement_atm",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "Financial Hardship in Metallic Form",
+    "description": "Optional materials branch. Check the pack's ore or dimension access. Ordinary overworld ore generation is not a given on this island.",
+    "kind": "obtain",
+    "target": "allthemodium:allthemodium_ingot",
+    "count": 1,
+    "requires": [
+      "enhancement_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "allthemodium"
+  },
+  {
+    "id": "enhancement_vibranium",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "Elevation of the Balance Sheet",
+    "description": "Follow the verified pack progression to Vibranium and check your harvesting tier before attempting to mine it.",
+    "kind": "obtain",
+    "target": "allthemodium:vibranium_ingot",
+    "count": 1,
+    "requires": [
+      "enhancement_atm"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "allthemodium"
+  },
+  {
+    "id": "enhancement_unobtainium",
+    "chapter": "VIII · Numbers Undergoing Puberty",
+    "title": "The Name Was a Warning",
+    "description": "Follow the pack's route to Unobtainium and keep your first ingot available for access-critical equipment.",
+    "kind": "obtain",
+    "target": "allthemodium:unobtainium_ingot",
+    "count": 1,
+    "requires": [
+      "enhancement_vibranium"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "allthemodium"
+  }
+]

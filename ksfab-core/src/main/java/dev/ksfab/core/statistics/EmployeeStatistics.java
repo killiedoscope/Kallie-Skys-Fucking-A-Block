@@ -62,6 +62,18 @@ public final class EmployeeStatistics {
         return measured;
     }
 
+    public static Map<String, Long> labelledSnapshot(ServerPlayer player) {
+        var raw = snapshot(player);
+        var labelled = new LinkedHashMap<String, Long>();
+        for (Counter counter : Counter.values()) {
+            Long amount = raw.get(counter.id);
+            if (amount != null) {
+                labelled.put(counter.label, amount);
+            }
+        }
+        return labelled;
+    }
+
     private static void commands(RegisterCommandsEvent event) {
         event.getDispatcher().register(Commands.literal("employee-stats")
                 .requires(source -> source.getEntity() instanceof ServerPlayer)
@@ -73,7 +85,8 @@ public final class EmployeeStatistics {
 
     private static int report(CommandSourceStack source, ServerPlayer target) {
         var counts = snapshot(target);
-        source.sendSuccess(() -> Component.literal("Employee record · " + target.getGameProfile().getName()), false);
+        source.sendSuccess(() -> Component.literal("Employee record · " + target.getGameProfile().getName()
+                + " · " + EmployeeRanks.label(target)), false);
         if (counts.isEmpty()) {
             source.sendSuccess(() -> Component.literal("No statistics recorded since measurement began."), false);
         } else {

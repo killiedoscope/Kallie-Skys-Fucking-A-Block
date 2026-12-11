@@ -88,3 +88,12 @@ In survival, use **Coffee Supplies** in Chapter II, sieve dirt with a string
 mesh, or craft Coffee Beans from cocoa beans.
 
 KSFAB advancement announcements follow the vanilla `announceAdvancements` game rule.
+
+## Employee ranks
+
+`ksfab_core-ranks.toml` defines the quest IDs needed together for each
+configurable automatic promotion. Empty lists disable automatic qualification.
+The first title is Unpaid Intern and renewable cobblestone qualifies for
+Probationary Employee. Nuclear Liability and Executive Liability default to
+manual assignment until operation and whole-pack completion proof exist.
+Earned ranks persist, and operator overrides and their removal are audited.

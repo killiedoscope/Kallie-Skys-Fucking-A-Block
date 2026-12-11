@@ -29,3 +29,6 @@
 - Added persistent employee counters and player and operator report commands.
 - Added the first ten Chapter V quests covering Industrial Foregoing plastic
   production and an optional LaserIO dispatch checklist.
+- Expanded Chapters V–X and opened all ten handbook chapters with 283 quests.
+- Added configurable cosmetic ranks, rank inspection and assignment, a handbook
+  profile with measured statistics and a persistent archive of void reports.

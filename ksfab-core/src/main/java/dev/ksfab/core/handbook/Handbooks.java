@@ -102,6 +102,10 @@ public final class Handbooks {
         return false;
     }
 
+    public static int issueNumber(ServerPlayer player) {
+        return record(player).getInt("copy");
+    }
+
     public static int issueReplacement(ServerPlayer player) {
         issue(player);
         CompanyAdvancements.award(player, "misappropriation");

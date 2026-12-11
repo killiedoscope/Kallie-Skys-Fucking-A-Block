@@ -147,5 +147,425 @@
     "reward": null,
     "rewardCount": 0,
     "mod": "laserio"
+  },
+  {
+    "id": "automation_heat",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "A Factory for the Factory",
+    "description": "Use a Dissolution Chamber to make upgraded machine frames. Reserve a fluid supply and check each recipe in JEI before inserting parts.",
+    "kind": "obtain",
+    "target": "industrialforegoing:dissolution_chamber",
+    "count": 1,
+    "requires": [
+      "automation_plastic"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "industrialforegoing"
+  },
+  {
+    "id": "automation_frame_simple",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "A Simple Matter",
+    "description": "Produce a Simple Machine Frame. Keep the finished frames in a dedicated drawer so the next machine can use them.",
+    "kind": "obtain",
+    "target": "industrialforegoing:machine_frame_simple",
+    "count": 1,
+    "requires": [
+      "automation_heat"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "industrialforegoing"
+  },
+  {
+    "id": "automation_frame_advanced",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Committee-Grade Steel",
+    "description": "Use the chamber recipe for an Advanced Machine Frame. Verify the fluid before loading the more expensive parts.",
+    "kind": "obtain",
+    "target": "industrialforegoing:machine_frame_advanced",
+    "count": 1,
+    "requires": [
+      "automation_frame_simple"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "industrialforegoing"
+  },
+  {
+    "id": "automation_router",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "One Block, Multiple Departments",
+    "description": "Optional Modular Routers route. The router has its own buffer and processes installed modules in order.",
+    "kind": "obtain",
+    "target": "modularrouters:modular_router",
+    "count": 1,
+    "requires": [
+      "automation_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "modularrouters"
+  },
+  {
+    "id": "automation_puller",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Take It from Receiving",
+    "description": "Configure a Puller Module for a face next to a source chest. Leave a free buffer slot before testing.",
+    "kind": "obtain",
+    "target": "modularrouters:puller_module_1",
+    "count": 1,
+    "requires": [
+      "automation_router"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "modularrouters"
+  },
+  {
+    "id": "automation_sender",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Forward This Immediately",
+    "description": "Install the Sender Module after the puller. Point its configured face at a different chest.",
+    "kind": "obtain",
+    "target": "modularrouters:sender_module_1",
+    "count": 1,
+    "requires": [
+      "automation_puller"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "modularrouters"
+  },
+  {
+    "id": "automation_router_filter",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Only Approved Cargo",
+    "description": "Limit the route to a tag you can test. Verify that one matching stack moves and an unrelated stack stays in the source.",
+    "kind": "obtain",
+    "target": "modularrouters:tag_filter",
+    "count": 1,
+    "requires": [
+      "automation_sender"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "modularrouters"
+  },
+  {
+    "id": "automation_router_test",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Return to Sender",
+    "description": "Player checklist. Test the filter with mixed stock, then fill the receiving chest and confirm the source retains excess items.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "automation_router_filter"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "modularrouters"
+  },
+  {
+    "id": "automation_xnet_controller",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Network Administrator by Accident",
+    "description": "Optional XNet route. Power a controller and keep cable colours consistent within the network.",
+    "kind": "obtain",
+    "target": "xnet:controller",
+    "count": 1,
+    "requires": [
+      "automation_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "xnet"
+  },
+  {
+    "id": "automation_xnet_cable",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "All Complaints on Blue",
+    "description": "Lay a line of blue network cable between the controller and the two inventories.",
+    "kind": "obtain",
+    "target": "xnet:netcable_blue",
+    "count": 1,
+    "requires": [
+      "automation_xnet_controller"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "xnet"
+  },
+  {
+    "id": "automation_xnet_ports",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Receiving and Dispatch",
+    "description": "Use a blue connector on each inventory. Open the controller and identify both connection points.",
+    "kind": "obtain",
+    "target": "xnet:connector_blue",
+    "count": 2,
+    "requires": [
+      "automation_xnet_cable"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "xnet"
+  },
+  {
+    "id": "automation_xnet_route",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "One Channel, One Job",
+    "description": "Player checklist. Create an item channel with one extracting and one inserting connector. Disable the channel and verify the transfer stops, then enable it again.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "automation_xnet_ports"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "xnet"
+  },
+  {
+    "id": "automation_id_cable",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Conditional Employment",
+    "description": "Optional Integrated Dynamics route. Build a logic network beside an inventory you can fill and empty safely.",
+    "kind": "obtain",
+    "target": "integrateddynamics:cable",
+    "count": 1,
+    "requires": [
+      "automation_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "integrateddynamics"
+  },
+  {
+    "id": "automation_id_variable",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "A Variable Expense",
+    "description": "Use a Variable Card to store a value. Keep a labelled copy when experimenting with operators in the Logic Programmer.",
+    "kind": "obtain",
+    "target": "integrateddynamics:variable",
+    "count": 1,
+    "requires": [
+      "automation_id_cable"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "integrateddynamics"
+  },
+  {
+    "id": "automation_id_reader",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Count the Complaints",
+    "description": "Use the Inventory Reader to observe stock. Extract a suitable inventory reading into a Variable Card.",
+    "kind": "obtain",
+    "target": "integrateddynamics:part_inventory_reader",
+    "count": 1,
+    "requires": [
+      "automation_id_variable"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "integrateddynamics"
+  },
+  {
+    "id": "automation_id_display",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Live From Receiving",
+    "description": "Show an inventory reading on a Display Panel. Change the stock and watch the value update.",
+    "kind": "obtain",
+    "target": "integrateddynamics:part_display_panel",
+    "count": 1,
+    "requires": [
+      "automation_id_reader"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "integrateddynamics"
+  },
+  {
+    "id": "automation_id_writer",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Escalate When Full",
+    "description": "Use a boolean threshold to control a Redstone Writer. A lamp makes it easy to verify both sides of the threshold.",
+    "kind": "obtain",
+    "target": "integrateddynamics:part_redstone_writer",
+    "count": 1,
+    "requires": [
+      "automation_id_display"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "integrateddynamics"
+  },
+  {
+    "id": "automation_id_test",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Management by Exception",
+    "description": "Player checklist. Confirm your lamp switches when stock crosses the threshold in both directions.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "automation_id_writer"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "integrateddynamics"
+  },
+  {
+    "id": "automation_it_importer",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Tunnels Under Management",
+    "description": "Optional Integrated Tunnels route. Attach an Item Importer to the source and connect it to an Integrated Dynamics logic cable.",
+    "kind": "obtain",
+    "target": "integratedtunnels:part_importer_item",
+    "count": 1,
+    "requires": [
+      "automation_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "integratedtunnels"
+  },
+  {
+    "id": "automation_it_interface",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Declare Your Destination",
+    "description": "Place an Item Interface on receiving storage. Use an importer variable to define what to move and keep both parts on the same channel.",
+    "kind": "obtain",
+    "target": "integratedtunnels:part_interface_item",
+    "count": 1,
+    "requires": [
+      "automation_it_importer"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "integratedtunnels"
+  },
+  {
+    "id": "automation_it_exporter",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Distribution by Request",
+    "description": "Use an exporter for a destination that should receive stock from the network. Prevent a loop by separating its destination from the importer.",
+    "kind": "obtain",
+    "target": "integratedtunnels:part_exporter_item",
+    "count": 1,
+    "requires": [
+      "automation_it_interface"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "integratedtunnels"
+  },
+  {
+    "id": "automation_it_test",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Proof of Delivery",
+    "description": "Player checklist. Run a test batch and verify each item arrives once. Isolate the exporter from receiving stock if your line loops.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "automation_it_exporter"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "integratedtunnels"
+  },
+  {
+    "id": "automation_fan",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "The Livestock Have Filed a Complaint",
+    "description": "Use a Mob Fan behind a safe barrier to direct mobs toward a collection point. Test the direction before opening the spawning area.",
+    "kind": "obtain",
+    "target": "mob_grinding_utils:fan",
+    "count": 1,
+    "requires": [
+      "automation_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mob_grinding_utils"
+  },
+  {
+    "id": "automation_absorption",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Unpaid Interns",
+    "description": "Use an Absorption Hopper to collect nearby drops and experience. Route items to storage and experience to a separate tank.",
+    "kind": "obtain",
+    "target": "mob_grinding_utils:absorption_hopper",
+    "count": 1,
+    "requires": [
+      "automation_fan"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mob_grinding_utils"
+  },
+  {
+    "id": "automation_tank",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Account for Experience",
+    "description": "Collect liquid experience in a tank with room for another batch. Verify output sides before leaving the farm running.",
+    "kind": "obtain",
+    "target": "mob_grinding_utils:tank",
+    "count": 1,
+    "requires": [
+      "automation_absorption"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mob_grinding_utils"
+  },
+  {
+    "id": "automation_mob_test",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Management Has Been Automated",
+    "description": "Player checklist. Run a short enclosed test and verify drops and experience arrive at their separate destinations.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "automation_tank"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mob_grinding_utils"
+  },
+  {
+    "id": "automation_trash",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "The Circular Economy Ends Here",
+    "description": "Test an Item Trash Can with one expendable stack. Put a filter and a buffer before disposal so valuable stock cannot enter it.",
+    "kind": "obtain",
+    "target": "trashcans:item_trash_can",
+    "count": 1,
+    "requires": [
+      "automation_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "trashcans"
+  },
+  {
+    "id": "automation_overflow",
+    "chapter": "V · Somebody Else's Fucking Problem",
+    "title": "Irrecoverable Write-Off",
+    "description": "Player checklist. Verify allowed overflow is destroyed and a rejected sample stays safely upstream.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "automation_trash"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "trashcans"
   }
 ]

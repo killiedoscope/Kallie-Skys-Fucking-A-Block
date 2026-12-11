@@ -32,6 +32,8 @@ public final class VoidRecovery {
     private static final String CRAFTED = "ksfab_core:crafted_v1";
     private static final Map<Tier, ModConfigSpec.DoubleValue> LOSS = new EnumMap<>(Tier.class);
 
+    private static final String ARCHIVE = "ksfab_core:void_incidents_v1";
+    private static final int ARCHIVE_LIMIT = 24;
     public static final ModConfigSpec SPEC;
     private static final ModConfigSpec.EnumValue<Mode> MODE;
 
@@ -103,12 +105,21 @@ public final class VoidRecovery {
             inventory.setItem(slot, ItemStack.EMPTY);
         }
         CompoundTag last = persisted.getCompound("ksfab_core:last_void_incident_v1");
-        last.putInt("total", last.getInt("total") + 1);
+        ListTag archive = persisted.getList(ARCHIVE, Tag.TAG_COMPOUND);
+        if (archive.isEmpty() && last.contains("total")) {
+            archive.add(last.copy());
+        }
+        last.putInt("total", Math.min(last.getInt("total"), Integer.MAX_VALUE - 1) + 1);
         last.putInt("retained", retained);
         last.putInt("destroyed", destroyed);
         last.putString("tier", tier.id);
         last.putLong("timestamp", java.time.Instant.now().getEpochSecond());
         persisted.put("ksfab_core:last_void_incident_v1", last);
+        archive.add(last.copy());
+        if (archive.size() > ARCHIVE_LIMIT) {
+            archive.removeFirst();
+        }
+        persisted.put(ARCHIVE, archive);
         pending.add(encode(player, report(player, tier, retained, destroyed, losses.toString()), -1));
         persisted.put(PENDING, pending);
         inventory.setChanged();
@@ -126,6 +137,28 @@ public final class VoidRecovery {
                 "destroyed", last.getInt("destroyed"), "tier", last.getString("tier"),
                 "timestamp", last.getLong("timestamp"));
     }
+
+    public static java.util.List<Incident> archive(ServerPlayer player) {
+        CompoundTag data = persistent(player);
+        ListTag archive = data.getList(ARCHIVE, Tag.TAG_COMPOUND);
+        CompoundTag legacy = data.getCompound("ksfab_core:last_void_incident_v1");
+        if (archive.isEmpty() && legacy.contains("total")) {
+            return java.util.List.of(incident(legacy));
+        }
+        var incidents = new java.util.ArrayList<Incident>();
+        for (int i = archive.size() - 1; i >= 0; i--) {
+            incidents.add(incident(archive.getCompound(i)));
+        }
+        return incidents;
+    }
+
+    private static Incident incident(CompoundTag entry) {
+        String tier = Tier.parse(entry.getString("tier")).map(value -> value.title).orElse("Unknown");
+        return new Incident(entry.getInt("total"), entry.getLong("timestamp"), entry.getInt("retained"),
+                entry.getInt("destroyed"), tier);
+    }
+
+    public record Incident(int number, long timestamp, int retained, int destroyed, String difficulty) {}
 
     private static void retainHandbook(ServerPlayer player) {
         var inventory = player.getInventory();
