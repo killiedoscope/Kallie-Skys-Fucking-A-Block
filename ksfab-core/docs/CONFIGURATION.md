@@ -97,3 +97,10 @@ The first title is Unpaid Intern and renewable cobblestone qualifies for
 Probationary Employee. Nuclear Liability and Executive Liability default to
 manual assignment until operation and whole-pack completion proof exist.
 Earned ranks persist, and operator overrides and their removal are audited.
+
+## Management mail
+
+`ksfab_core-mail.toml` controls `messagesPerEmployee`, from 1 to 32, with a
+default of 24. Each world keeps mail in `data/ksfab_management_mail.dat`.
+Archived mail counts toward retention. Delivery removes the oldest records
+after the mailbox exceeds the configured limit.

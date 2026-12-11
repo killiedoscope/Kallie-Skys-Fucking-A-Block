@@ -54,6 +54,7 @@ public final class QuestNetwork {
     }
 
     public static void open(ServerPlayer player) {
+        dev.ksfab.core.mail.MailNetwork.send(player);
         send(player, true);
     }
 

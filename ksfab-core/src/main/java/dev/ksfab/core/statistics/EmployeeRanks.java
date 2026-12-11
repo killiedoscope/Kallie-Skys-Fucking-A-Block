@@ -2,6 +2,7 @@ package dev.ksfab.core.statistics;
 
 import dev.ksfab.core.administration.Audit;
 import dev.ksfab.core.handbook.Handbooks;
+import dev.ksfab.core.mail.ManagementMail;
 import dev.ksfab.core.progression.Geology;
 import dev.ksfab.core.quests.Quests;
 import java.util.EnumMap;
@@ -89,6 +90,9 @@ public final class EmployeeRanks {
         }
         if (!data.contains("earned", Tag.TAG_STRING) || next != previous) {
             data.putString("earned", next.id());
+            if (next.ordinal() > previous.ordinal()) {
+                ManagementMail.congratulate(player, next.label);
+            }
             appendHistory(data, player, next.label, "Progression");
             persistent.put(DATA, data);
         }

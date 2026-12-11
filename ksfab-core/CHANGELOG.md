@@ -32,3 +32,5 @@
 - Expanded Chapters V–X and opened all ten handbook chapters with 283 quests.
 - Added configurable cosmetic ranks, rank inspection and assignment, a handbook
   profile with measured statistics and a persistent archive of void reports.
+- Added management correspondence with an Employee Handbook inbox, persistent
+  read and archive status, and audited staff delivery commands.

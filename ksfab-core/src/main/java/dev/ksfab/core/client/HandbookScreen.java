@@ -1,6 +1,8 @@
 package dev.ksfab.core.client;
 
 import dev.ksfab.core.KSFABCore;
+import dev.ksfab.core.mail.MailNetwork;
+import dev.ksfab.core.mail.ManagementMail.Letter;
 import dev.ksfab.core.quests.QuestNetwork;
 import dev.ksfab.core.quests.QuestNetwork.EmployeeProfile;
 import java.time.Instant;
@@ -31,6 +33,8 @@ public final class HandbookScreen extends Screen {
     private EmployeeProfile profile;
     private ProfilePage profilePage;
     private int profileOffset;
+    private List<Letter> inbox;
+    private int letterIndex;
     private int chapter;
     private int offset;
     private int detailOffset;
@@ -85,15 +89,25 @@ public final class HandbookScreen extends Screen {
             }).bounds(left + 7, top + 6, 46, 18).build());
         }
         if (profilePage != null) {
-            int tabWidth = (panelWidth - 14) / ProfilePage.values().length;
+            int tabs = ProfilePage.values().length - (inbox == null ? 1 : 0);
+            int tabWidth = (panelWidth - 14) / tabs;
             for (ProfilePage page : ProfilePage.values()) {
+                if (page == ProfilePage.MAIL && inbox == null) {
+                    continue;
+                }
                 var tab = Button.builder(Component.literal(page.title), button -> {
                     profilePage = page;
                     profileOffset = 0;
+                    if (page == ProfilePage.MAIL) {
+                        PacketDistributor.sendToServer(new MailNetwork.Request(""));
+                    }
                     rebuild();
                 }).bounds(left + 7 + page.ordinal() * tabWidth, top + 28, tabWidth - 2, 18).build();
                 tab.active = profilePage != page;
                 addRenderableWidget(tab);
+            }
+            if (profilePage == ProfilePage.MAIL) {
+                addMailControls();
             }
             return;
         }
@@ -347,7 +361,7 @@ public final class HandbookScreen extends Screen {
             profileOffset = Math.min(profileOffset, Math.max(0, lines.size() - visibleProfileLines()));
             int y = top + 54;
             for (int i = profileOffset; i < lines.size() && i < profileOffset + visibleProfileLines(); i++) {
-                graphics.drawString(font, font.plainSubstrByWidth(lines.get(i), panelWidth - 20),
+                graphics.drawString(font, lines.get(i),
                         left + 10, y, 0xffffff, false);
                 y += 13;
             }
@@ -410,11 +424,54 @@ public final class HandbookScreen extends Screen {
         }
     }
 
-    private int visibleProfileLines() {
-        return Math.max(1, (height - top - 65) / 13);
+    private void addMailControls() {
+        if (inbox.isEmpty()) {
+            return;
+        }
+        letterIndex = Math.clamp(letterIndex, 0, inbox.size() - 1);
+        int y = height - 31;
+        var previous = Button.builder(Component.literal("<"), button -> selectLetter(-1)).bounds(left + 7, y, 20, 20).build();
+        var next = Button.builder(Component.literal(">"), button -> selectLetter(1)).bounds(left + 30, y, 20, 20).build();
+        previous.active = letterIndex > 0;
+        next.active = letterIndex + 1 < inbox.size();
+        addRenderableWidget(previous);
+        addRenderableWidget(next);
+        Letter letter = inbox.get(letterIndex);
+        if (!letter.read()) {
+            addRenderableWidget(Button.builder(Component.literal("Mark as read"), button ->
+                            PacketDistributor.sendToServer(new MailNetwork.Request(letter.id().toString())))
+                    .bounds(left + 55, y, 86, 20).build());
+        }
     }
 
-    private List<String> profileLines() {
+    private void selectLetter(int step) {
+        letterIndex += step;
+        profileOffset = 0;
+        rebuild();
+    }
+
+    private void updateInbox(List<Letter> letters) {
+        if (letters == null) {
+            return;
+        }
+        if (inbox != null && letterIndex < inbox.size()) {
+            var selectedId = inbox.get(letterIndex).id();
+            for (int i = 0; i < letters.size(); i++) {
+                if (letters.get(i).id().equals(selectedId)) {
+                    letterIndex = i;
+                    break;
+                }
+            }
+        }
+        inbox = letters;
+    }
+
+    private int visibleProfileLines() {
+        int footer = profilePage == ProfilePage.MAIL ? 89 : 65;
+        return Math.max(1, (height - top - footer) / 13);
+    }
+
+    private List<String> profileContent() {
         List<String> lines = new ArrayList<>();
         switch (profilePage) {
             case OVERVIEW -> {
@@ -428,6 +485,19 @@ public final class HandbookScreen extends Screen {
                 profile.statistics().forEach((label, count) -> lines.add(label + " · " + count));
                 if (lines.isEmpty()) {
                     lines.add("No employee statistics measured yet.");
+                }
+            }
+            case MAIL -> {
+                if (inbox.isEmpty()) {
+                    lines.add("No management correspondence.");
+                } else {
+                    Letter letter = inbox.get(letterIndex);
+                    lines.add("Message " + (letterIndex + 1) + " / " + inbox.size()
+                            + (letter.read() ? " · Read" : " · Unread"));
+                    lines.add(letter.sender() + " · " + Instant.ofEpochSecond(letter.timestamp()));
+                    lines.add(letter.subject());
+                    lines.add("");
+                    lines.add(letter.body());
                 }
             }
             case INCIDENTS -> {
@@ -445,8 +515,13 @@ public final class HandbookScreen extends Screen {
         return lines;
     }
 
+    private List<net.minecraft.util.FormattedCharSequence> profileLines() {
+        return profileContent().stream().flatMap(line ->
+                font.split(Component.literal(line), panelWidth - 20).stream()).toList();
+    }
+
     private enum ProfilePage {
-        OVERVIEW("Overview"), STATISTICS("Statistics"), INCIDENTS("Void reports");
+        OVERVIEW("Overview"), STATISTICS("Statistics"), INCIDENTS("Void reports"), MAIL("Mail");
 
         private final String title;
 
@@ -480,12 +555,18 @@ public final class HandbookScreen extends Screen {
             if (payload == null && !(minecraft.screen instanceof HandbookScreen)) {
                 return;
             }
+            var mail = MailNetwork.take(connection.getConnection());
+            List<Letter> letters = mail == null ? null
+                    : Arrays.asList(QuestNetwork.JSON.fromJson(mail.json(), Letter[].class));
             var profilePayload = QuestNetwork.takeProfile(connection.getConnection());
             EmployeeProfile profile = profilePayload == null ? null
                     : QuestNetwork.JSON.fromJson(profilePayload.json(), EmployeeProfile.class);
             if (payload == null) {
-                if (profile != null && minecraft.screen instanceof HandbookScreen screen) {
-                    screen.profile = profile;
+                if ((profile != null || letters != null) && minecraft.screen instanceof HandbookScreen screen) {
+                    if (profile != null) {
+                        screen.profile = profile;
+                    }
+                    screen.updateInbox(letters);
                     screen.rebuild();
                 }
                 return;
@@ -493,12 +574,15 @@ public final class HandbookScreen extends Screen {
             List<Row> rows = Arrays.asList(QuestNetwork.JSON.fromJson(payload.rows(), Row[].class));
             if (minecraft.screen instanceof HandbookScreen screen) {
                 screen.rows = rows;
+                screen.updateInbox(letters);
                 if (profile != null) {
                     screen.profile = profile;
                 }
                 screen.rebuild();
             } else if (payload.open()) {
-                minecraft.setScreen(new HandbookScreen(minecraft.screen, rows, profile));
+                var screen = new HandbookScreen(minecraft.screen, rows, profile);
+                screen.updateInbox(letters);
+                minecraft.setScreen(screen);
             }
         }
     }

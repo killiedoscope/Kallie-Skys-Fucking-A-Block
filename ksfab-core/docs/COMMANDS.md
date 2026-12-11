@@ -60,3 +60,19 @@ an operator's presence.
 - `/ksfab rank inspect <player>` reads an online employee's current title and recent promotions or manual changes.
 - `/ksfab rank assign <player> <rank>` applies a cosmetic override. Choose `automatic` to resume the stored progression title. `management` requires an explicit operator assignment.
 - `/employee-stats` and the handbook Profile show the effective title. Ordinary ranks never change command permissions.
+
+### Management correspondence
+
+Open the authorised Employee Handbook and choose **Profile → Mail**. Messages
+are paginated one at a time. Use **Mark as read** to update the delivery status.
+
+- `/ksfab mail send <recipient> "<subject>" <body>` stores a personal notice.
+- `/ksfab mail review <recipient> <body>` sends a performance review.
+- `/ksfab mail broadcast "<subject>" <body>` sends a copy to each currently online employee.
+- `/ksfab mail list <recipient>` shows retained IDs and delivery statuses.
+- `/ksfab mail inspect <recipient> <id>` reads a retained message and its status.
+- `/ksfab mail archive <recipient> <id>` hides a message from the employee inbox and retains it for staff inspection.
+
+Direct delivery supports known offline profiles. Subject and body have limits
+of 72 and 600 characters. Use the console for messages too long for in-game
+command entry.

@@ -213,3 +213,15 @@ pack checks, launch the existing **KSFAB Development** instance with the JAR.
   asset check resolved the new advancement icons in KSFAB Development.
 - The full dedicated probe booted and validated 283 quests. The ten new
   placement and acquisition triggers still need in-game unlock checks.
+
+## Management correspondence
+
+- Java 21 build and content validation tests passed. The dedicated full-pack
+  probe booted on NeoForge 21.1.268.
+- Console tests stored a notice and a performance review for a known offline
+  profile, inspected the notice, archived the review, and confirmed that
+  inspecting the same message ID under another recipient found no record.
+  An empty-server broadcast delivered to zero employees. After a restart,
+  the server listed all three retained messages with their expected statuses.
+- The JAR was staged in KSFAB Development. Prism's component metadata failure
+  prevented checking the inbox and mark-as-read interaction in the client.

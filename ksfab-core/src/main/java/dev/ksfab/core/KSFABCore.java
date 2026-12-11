@@ -21,6 +21,8 @@ import dev.ksfab.core.islands.IslandOwnership;
 import dev.ksfab.core.progression.Geology;
 import dev.ksfab.core.death.VoidRecovery;
 import dev.ksfab.core.handbook.Handbooks;
+import dev.ksfab.core.mail.MailNetwork;
+import dev.ksfab.core.mail.ManagementMail;
 import dev.ksfab.core.quests.Quests;
 import dev.ksfab.core.quests.QuestNetwork;
 import net.minecraft.world.Difficulty;
@@ -57,6 +59,9 @@ public final class KSFABCore {
         container.registerConfig(ModConfig.Type.SERVER, DiscordBridge.SPEC, "ksfab_core-discord.toml");
         DiscordBridge.register();
         container.registerConfig(ModConfig.Type.SERVER, Coffee.SPEC, "ksfab_core-coffee.toml");
+        container.registerConfig(ModConfig.Type.SERVER, ManagementMail.SPEC, "ksfab_core-mail.toml");
+        NeoForge.EVENT_BUS.addListener(ManagementMail::commands);
+        container.getEventBus().addListener(MailNetwork::register);
         Quests.register();
         EmployeeStatistics.register();
         container.registerConfig(ModConfig.Type.SERVER, EmployeeRanks.SPEC, "ksfab_core-ranks.toml");
