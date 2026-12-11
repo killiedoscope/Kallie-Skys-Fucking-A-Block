@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ksfab_core:block/coffee_machine"
+    }
+  }
+}

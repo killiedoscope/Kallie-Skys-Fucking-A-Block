@@ -1,0 +1,216 @@
+[
+  {
+    "id": "labour",
+    "chapter": "II \u00b7 Shaking Rocks for a Living",
+    "title": "Manual Labour",
+    "description": "Craft an oak sieve. Prepare a solid workspace and leave room for stockpiles.",
+    "kind": "craft",
+    "target": "exdeorum:oak_sieve",
+    "count": 1,
+    "requires": [
+      "independence"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "exdeorum"
+  },
+  {
+    "id": "mesh",
+    "chapter": "II \u00b7 Shaking Rocks for a Living",
+    "title": "Mesh Around and Find Out",
+    "description": "Craft a string mesh and install it in the sieve. Mob drops are a source of string.",
+    "kind": "craft",
+    "target": "exdeorum:string_mesh",
+    "count": 1,
+    "requires": [
+      "labour"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "exdeorum"
+  },
+  {
+    "id": "hammer",
+    "chapter": "II \u00b7 Shaking Rocks for a Living",
+    "title": "Crushing Expectations",
+    "description": "Craft a stone hammer. Test it on renewable cobblestone.",
+    "kind": "craft",
+    "target": "exdeorum:stone_hammer",
+    "count": 1,
+    "requires": [
+      "labour"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "exdeorum"
+  },
+  {
+    "id": "gravel",
+    "chapter": "II \u00b7 Shaking Rocks for a Living",
+    "title": "Gravel Misconduct",
+    "description": "Obtain eight gravel. Save some for the sieve before processing the rest.",
+    "kind": "obtain",
+    "target": "minecraft:gravel",
+    "count": 8,
+    "requires": [
+      "hammer"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "exdeorum"
+  },
+  {
+    "id": "sand",
+    "chapter": "II \u00b7 Shaking Rocks for a Living",
+    "title": "Sand Management",
+    "description": "Obtain sand by crushing gravel. Keep a stock of both materials.",
+    "kind": "obtain",
+    "target": "minecraft:sand",
+    "count": 8,
+    "requires": [
+      "gravel"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "exdeorum"
+  },
+  {
+    "id": "dust",
+    "chapter": "II \u00b7 Shaking Rocks for a Living",
+    "title": "Another One Bites the Dust",
+    "description": "Collect dust by crushing sand. Deposits are the employee\u2019s responsibility.",
+    "kind": "obtain",
+    "target": "exdeorum:dust",
+    "count": 4,
+    "requires": [
+      "sand"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "exdeorum"
+  },
+  {
+    "id": "iron",
+    "chapter": "II \u00b7 Shaking Rocks for a Living",
+    "title": "Iron Deficiency",
+    "description": "Sift resources and process enough material to obtain an iron ingot.",
+    "kind": "obtain",
+    "target": "minecraft:iron_ingot",
+    "count": 1,
+    "requires": [
+      "mesh",
+      "gravel"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "exdeorum"
+  },
+  {
+    "id": "water",
+    "chapter": "II \u00b7 Shaking Rocks for a Living",
+    "title": "Water Under the Bridge",
+    "description": "Make and use a bucket. Plan an infinite water source before moving either bucketful.",
+    "kind": "craft",
+    "target": "minecraft:bucket",
+    "count": 1,
+    "requires": [
+      "iron"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "exdeorum"
+  },
+  {
+    "id": "hot",
+    "chapter": "II \u00b7 Shaking Rocks for a Living",
+    "title": "Hot Property",
+    "description": "Obtain a lava bucket from a renewable setup. Keep the outlet isolated from wood.",
+    "kind": "obtain",
+    "target": "minecraft:lava_bucket",
+    "count": 1,
+    "requires": [
+      "water"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "exdeorum"
+  },
+  {
+    "id": "storage",
+    "chapter": "II \u00b7 Shaking Rocks for a Living",
+    "title": "Premeditated Hoarding",
+    "description": "Craft two chests to organise the outputs of your sifting line.",
+    "kind": "craft",
+    "target": "minecraft:chest",
+    "count": 2,
+    "requires": [
+      "labour"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "exdeorum"
+  },
+  {
+    "id": "automation",
+    "chapter": "II \u00b7 Shaking Rocks for a Living",
+    "title": "Unpaid Overtime",
+    "description": "Craft a hopper to move output between inventories and reduce manual handling.",
+    "kind": "craft",
+    "target": "minecraft:hopper",
+    "count": 1,
+    "requires": [
+      "iron",
+      "storage"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "exdeorum"
+  },
+  {
+    "id": "coffee_supplies",
+    "chapter": "II \u00b7 Shaking Rocks for a Living",
+    "title": "Coffee Supplies",
+    "description": "Claim two coffee beans. Roast them in a furnace, then craft the roasted beans into ground coffee. Sieve dirt with a string mesh for more.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "iron"
+    ],
+    "reward": "ksfab_core:coffee_beans",
+    "rewardCount": 2,
+    "mod": "exdeorum"
+  },
+  {
+    "id": "dependency_management",
+    "chapter": "II \u00b7 Shaking Rocks for a Living",
+    "title": "Dependency Management",
+    "description": "Brew a Fresh Pot. A coffee machine needs ground coffee, an empty pot, water, and Forge Energy.",
+    "kind": "obtain",
+    "target": "ksfab_core:fresh_pot",
+    "count": 1,
+    "requires": [
+      "coffee_supplies"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "exdeorum"
+  },
+  {
+    "id": "industry",
+    "chapter": "II \u00b7 Shaking Rocks for a Living",
+    "title": "Industrial Ambitions",
+    "description": "Stockpile iron for the first industrial machines. Document your material flow before adding power.",
+    "kind": "obtain",
+    "target": "minecraft:iron_ingot",
+    "count": 8,
+    "requires": [
+      "automation",
+      "hot",
+      "dust"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "exdeorum"
+  }
+]

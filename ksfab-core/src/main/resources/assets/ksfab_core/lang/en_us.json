@@ -1,0 +1,14 @@
+{
+  "ksfab.difficulty.tooltip": "Difficulty: %s",
+  "ksfab.difficulty.nightmare.warning": "Nightmare! is experimental. Players without operator permissions cannot lower it in settings.",
+  "ksfab.difficulty.unavailable": "Difficulty unavailable",
+  "item.ksfab_core.employee_handbook": "KSFAB Employee Handbook",
+  "item.ksfab_core.coffee_beans": "Coffee Beans",
+  "item.ksfab_core.roasted_coffee_beans": "Roasted Coffee Beans",
+  "item.ksfab_core.ground_coffee": "Ground Coffee",
+  "item.ksfab_core.empty_coffee_pot": "Empty Coffee Pot",
+  "item.ksfab_core.fresh_pot": "Fresh Pot",
+  "block.ksfab_core.coffee_machine": "Coffee Machine",
+  "effect.ksfab_core.caffeinated": "Caffeinated",
+  "itemGroup.ksfab_core.coffee": "KSFAB Coffee"
+}

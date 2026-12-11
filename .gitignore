@@ -11,3 +11,5 @@ saves/
 config/progressivestages/.editor-backups/
 
 config/progressivestages/.*
+
+!/ksfab-core/gradle/wrapper/gradle-wrapper.jar

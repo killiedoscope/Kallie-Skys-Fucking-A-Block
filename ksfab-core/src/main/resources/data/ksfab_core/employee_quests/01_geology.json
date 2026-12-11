@@ -1,0 +1,180 @@
+[
+  {
+    "id": "consent",
+    "chapter": "I \u00b7 A Geological Inconvenience",
+    "title": "Informed Consent",
+    "description": "The planet was removed following budgetary considerations. Acknowledge receipt of your handbook.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": null
+  },
+  {
+    "id": "net_worth",
+    "chapter": "I \u00b7 A Geological Inconvenience",
+    "title": "Your Entire Net Worth",
+    "description": "Inspect the island supplies. Check for a sapling before conducting aggressive forestry.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "consent"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": null
+  },
+  {
+    "id": "wood",
+    "chapter": "I \u00b7 A Geological Inconvenience",
+    "title": "Wood You Believe It",
+    "description": "Obtain four oak logs. Replant as you go so your inventory survives the next procurement cycle.",
+    "kind": "obtain",
+    "target": "minecraft:oak_log",
+    "count": 4,
+    "requires": [
+      "net_worth"
+    ],
+    "reward": "minecraft:oak_sapling",
+    "rewardCount": 1,
+    "mod": null
+  },
+  {
+    "id": "tools",
+    "chapter": "I \u00b7 A Geological Inconvenience",
+    "title": "Basic Competence",
+    "description": "Craft a wooden pickaxe. A fist is an equipment request with no approved budget.",
+    "kind": "craft",
+    "target": "minecraft:wooden_pickaxe",
+    "count": 1,
+    "requires": [
+      "wood"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": null
+  },
+  {
+    "id": "floor",
+    "chapter": "I \u00b7 A Geological Inconvenience",
+    "title": "A Floor Would Be Advisable",
+    "description": "Craft wooden slabs. Use bottom slabs to expand walkways without giving monsters a valid spawn surface.",
+    "kind": "craft",
+    "target": "minecraft:oak_slab",
+    "count": 6,
+    "requires": [
+      "tools"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": null
+  },
+  {
+    "id": "barriers",
+    "chapter": "I \u00b7 A Geological Inconvenience",
+    "title": "Occupational Health and Safety",
+    "description": "Craft oak fences. Fences delay ordinary zombies. Demolitionists view them as a scheduling issue.",
+    "kind": "craft",
+    "target": "minecraft:oak_fence",
+    "count": 3,
+    "requires": [
+      "floor"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": null
+  },
+  {
+    "id": "light",
+    "chapter": "I \u00b7 A Geological Inconvenience",
+    "title": "Placebo Lighting",
+    "description": "Craft torches. At higher KSFAB tiers, block light alone offers very little protection.",
+    "kind": "craft",
+    "target": "minecraft:torch",
+    "count": 4,
+    "requires": [
+      "floor"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": null
+  },
+  {
+    "id": "armed",
+    "chapter": "I \u00b7 A Geological Inconvenience",
+    "title": "Armed and Underqualified",
+    "description": "Craft a wooden sword. Leave a clear retreat route before meeting the night shift.",
+    "kind": "craft",
+    "target": "minecraft:wooden_sword",
+    "count": 1,
+    "requires": [
+      "floor"
+    ],
+    "reward": "minecraft:bread",
+    "rewardCount": 2,
+    "mod": null
+  },
+  {
+    "id": "negotiations",
+    "chapter": "I \u00b7 A Geological Inconvenience",
+    "title": "Negotiations With the Deceased",
+    "description": "Kill a hostile mob. Use a separate spawning pad with solid blocks.",
+    "kind": "kill",
+    "target": "*",
+    "count": 1,
+    "requires": [
+      "armed"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": null
+  },
+  {
+    "id": "rock_bottom",
+    "chapter": "I \u00b7 A Geological Inconvenience",
+    "title": "Rock Bottom",
+    "description": "Collect four stone pebbles from eligible hostile mobs.",
+    "kind": "obtain",
+    "target": "exdeorum:stone_pebble",
+    "count": 4,
+    "requires": [
+      "negotiations"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "exdeorum"
+  },
+  {
+    "id": "four_rocks",
+    "chapter": "I \u00b7 A Geological Inconvenience",
+    "title": "Four Rocks, One Block",
+    "description": "Craft cobblestone from Ex Deorum pebbles in a two-by-two square.",
+    "kind": "advancement",
+    "target": "ksfab_core:four_play",
+    "count": 1,
+    "requires": [
+      "rock_bottom"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "exdeorum"
+  },
+  {
+    "id": "independence",
+    "chapter": "I \u00b7 A Geological Inconvenience",
+    "title": "Geological Independence",
+    "description": "Mine two successive cobblestone formations from the same generator outlet on your island. Pebble drops stop once this is recorded.",
+    "kind": "milestone",
+    "target": "renewable_stone",
+    "count": 1,
+    "requires": [
+      "four_rocks"
+    ],
+    "reward": "minecraft:coal",
+    "rewardCount": 2,
+    "mod": "exdeorum"
+  }
+]

@@ -1,0 +1,26 @@
+# Changelog
+
+## 0.1.0 development build
+
+- Added the NeoForge module and Java 21 build workflow.
+- Added five server-side difficulty tiers and persistent personal overrides.
+- Added persistent hostile health and damage scaling.
+- Added difficulty-aware player-distance and light checks to the vanilla natural
+  hostile spawn paths used by the mod.
+- Added Aeronautical Engineer with tier-based natural rolls, administrator
+  assignment, and a protected Knockback XX stick.
+- Replaced the vanilla world-creation and single-player difficulty controls
+  with the five KSFAB tiers. Added server-synchronized settings and lock
+  confirmations, and effective tier display in multiplayer Online Options.
+- Added Skyblock Builder solo island allocation and island difficulty lookup.
+- Added Demolitionist, combined mutation assignment, and geological progression.
+- Added the Employee Handbook, two JSON chapters, quest item claims, and a native chapter browser.
+- Added experimental void inventory recovery and physical reports, opt-in through configuration.
+- Added saved Nightmare incidents, initial advancements, and administrator diagnostics and audit entries.
+- Added per-player item reward overrides and a configurable, persistent coffee machine with item, water, and energy capabilities.
+- Added persistent server-side vanish with observer mode, filtered vanilla visibility, and game mode restoration.
+- Added the Coffee Machine menu with synchronized brewing progress, water and energy.
+- Added the opt-in authenticated Discord bridge and Python clients.
+- Added the Employee Handbook's pannable prerequisite map and starter coffee supply quest.
+- Made void penalties permanent for survival void deaths and enabled KSFAB advancement chat announcements.
+- Added a KSFAB Coffee creative inventory tab.

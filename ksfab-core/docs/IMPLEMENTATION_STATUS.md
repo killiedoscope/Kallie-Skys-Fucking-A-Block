@@ -1,0 +1,24 @@
+# Implementation status
+
+This is a development build. See [Testing](TESTING.md) for what was exercised.
+
+| Area | Status | Scope |
+| --- | --- | --- |
+| Build foundation | Implemented | Java 21, Gradle Wrapper, NeoForge 21.1.265, GitHub Actions build and upload |
+| Difficulty and combat | Partially tested | Five UI tiers, commands and UUID overrides, locks, hostile health and damage snapshots, and island-owner tier lookup. Dedicated multiplayer UI has limited coverage |
+| Natural spawning | Implemented, gameplay verification pending | Natural candidate distance and ordinary monster placement light. Bespoke mod spawn predicates and full-pack spawn thresholds need validation |
+| Mutations | Partially tested | Configurable independent Aeronautical Engineer and Demolitionist rolls. Combined administrative assignment. Barrier destruction respects island ownership, mob-griefing and OPAC claims. Live fence and protection regression coverage is pending |
+| Islands | Partially implemented | Skyblock Builder solo allocation and island index. Invitations, join requests and leaving are restricted. Legacy shared teams require explicit administrator migration |
+| Geology | Partially implemented | Ex Deorum pebble drops and recipe integration, lava/water generator proof, persistent milestone and administrator controls. Modded generator recognition and transaction-level mining tests remain open |
+| Handbook | Partially tested | Custom UUID-bound item, first-join issuance, queued delivery when inventory is full, online issue/inspect/revoke and ordinary-death retention. Offline replacement commands and access audit review remain open |
+| Quests | Partially implemented | Two JSON chapters, a pannable prerequisite map and scrollable list, obtain/craft/kill/acknowledge/milestone/advancement tracking, and one inventory item reward per quest. Online item reward overrides are available. Chapter artwork, advanced objectives/rewards, offline tooling, and restart/reload regression coverage remain open |
+| Void and incident reports | Enabled for survival void deaths | Inventory loss and recovery modes, personal tiers, protected items and written reports. Curios, report statistics, full-inventory, disconnect and crash cases need coverage |
+| Nightmare events | Partially implemented | Saved, weighted player schedules, two concurrent events per player, and six events. Population-cap increase, full starter inventory policy and scheduler validation remain open |
+| Administration | Partially implemented | Player and location diagnostics and audit entries for implemented administrative actions. Troll commands and advanced diagnostics remain open |
+| Advancements | Partially implemented | Native resources and triggers for nearby natural spawns, aviation, combined-mutation kills, Nightmare, geology, and handbook replacement. Remaining specification advancements are open |
+| Coffee | Partially tested | Native menu for ingredients, output, progress, water and FE. Brewing and menu shift-click verified. External automation regression testing remains open |
+| Discord | Partially tested | Disabled-by-default signed loopback bridge and guild-only Python example. Local authorization, replay protection and online-player operations verified. Live Discord deployment and offline queues remain open |
+| Vanish | Tested with two clients | Spectator-based observer mode, viewer tracking and player-list filtering, rejoin persistence and restoration. JourneyMap and other mod-specific visibility remain unverified |
+| Full modpack and production capacity | Untested | Full pack on a dedicated host and 50 concurrent players on 12 GB remain unverified |
+
+The source tree is in `ksfab-core/` inside the existing KSFAB modpack repository.

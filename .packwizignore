@@ -29,3 +29,6 @@ packwiz.json
 config/progressivestages/.editor-backups/
 
 config/progressivestages/.*
+
+/ksfab-core/
+/.github/
