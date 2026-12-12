@@ -26,7 +26,8 @@ def read_asset(name, *, indexed=False):
             or any(char in name for char in "\\:%?#")
             or any(part.startswith(".") or part.lower() in PRIVATE_PARTS
                    for part in path.parts)
-            or path.suffix.lower() in PRIVATE_SUFFIXES):
+            or (path.suffix.lower() in PRIVATE_SUFFIXES
+    and name != "mods/ksfab_core-0.1.0.jar")):
         raise ValueError(f"Unsafe path in the pack: {name}")
     if indexed and (len(path.parts) < 2 or path.parts[0] not in PACK_ROOTS):
         raise ValueError(f"Unexpected indexed file: {name}")
