@@ -1,15 +1,25 @@
-packwiz.exe
-*.jar
-logs/
-crash-reports/
-saves/
-/pack-assets/
-/.pack-assets-*/
-/.wrangler/
-/node_modules/
+# Gradle and development runtime
+/ksfab-core/.gradle/
+/ksfab-core/build/
+/ksfab-core/run/
 
-config/progressivestages/.editor-backups/
+# IDE files
+.idea/
+.vscode/
+*.iml
 
-config/progressivestages/.*
+# Python
+__pycache__/
+.venv/
+*.pyc
 
-!/ksfab-core/gradle/wrapper/gradle-wrapper.jar
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Runtime data
+*.log
+/crash-reports/
+/logs/
+/saves/

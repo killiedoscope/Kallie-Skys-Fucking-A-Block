@@ -1,0 +1,217 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = true
+  is_enabled = true
+  randommode = false
+  layout_index = 0
+}
+
+menu_background {
+  image_path = [source:local]/config/fancymenu/assets/ksfab/office.png
+  background_type = image
+  slide = false
+  repeat_texture = false
+  parallax = false
+  instance_identifier = ksfab_office_background
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  instance_identifier = ksfab_office_logo
+  source = [source:local]/config/fancymenu/assets/ksfab/logo.png
+  repeat_texture = false
+  anchor_point = top-left
+  auto_sizing = false
+  stay_on_screen = true
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.082"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.082"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.65"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.21"}}
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  label = SINGLEPLAYER
+  backgroundnormal = [source:local]/config/fancymenu/assets/ksfab/button-idle.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ksfab/button-hover.png
+  nine_slice_custom_background = false
+  label_base_color = #D8C3A9
+  label_hover_color = #FFCE87
+  label_shadow = true
+  label_scale = {"placeholder":"calc","values":{"decimal":"true","expression":"{"placeholder":"guiheight"} * 0.0035"}}
+  navigatable = true
+  is_hidden = false
+  anchor_point = top-left
+  auto_sizing = false
+  stay_on_screen = true
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.08"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.335"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.57"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.086"}}
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  label = MULTIPLAYER
+  backgroundnormal = [source:local]/config/fancymenu/assets/ksfab/button-idle.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ksfab/button-hover.png
+  nine_slice_custom_background = false
+  label_base_color = #D8C3A9
+  label_hover_color = #FFCE87
+  label_shadow = true
+  label_scale = {"placeholder":"calc","values":{"decimal":"true","expression":"{"placeholder":"guiheight"} * 0.0035"}}
+  navigatable = true
+  is_hidden = false
+  anchor_point = top-left
+  auto_sizing = false
+  stay_on_screen = true
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.08"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.447"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.57"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.086"}}
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  label = OPTIONS
+  backgroundnormal = [source:local]/config/fancymenu/assets/ksfab/button-idle.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ksfab/button-hover.png
+  nine_slice_custom_background = false
+  label_base_color = #D8C3A9
+  label_hover_color = #FFCE87
+  label_shadow = true
+  label_scale = {"placeholder":"calc","values":{"decimal":"true","expression":"{"placeholder":"guiheight"} * 0.0035"}}
+  navigatable = true
+  is_hidden = false
+  anchor_point = top-left
+  auto_sizing = false
+  stay_on_screen = true
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.08"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.559"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.57"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.086"}}
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = titlescreen_mods_button
+  label = MODS
+  backgroundnormal = [source:local]/config/fancymenu/assets/ksfab/button-idle.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ksfab/button-hover.png
+  nine_slice_custom_background = false
+  label_base_color = #D8C3A9
+  label_hover_color = #FFCE87
+  label_shadow = true
+  label_scale = {"placeholder":"calc","values":{"decimal":"true","expression":"{"placeholder":"guiheight"} * 0.0035"}}
+  navigatable = true
+  is_hidden = false
+  anchor_point = top-left
+  auto_sizing = false
+  stay_on_screen = true
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.08"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.671"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.57"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.086"}}
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  label = QUIT GAME
+  backgroundnormal = [source:local]/config/fancymenu/assets/ksfab/button-idle.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ksfab/button-hover.png
+  nine_slice_custom_background = false
+  label_base_color = #D8C3A9
+  label_hover_color = #FFCE87
+  label_shadow = true
+  label_scale = {"placeholder":"calc","values":{"decimal":"true","expression":"{"placeholder":"guiheight"} * 0.0035"}}
+  navigatable = true
+  is_hidden = false
+  anchor_point = top-left
+  auto_sizing = false
+  stay_on_screen = true
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.08"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.783"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.57"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"} * 0.086"}}
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_realms_notification_icons_widget
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_branding_widget
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = title_screen_copyright_button
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 604330
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 376306
+  anchor_point = vanilla
+  is_hidden = true
+}

@@ -17,8 +17,8 @@ This is a development build. See [Testing](TESTING.md) for what was exercised.
 | Administration | Partially implemented | Player and location diagnostics and audit entries for implemented administrative actions. Troll commands and advanced diagnostics remain open |
 | Advancements | Partially implemented | Native resources and triggers for nearby natural spawns, aviation, combined-mutation kills, Nightmare, geology, and handbook replacement. Remaining specification advancements are open |
 | Coffee | Partially tested | Native menu for ingredients, output, progress, water and FE. Brewing and menu shift-click verified. External automation regression testing remains open |
-| Discord | Partially tested | Disabled-by-default signed loopback bridge and guild-only Python example. Local authorization, replay protection and online-player operations verified. Client Rich Presence integrates separately with local desktop Discord on Unix. Live bot deployment and offline queues remain open |
-| Vanish | Tested with two clients | Spectator-based observer mode, viewer tracking and player-list filtering, rejoin persistence and restoration. JourneyMap and other mod-specific visibility remain unverified |
+| Discord | Partially tested | Disabled-by-default signed loopback bridge and guild-only Python example. Local authorization, replay protection and online-player operations verified. Client Rich Presence integrates with local Discord, with configurable activity and vanish privacy. Live bot deployment and offline queues remain open |
+| Vanish | Gamemode-independent | Creative administration and passive observation profiles, private HUD, hidden player tracking and tab filtering. See [validation](TESTING.md) for current coverage. Independent mod-specific broadcasts remain unverified |
 | Full modpack and production capacity | Dedicated startup tested | The 80 server-side policy-selected mods and Core booted on NeoForge 21.1.268 with a Skyblock start. Production hosting and 50 concurrent players on 12 GB remain unverified |
 
 The source tree is in `ksfab-core/` inside the existing KSFAB modpack repository.

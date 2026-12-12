@@ -1,0 +1,12 @@
+##[general]
+
+B:play_vanilla_menu_music = 'false';
+
+##[customization]
+
+B:modpack_mode = 'true';
+B:show_customization_overlay = 'false';
+
+##[global_customizations]
+
+S:global_menu_music_tracks = '[source:local]/config/fancymenu/assets/ksfab/music/rustedgears.ogg%!source_end!%';

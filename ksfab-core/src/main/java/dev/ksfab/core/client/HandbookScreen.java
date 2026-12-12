@@ -158,6 +158,13 @@ public final class HandbookScreen extends Screen {
                 }).bounds(left + 9 + half, height - 31, half, 20).build());
     }
 
+    public String currentChapter() {
+        if (profilePage != null) {
+            return "";
+        }
+        return rows.stream().map(Row::chapter).distinct().skip(chapter).findFirst().orElse("");
+    }
+
     private void navigate(int step, int size) {
         chapter = Math.floorMod(chapter + step, size);
         offset = 0;

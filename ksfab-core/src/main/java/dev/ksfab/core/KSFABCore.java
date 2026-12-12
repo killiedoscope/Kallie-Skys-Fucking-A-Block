@@ -48,6 +48,7 @@ public final class KSFABCore {
         NeoForge.EVENT_BUS.addListener(AeronauticalEngineer::removeIssuedDrops);
         NeoForge.EVENT_BUS.addListener(MutationCommands::register);
         container.getEventBus().addListener(DifficultyNetwork::register);
+        container.getEventBus().addListener(dev.ksfab.core.networking.PresenceProfile::register);
         IslandOwnership.register();
         container.registerConfig(ModConfig.Type.SERVER, Geology.SPEC, "ksfab_core-geology.toml");
         Geology.register();
@@ -57,7 +58,9 @@ public final class KSFABCore {
         NightmareDirector.register();
         Handbooks.register(container.getEventBus());
         Coffee.register(container.getEventBus());
+        container.registerConfig(ModConfig.Type.SERVER, Vanish.SPEC, "ksfab_core-vanish.toml");
         Vanish.register();
+        container.getEventBus().addListener(dev.ksfab.core.vanish.VanishNetwork::register);
         container.registerConfig(ModConfig.Type.SERVER, DiscordBridge.SPEC, "ksfab_core-discord.toml");
         DiscordBridge.register();
         container.registerConfig(ModConfig.Type.SERVER, Coffee.SPEC, "ksfab_core-coffee.toml");

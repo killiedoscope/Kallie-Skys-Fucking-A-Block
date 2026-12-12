@@ -242,7 +242,7 @@ public final class DiscordBridge {
         Map<String, ?> body = switch (request.action) {
             case "employee.inspect" -> Map.of("uuid", target.getUUID().toString(), "difficulty", state.effective(target.getUUID()).id,
                     "personalOverride", state.hasOverride(target.getUUID()), "renewableStone", Geology.hasRenewableStone(target),
-                    "statistics", EmployeeStatistics.snapshot(target), "rank", EmployeeRanks.label(target));
+                    "statistics", EmployeeStatistics.snapshot(target), "rank", EmployeeRanks.label(target), "vanished", dev.ksfab.core.vanish.Vanish.isHidden(target));
             case "employee.incidents" -> VoidRecovery.incidentSummary(target);
             case "handbook.issue" -> {
                 int copy = Handbooks.issueReplacement(target);

@@ -258,6 +258,22 @@ public final class Quests {
         return state.getInt("count");
     }
 
+    public static int availableCount() {
+        return definitions.size();
+    }
+
+    public static int claimedCount(ServerPlayer player) {
+        var saved = player.getPersistentData().getCompound(net.minecraft.world.entity.player.Player.PERSISTED_NBT_TAG)
+                .getCompound(RECORD);
+        int count = 0;
+        for (String id : saved.getAllKeys()) {
+            if (definitions.containsKey(id) && saved.getCompound(id).getBoolean("claimed")) {
+                count++;
+            }
+        }
+        return count;
+    }
+
     public static boolean hasClaimed(ServerPlayer player, String id) {
         return player.getPersistentData().getCompound(net.minecraft.world.entity.player.Player.PERSISTED_NBT_TAG)
                 .getCompound(RECORD).getCompound(id).getBoolean("claimed");

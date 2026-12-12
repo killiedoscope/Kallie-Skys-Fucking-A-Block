@@ -36,3 +36,6 @@
   read and archive status, and audited staff delivery commands.
 - Added configurable employee rank prefixes in normal player chat.
 - Added client Rich Presence for desktop Discord on Linux and macOS.
+- Made vanish independent of game mode and added administrative and observation profiles.
+- Expanded Discord Rich Presence with configurable activities, verified profile
+  fields, privacy while vanished, timers, artwork, and Windows named-pipe support.

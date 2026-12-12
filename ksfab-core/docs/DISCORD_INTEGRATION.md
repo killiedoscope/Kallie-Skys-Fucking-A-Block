@@ -61,13 +61,6 @@ in that Discord guild. Replies are ephemeral.
 
 ## Client Rich Presence
 
-The client publishes **Playing KSFAB** and the current menu, singleplayer
-or multiplayer state to the player's local desktop Discord over IPC on
-Linux and macOS. It publishes a play timer while in a world. It sends
-no world name, address, invite, player name, bot token, or chat content.
-Windows named-pipe support is pending.
-
-`config/ksfab_core-presence.toml` enables presence by default and uses the
-KSFAB public Discord Application ID. Set `enabled = false` to opt out.
-An absent Discord client leaves Minecraft running normally. This feature
-does not use the server bridge or require a Discord bot.
+[Discord Rich Presence](RICH_PRESENCE.md) connects to the local desktop app.
+The server bridge remains separate and authorised employee inspection can
+return the connected employee's vanish state.

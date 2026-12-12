@@ -41,14 +41,13 @@ These commands require permission level 2 and target a single standard zombie.
 
 ## Vanish
 
-Level 2 operators can run `/vanish`, `/vanish on`, `/vanish off`, or
-`/vanish status`. Vanish uses spectator movement and restores the original
-game mode when cleared. It persists across reconnects. Public chat is disabled
-while vanished. Vanilla entity tracking, tab, ordinary `/list`, server-list
-status, and vanilla join/leave announcements are filtered. Administrator
-selectors and other authoritative server tools retain access. Third-party maps,
-mod-specific announcements and commands that broadcast player names can expose
-an operator's presence.
+Level 2 operators can use `/vanish [on|off|status|list]` with their current game
+mode. `/vanish <creative|spectator|survival>` explicitly selects a mode and
+enables vanish. `/vanish profile <administrative|observation>` selects the
+interaction profile. See [Administrative vanish](VANISH.md).
+
+The client supports `/ksfab-presence <status|clear|reconnect|debug>`. See
+[Discord Rich Presence](RICH_PRESENCE.md).
 
 ## Employee statistics
 

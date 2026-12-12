@@ -1,8 +1,36 @@
 hash-format = "sha256"
 
 [[files]]
-file = "h"
-hash = "81ff7d17e0386535ed3f050d2c4eadd46150af3fc677eea1fd4ccc354bf65f70"
+file = "config/fancymenu/assets/ksfab/button-hover.png"
+hash = "3351c35f28515681c0238d62555ce647de80fd53239feec89b93ef1a214a0b82"
+
+[[files]]
+file = "config/fancymenu/assets/ksfab/button-idle.png"
+hash = "a36d15ea0449d44843fa5a7931ad81397a75eeb39b738a67af36ec7e225684f0"
+
+[[files]]
+file = "config/fancymenu/assets/ksfab/logo.png"
+hash = "00b7e93208ef5b7740b7187a463bba018a03547001154616b15cf18c7c7abc63"
+
+[[files]]
+file = "config/fancymenu/assets/ksfab/music/rustedgears.ogg"
+hash = "1c6f72d7fcc315988caf390ca2f8ac89afbda47674c250a898e7ca7ee2c91ef6"
+
+[[files]]
+file = "config/fancymenu/assets/ksfab/office.png"
+hash = "f71701d7f9cae48c245562a89649ab9c421ded5cd97d3c0eee0d88ee94dd2038"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
+
+[[files]]
+file = "config/fancymenu/customization/ksfab_title_screen.txt"
+hash = "896d72374e75e40fa85efc404fe9d33a635c57ff3b5b688a074177cfc2e8540d"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "0b8e72adaf4577fbd3d29aaaa212ba27cb8061551f12089435eaff1407580bf6"
 
 [[files]]
 file = "mods/advancedae-addon.pw.toml"
@@ -60,6 +88,11 @@ hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
+file = "mods/ars-nouveau.pw.toml"
+hash = "ae1b6453c7398ee704bb11888de157b612fb1d3e79eb1f18c9b6d79b7e48e0a9"
+metafile = true
+
+[[files]]
 file = "mods/artifacts.pw.toml"
 hash = "416b7f130791397fb2ceb9e89ce3fd0e870f207c8e40b759c069cb58b7544314"
 metafile = true
@@ -95,13 +128,28 @@ hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
 metafile = true
 
 [[files]]
+file = "mods/common-capabilities.pw.toml"
+hash = "f0da6535d61dbbe5c7c62e970a3d2cb02ae4aecb70853f194dc6581374b9a7b8"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
 metafile = true
 
 [[files]]
+file = "mods/cucumber.pw.toml"
+hash = "b2059d79bf6e41281a26b5b75a8f0cb20804079fe49a22042a26aa5ce28ba7f5"
+metafile = true
+
+[[files]]
 file = "mods/curios.pw.toml"
 hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
+metafile = true
+
+[[files]]
+file = "mods/cyclops-core.pw.toml"
+hash = "ce4528e66e4fd6bc0825645e195739b15e14f7295ee81b91b6e7c23d83bf00f9"
 metafile = true
 
 [[files]]
@@ -125,13 +173,33 @@ hash = "03494a76b42b1b79e4d36a93317b8e884cafdb7e08f6103ce47ecd4e4df57645"
 metafile = true
 
 [[files]]
+file = "mods/extended-crafting.pw.toml"
+hash = "ba64df29d7c2f4c93f22df576ac4d217eeb695cab602769dc03bbebf1868aa6b"
+metafile = true
+
+[[files]]
 file = "mods/fancymenu.pw.toml"
 hash = "dbb62ffcdfe6b30267d22bba9e758a3d5c3a429cc75df5bc4ec7d85af2205a37"
 metafile = true
 
 [[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
+metafile = true
+
+[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
+metafile = true
+
+[[files]]
+file = "mods/flux-networks.pw.toml"
+hash = "ad8209e472d463c9fcd19ca708fcd9c1a4a1bc69c9f0ca22efeacb414e9ab7a8"
+metafile = true
+
+[[files]]
+file = "mods/framedblocks.pw.toml"
+hash = "6d937e4bbf525c3d446fb1fc37cc9909a5a5cbecbd4f4451872bf94dbc06d986"
 metafile = true
 
 [[files]]
@@ -141,7 +209,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "196cf656ac9680b747d4059ac3d5124800088a6e2bcbc2c5118b22d41e7d21fd"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
 
 [[files]]
@@ -167,6 +235,16 @@ metafile = true
 [[files]]
 file = "mods/industrial-foregoing.pw.toml"
 hash = "ba23075f690dafeee159499714c2810736e37f362e509763fcf3a838027181d0"
+metafile = true
+
+[[files]]
+file = "mods/integrated-dynamics.pw.toml"
+hash = "75b629f03ddbf314615a94416aaec1a3a3aa4e6fe35213cb0f4b8a7cd290d327"
+metafile = true
+
+[[files]]
+file = "mods/integrated-tunnels.pw.toml"
+hash = "777ff8c716e2eeabf074d3a7f75802ce15acb00538fa96ea554fbd1700fdce49"
 metafile = true
 
 [[files]]
@@ -200,18 +278,37 @@ hash = "3cddf2b69c7e1c1eaa5b4d46c791cb994a43a42eea46a0805c84aa47bbcf4e55"
 metafile = true
 
 [[files]]
+file = "mods/ksfab_core-0.1.0.jar"
+hash = "1d4046a61f759f94bac80c86487954375812deba1af5bd7d728d02a2d7c9b51c"
+
+[[files]]
 file = "mods/kubejs.pw.toml"
 hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
 metafile = true
 
 [[files]]
+file = "mods/laserio.pw.toml"
+hash = "0d7ce37fd00f170025118f0e3fbeef7f4e7147c332b1a5a4e924950eb5e36bc0"
+metafile = true
+
+[[files]]
 file = "mods/libx.pw.toml"
-hash = "c89eb8fc2deafc4350c3de459473e44d718fa0afdf9e39341cdd9c91da7dff5d"
+hash = "e2ec65c2771dcb0fdff8d6c79273bc450e98b995b69d343cd42bf842ffb9937a"
 metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
 hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
+metafile = true
+
+[[files]]
+file = "mods/mcjtylib.pw.toml"
+hash = "90336b22eea675a8e61737d52b7cd4f0d4c5c43e4e88a87d5eaab14d9d541779"
+metafile = true
+
+[[files]]
+file = "mods/mega.pw.toml"
+hash = "c9f9996ced5f4abf2ab982bb2521bef1798cf1fc6d6ebc435e38075894921efe"
 metafile = true
 
 [[files]]
@@ -235,8 +332,18 @@ hash = "31d0eea187dfa6496aaacdba12c638c01faa66f5c3fa7deabb59f024e38e6787"
 metafile = true
 
 [[files]]
+file = "mods/mob-grinding-utils.pw.toml"
+hash = "ed334bd8ff25757d72ac569a854f0a846b786d7704c2c36ebd95c00b97c7a6fe"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
+metafile = true
+
+[[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "baffe975cc50a52d106aa2449dc539f000b339419f5527d85b7fc840efaf9cc1"
 metafile = true
 
 [[files]]
@@ -257,6 +364,11 @@ metafile = true
 [[files]]
 file = "mods/observable.pw.toml"
 hash = "3e477c97729015ac6184c0b56cb148947b7c0dc5cca764336ee96719f05f05e6"
+metafile = true
+
+[[files]]
+file = "mods/occultism.pw.toml"
+hash = "8c23e63e94bb05069e27518d72d9671782892fe284f19a250b825e7bafb9d37f"
 metafile = true
 
 [[files]]
@@ -285,6 +397,11 @@ hash = "d935e4ce118d15c88b10809df85e801f0e9577855f870f3c28e5a0bd5e7fecf6"
 metafile = true
 
 [[files]]
+file = "mods/rftools-base.pw.toml"
+hash = "a1c42724d582ac6b5dc341022f30e89bef991cc09fea40fd79751818ad2e6d9f"
+metafile = true
+
+[[files]]
 file = "mods/rhino.pw.toml"
 hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
 metafile = true
@@ -295,8 +412,18 @@ hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
 metafile = true
 
 [[files]]
+file = "mods/sky-guis.pw.toml"
+hash = "861e70dab1b0fb9301f9b6443ad372d929d8fbb1917bfe499ebda0c689d45439"
+metafile = true
+
+[[files]]
 file = "mods/skyblock-builder.pw.toml"
-hash = "e59a9ae63903c9b0509e69bbee8424448f3847577d338b29385ae271f1600528"
+hash = "788c4109a9cce028d4779ec4f5ecf1692f7ab39a412c7323bd6cfa35b21588b7"
+metafile = true
+
+[[files]]
+file = "mods/smartbrainlib.pw.toml"
+hash = "6e7ce9c2aee5bb72d2698eb89035c9b2458d20daa0782e1a03cfba7a6647621e"
 metafile = true
 
 [[files]]
@@ -347,4 +474,9 @@ metafile = true
 [[files]]
 file = "mods/veinminer.pw.toml"
 hash = "9fb268229d67cf4617f376ed5d0a516a7a97682736de8eb917d29d96080cdd93"
+metafile = true
+
+[[files]]
+file = "mods/xnet.pw.toml"
+hash = "b9be0212494fb03692f267206d825bc8835b9bf2fad907e1ad2789f2b0af781f"
 metafile = true

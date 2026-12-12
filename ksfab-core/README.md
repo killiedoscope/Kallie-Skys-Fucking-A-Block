@@ -11,3 +11,5 @@ build as experimental.
 
 [Commands](docs/COMMANDS.md) · [Configuration](docs/CONFIGURATION.md) ·
 [Testing](docs/TESTING.md) · [Implementation status](docs/IMPLEMENTATION_STATUS.md)
+
+[Discord Rich Presence](docs/RICH_PRESENCE.md) · [Administrative vanish](docs/VANISH.md)

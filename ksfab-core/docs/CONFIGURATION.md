@@ -108,3 +108,13 @@ after the mailbox exceeds the configured limit.
 The ranks config also exposes `showInChat` and `chatRankColor`. The
 prefix decorates the sender's display name in ordinary player chat.
 Private messages, announcements and command output keep their own formatting.
+
+## Vanish and Rich Presence
+
+The server-side `ksfab_core-vanish.toml` controls pickup, push collision,
+block triggers, new hostile targeting, and vanilla nearest-player spawn
+checks. See [Administrative vanish](VANISH.md) for compatibility limits.
+
+The client-side `ksfab_core-presence.toml` controls Discord publication,
+the private vanish HUD, the activity timer, public links and privacy.
+See [Discord Rich Presence](RICH_PRESENCE.md) for defaults and artwork.

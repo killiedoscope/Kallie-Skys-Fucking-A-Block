@@ -64,11 +64,13 @@ public final class EmployeeRanks {
         NeoForge.EVENT_BUS.<PlayerEvent.PlayerLoggedInEvent>addListener(event -> {
             if (event.getEntity() instanceof ServerPlayer player) {
                 refresh(player);
+                dev.ksfab.core.networking.PresenceProfile.sync(player);
             }
         });
         NeoForge.EVENT_BUS.<PlayerTickEvent.Post>addListener(event -> {
             if (event.getEntity() instanceof ServerPlayer player && player.tickCount % 100 == 0) {
                 refresh(player);
+                dev.ksfab.core.networking.PresenceProfile.sync(player);
             }
         });
     }
