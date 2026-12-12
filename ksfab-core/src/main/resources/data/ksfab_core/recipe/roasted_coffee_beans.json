@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "ksfab_core:coffee_beans"
+  },
+  "result": {
+    "id": "ksfab_core:roasted_coffee_beans",
+    "count": 1
+  },
+  "experience": 0.1,
+  "cookingtime": 120
+}

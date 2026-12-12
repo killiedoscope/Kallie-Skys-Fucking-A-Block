@@ -1,0 +1,413 @@
+[
+  {
+    "id": "ie_intro",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "The Industrial Revolution Was a Mistake",
+    "description": "Plan a separate factory platform with clear access on both sides of each machine. Chapter II covers the iron and other basic materials you will need.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_manual",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Read Before Signing",
+    "description": "Obtain the Engineer’s Manual. Use its structure previews and check input, output and power faces before putting down expensive blocks.",
+    "kind": "obtain",
+    "target": "immersiveengineering:manual",
+    "count": 1,
+    "requires": [
+      "ie_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_hammer",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Percussive Certification",
+    "description": "Make an Engineer’s Hammer. It forms multiblocks and changes the configuration of certain blocks.",
+    "kind": "obtain",
+    "target": "immersiveengineering:hammer",
+    "count": 1,
+    "requires": [
+      "ie_manual"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_coke_bricks",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Fireproof the Paperwork",
+    "description": "Craft the first Coke Bricks from clay, sandstone and bricks. Consult the Coke Oven preview for the full material bill.",
+    "kind": "obtain",
+    "target": "immersiveengineering:cokebrick",
+    "count": 1,
+    "requires": [
+      "ie_hammer"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_coke",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "A Machine of Considerable Girth",
+    "description": "Build and form the Coke Oven with your hammer. The handbook checks the multiblock formation advancement.",
+    "kind": "advancement",
+    "target": "immersiveengineering:main/mb_cokeoven",
+    "count": 1,
+    "requires": [
+      "ie_coke_bricks"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_fuel",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "At Least It Burns",
+    "description": "Process coal in the Coke Oven and collect coal coke for the Blast Furnace. Obtaining coke from another player also satisfies this objective.",
+    "kind": "obtain",
+    "target": "immersiveengineering:coal_coke",
+    "count": 1,
+    "requires": [
+      "ie_coke"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_creosote",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "The Unsuitable Beverage",
+    "description": "Collect a bucket of creosote from the Coke Oven. The liquid needs storage if you want a repeatable process.",
+    "kind": "obtain",
+    "target": "immersiveengineering:creosote_bucket",
+    "count": 1,
+    "requires": [
+      "ie_coke"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_treated",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Weatherproof the Evidence",
+    "description": "Use creosote and planks to produce treated wood for early engineering parts. Keep some for repairs and power generation.",
+    "kind": "obtain",
+    "target": "immersiveengineering:treated_wood_horizontal",
+    "count": 1,
+    "requires": [
+      "ie_creosote"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_component",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "A Component of Your Component",
+    "description": "Make an iron mechanical component from iron plates and copper. It has several uses in early machine construction.",
+    "kind": "obtain",
+    "target": "immersiveengineering:component_iron",
+    "count": 1,
+    "requires": [
+      "ie_hammer"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_cutter",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Wire Transfer Fees",
+    "description": "Craft wire cutters. Use them to produce wire from plates and to remove an unwanted wire connection.",
+    "kind": "obtain",
+    "target": "immersiveengineering:wirecutter",
+    "count": 1,
+    "requires": [
+      "ie_hammer"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_connector",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Conduct Yourself Accordingly",
+    "description": "Make LV connectors for machine endpoints. Check the connector tier before attaching a wire.",
+    "kind": "obtain",
+    "target": "immersiveengineering:connector_lv",
+    "count": 1,
+    "requires": [
+      "ie_cutter"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_relay",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Extend the Argument",
+    "description": "Use an LV relay to route a line around an obstruction. A relay routes wire between endpoints.",
+    "kind": "obtain",
+    "target": "immersiveengineering:connector_lv_relay",
+    "count": 1,
+    "requires": [
+      "ie_connector"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_coil",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Copper Has Entered the Chat",
+    "description": "Turn copper wire into an LV wire coil. Keep paths clear around the connectors for placement.",
+    "kind": "obtain",
+    "target": "immersiveengineering:wirecoil_copper",
+    "count": 1,
+    "requires": [
+      "ie_cutter"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_dynamo",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "The Power of Going in Circles",
+    "description": "Place a Kinetic Dynamo. Position the rotor against the face shown in the manual. Placement alone does not confirm power output.",
+    "kind": "advancement",
+    "target": "immersiveengineering:main/place_dynamo",
+    "count": 1,
+    "requires": [
+      "ie_component"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_windmill",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Wind, Now on Payroll",
+    "description": "Place a windmill with clear space for the blades. Check rotor direction and clearance in the manual.",
+    "kind": "advancement",
+    "target": "immersiveengineering:main/place_windmill",
+    "count": 1,
+    "requires": [
+      "ie_treated",
+      "ie_dynamo"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_wired",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Circuit Acceptance Test",
+    "description": "Connect compatible posts with a wire coil. The awarded wiring advancement verifies a connection. Use a powered consumer to check whether energy reaches the other end.",
+    "kind": "advancement",
+    "target": "immersiveengineering:main/connect_wire",
+    "count": 1,
+    "requires": [
+      "ie_connector",
+      "ie_coil",
+      "ie_windmill"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_capacitor",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Save Some for Tomorrow",
+    "description": "Craft an LV Capacitor. Use JEI to check the lead plates and redstone acid ingredient. Configure the energy input and output faces separately.",
+    "kind": "obtain",
+    "target": "immersiveengineering:capacitor_lv",
+    "count": 1,
+    "requires": [
+      "ie_wired"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_conveyor",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "The Floor Has Been Automated",
+    "description": "Place a conveyor. Test a safe endpoint before adding more belts so items do not fall off the island.",
+    "kind": "advancement",
+    "target": "immersiveengineering:main/place_conveyor",
+    "count": 1,
+    "requires": [
+      "ie_component"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_alloy",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Metallurgical Compromise",
+    "description": "Obtain electrum. Compare the installed alloy recipes in JEI and consider the Alloy Kiln for early batches.",
+    "kind": "obtain",
+    "target": "immersiveengineering:ingot_electrum",
+    "count": 1,
+    "requires": [
+      "ie_hammer"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_blast_bricks",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Occupational Exposure",
+    "description": "Start this steel branch when you have nether bricks and a magma block. The power route can be completed without it.",
+    "kind": "obtain",
+    "target": "immersiveengineering:blastbrick",
+    "count": 1,
+    "requires": [
+      "ie_fuel"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_blast",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Steel Yourself",
+    "description": "Form the Blast Furnace using its manual layout. Stock iron and coke and allow space for slag.",
+    "kind": "advancement",
+    "target": "immersiveengineering:main/mb_blastfurnace",
+    "count": 1,
+    "requires": [
+      "ie_blast_bricks"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_steel",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "More Expensive Iron",
+    "description": "Acquire steel. IE grants this advancement on acquiring its steel ingot. Run a batch locally if you want to confirm your furnace works.",
+    "kind": "advancement",
+    "target": "immersiveengineering:main/make_steel",
+    "count": 1,
+    "requires": [
+      "ie_blast"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_crusher",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Manual Labour Has Been Discontinued",
+    "description": "Form a Crusher using the manual preview. Supply power at the marked input and collect the product clear of the intake.",
+    "kind": "advancement",
+    "target": "immersiveengineering:multiblocks/mb_crusher",
+    "count": 1,
+    "requires": [
+      "ie_steel",
+      "ie_wired",
+      "ie_conveyor"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_pressed",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Pressing Administrative Matters",
+    "description": "Form a Metal Press. It needs an appropriate mold on the piston before it can process a workpiece.",
+    "kind": "advancement",
+    "target": "immersiveengineering:multiblocks/mb_metalpress",
+    "count": 1,
+    "requires": [
+      "ie_steel",
+      "ie_wired",
+      "ie_conveyor"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_mold",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "This Meeting Could Have Been a Plate",
+    "description": "Obtain a plate mold. Install it and try an acceptable ingot once the press is powered. This objective checks only the mold.",
+    "kind": "obtain",
+    "target": "immersiveengineering:mold_plate",
+    "count": 1,
+    "requires": [
+      "ie_pressed"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_improved",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Your Factory Requires Another Factory",
+    "description": "Form the Improved Blast Furnace. Use the marked faces for automation and keep both output paths clear.",
+    "kind": "advancement",
+    "target": "immersiveengineering:multiblocks/mb_improvedblastfurnace",
+    "count": 1,
+    "requires": [
+      "ie_steel"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  },
+  {
+    "id": "ie_finish",
+    "chapter": "III · The Industrial Revolution Was a Mistake",
+    "title": "Department Open for Business",
+    "description": "Route a test item to a container and confirm that a powered consumer receives energy from your setup. Acknowledge the checklist after running these two checks.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "ie_wired",
+      "ie_conveyor"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "immersiveengineering"
+  }
+]

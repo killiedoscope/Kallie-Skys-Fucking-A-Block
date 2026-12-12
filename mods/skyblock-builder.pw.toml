@@ -3,11 +3,11 @@ filename = "SkyblockBuilder-21.1.39.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "f636b522566327aff2836a542a973d93a46abee6"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/por2AZc5/versions/3OZ1CXl0/SkyblockBuilder-21.1.39.jar"
+hash-format = "sha512"
+hash = "859010db26c895ab81b8b5f963206412a381e77df79eec8fc9ef7d95fbb5f923a924a64ccc11e748ef925635902c9dd45c44465c5da0cb545426996d7ab3d8df"
 
 [update]
-[update.curseforge]
-file-id = 9908304
-project-id = 446691
+[update.modrinth]
+mod-id = "por2AZc5"
+version = "3OZ1CXl0"

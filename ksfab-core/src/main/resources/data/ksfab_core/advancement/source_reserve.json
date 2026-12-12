@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_nouveau"
+    }
+  ],
+  "display": {
+    "icon": {
+      "id": "ars_nouveau:source_jar"
+    },
+    "title": "Renewable Witchcraft",
+    "description": "Place a Source Jar.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "earned": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "ars_nouveau:source_jar"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

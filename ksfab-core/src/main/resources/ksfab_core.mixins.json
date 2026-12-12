@@ -1,0 +1,34 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.ksfab.core.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DifficultyCommandMixin",
+    "ServerDifficultyMixin",
+    "NaturalSpawnerMixin",
+    "MonsterSpawnMixin",
+    "InitialDifficultyMixin",
+    "VoidDeathMixin",
+    "AviationAdvancementMixin",
+    "PlayerInfoEntries",
+    "VanishPacketsMixin",
+    "VanishTrackingMixin",
+    "VanishInteractionMixin",
+    "VanishJoinMixin",
+    "VanishLeaveMixin",
+    "VanishListMixin",
+    "VanishStatusMixin",
+    "RankChatMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "client.WorldCreationStateMixin",
+    "client.WorldCreationGameTabMixin",
+    "client.CreateWorldDifficultyMixin",
+    "client.OptionsDifficultyMixin",
+    "client.OnlineDifficultyMixin"
+  ]
+}

@@ -1,0 +1,663 @@
+[
+  {
+    "id": "power_intro",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "The Department of Nuclear Affairs",
+    "description": "Begin with one powered machine and a buffer. Reactor trials belong in a separate contained area and require a shutdown plan.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": null
+  },
+  {
+    "id": "power_infuser",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "An Infusion of Capital",
+    "description": "Set up the Metallurgic Infuser. Its item slot and infusion-material buffer are separate and each recipe needs the right infusion type.",
+    "kind": "obtain",
+    "target": "mekanism:metallurgic_infuser",
+    "count": 1,
+    "requires": [
+      "power_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_alloy",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "The Alloy Is Now a Policy",
+    "description": "Make an Infused Alloy using redstone infusion. Empty an incompatible infusion before switching recipes.",
+    "kind": "obtain",
+    "target": "mekanism:alloy_infused",
+    "count": 1,
+    "requires": [
+      "power_infuser"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_circuit",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Please Remain in Control",
+    "description": "Use the infuser to make a Basic Control Circuit. Save some circuits for the first machines and transport.",
+    "kind": "obtain",
+    "target": "mekanism:basic_control_circuit",
+    "count": 1,
+    "requires": [
+      "power_infuser"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_cable",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Capacity for Misjudgement",
+    "description": "Connect your generator and machine with Universal Cable. Keep the first powered network small enough to diagnose under load.",
+    "kind": "obtain",
+    "target": "mekanism:basic_universal_cable",
+    "count": 1,
+    "requires": [
+      "power_alloy"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_cube",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Power Held in Reserve",
+    "description": "Configure the cube's input and output faces and check it can buffer a production cycle.",
+    "kind": "obtain",
+    "target": "mekanism:basic_energy_cube",
+    "count": 1,
+    "requires": [
+      "power_cable"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_transporter",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Move the Inventory Along",
+    "description": "Set up a Logistical Transporter between inventories. Check extraction at the source and valid insertion at the destination.",
+    "kind": "obtain",
+    "target": "mekanism:basic_logistical_transporter",
+    "count": 1,
+    "requires": [
+      "power_circuit"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_pipe",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Fluids Require Documentation",
+    "description": "Use a Mechanical Pipe to carry a known fluid. Configure the extraction connection and check the receiving machine's input.",
+    "kind": "obtain",
+    "target": "mekanism:basic_mechanical_pipe",
+    "count": 1,
+    "requires": [
+      "power_circuit"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_enrich",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Ore Multiplication Through Administrative Error",
+    "description": "Try an Enrichment Chamber with an ore input whose JEI recipe actually gives multiple outputs. Compare that batch with direct smelting.",
+    "kind": "obtain",
+    "target": "mekanism:enrichment_chamber",
+    "count": 1,
+    "requires": [
+      "power_circuit"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_factory",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Parallel Paperwork",
+    "description": "Use a factory to process more than one lane. Enable auto-sort when appropriate and confirm the power feed can sustain every lane.",
+    "kind": "obtain",
+    "target": "mekanism:basic_enriching_factory",
+    "count": 1,
+    "requires": [
+      "power_enrich"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_reinforced",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Stronger Procurement Policy",
+    "description": "Use diamond infusion after clearing the former infusion. Reserve the output for upgraded machines.",
+    "kind": "obtain",
+    "target": "mekanism:alloy_reinforced",
+    "count": 1,
+    "requires": [
+      "power_enrich"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_atomic",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Atomic Accounting",
+    "description": "Use the proper refined obsidian infusion and secure a sample before moving to advanced hardware.",
+    "kind": "obtain",
+    "target": "mekanism:alloy_atomic",
+    "count": 1,
+    "requires": [
+      "power_reinforced"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_separator",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "We Found Two Products in the Water",
+    "description": "Separate water into oxygen and hydrogen. Provide destinations for both outputs or deliberately configure a safe excess policy.",
+    "kind": "obtain",
+    "target": "mekanism:electrolytic_separator",
+    "count": 1,
+    "requires": [
+      "power_pipe"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_purify",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "The Third Opinion",
+    "description": "Use oxygen to process an eligible ore in the Purification Chamber. Connect downstream crushing and enrichment before scaling.",
+    "kind": "obtain",
+    "target": "mekanism:purification_chamber",
+    "count": 1,
+    "requires": [
+      "power_separator",
+      "power_enrich"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_inject",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "An Extra Process Step",
+    "description": "Supply the injection recipe's required chemical and test one ore batch. Balance the chemical feed before continuous operation.",
+    "kind": "obtain",
+    "target": "mekanism:chemical_injection_chamber",
+    "count": 1,
+    "requires": [
+      "power_purify"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_dissolve",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Liquidise the Assets",
+    "description": "Begin an advanced slurry line using an eligible ore input and the chemical shown in JEI. Keep different ore slurries separate.",
+    "kind": "obtain",
+    "target": "mekanism:chemical_dissolution_chamber",
+    "count": 1,
+    "requires": [
+      "power_inject"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_wash",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Clean Financial Statements",
+    "description": "Provide clean water and identify the clean-slurry output. Prevent a downstream blockage before loading more ore.",
+    "kind": "obtain",
+    "target": "mekanism:chemical_washer",
+    "count": 1,
+    "requires": [
+      "power_dissolve"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_crystal",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Crystallised Liability",
+    "description": "Feed clean slurry to the crystallizer and complete the downstream chain. Compare total yield and processing time against the simpler line.",
+    "kind": "obtain",
+    "target": "mekanism:chemical_crystallizer",
+    "count": 1,
+    "requires": [
+      "power_wash"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_miner",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Digital Excavation Request",
+    "description": "Optional. Verify a permitted world actually contains the material before spending on a miner. Test a narrow filter and small radius.",
+    "kind": "obtain",
+    "target": "mekanism:digital_miner",
+    "count": 1,
+    "requires": [
+      "power_atomic"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_geiger",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "The Geiger Counter Has Developed Anxiety",
+    "description": "Check background readings before radioactive work. A high reading calls for leaving and isolating the area.",
+    "kind": "obtain",
+    "target": "mekanism:geiger_counter",
+    "count": 1,
+    "requires": [
+      "power_circuit"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_dosimeter",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Occupational Exposure II",
+    "description": "Use the dosimeter to check personal exposure. Keep protective equipment separate from normal work clothes.",
+    "kind": "obtain",
+    "target": "mekanism:dosimeter",
+    "count": 1,
+    "requires": [
+      "power_geiger"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_waste",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Waste Has Its Own Department",
+    "description": "Prepare a dedicated compatible waste route and spare capacity. Never break a radioactive container or pipe while it contains radioactive chemicals.",
+    "kind": "obtain",
+    "target": "mekanism:radioactive_waste_barrel",
+    "count": 1,
+    "requires": [
+      "power_geiger"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_centrifuge",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "An Inconvenient Isotope",
+    "description": "Use an isolated waste-processing line for plutonium when appropriate. Check for blocked output and manage spent nuclear waste separately.",
+    "kind": "obtain",
+    "target": "mekanism:isotopic_centrifuge",
+    "count": 1,
+    "requires": [
+      "power_waste"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_activator",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Daylight-Dependent Paperwork",
+    "description": "Check that the activator has sky access and only plan production in adequate daylight. Provide buffering for interrupted polonium production.",
+    "kind": "obtain",
+    "target": "mekanism:solar_neutron_activator",
+    "count": 1,
+    "requires": [
+      "power_waste"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_prc",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Pellet Approval Board",
+    "description": "Verify input and output types in JEI for the selected pellet. Route residual radioactive output to dedicated storage before starting.",
+    "kind": "obtain",
+    "target": "mekanism:pressurized_reaction_chamber",
+    "count": 1,
+    "requires": [
+      "power_centrifuge",
+      "power_activator"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_induction",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Batteries Have a Department",
+    "description": "Build an Induction Matrix with cells for capacity and providers for transfer rate. Label input and output ports.",
+    "kind": "obtain",
+    "target": "mekanism:induction_casing",
+    "count": 1,
+    "requires": [
+      "power_cube"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_cell",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Capacity Is a Different Budget",
+    "description": "Install a cell and check the matrix has storage space before powering production through it.",
+    "kind": "obtain",
+    "target": "mekanism:basic_induction_cell",
+    "count": 1,
+    "requires": [
+      "power_induction"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_provider",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "The Rate Limiter Has Arrived",
+    "description": "Install a provider and verify sustained input and output while the network is under load.",
+    "kind": "obtain",
+    "target": "mekanism:basic_induction_provider",
+    "count": 1,
+    "requires": [
+      "power_cell"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanism"
+  },
+  {
+    "id": "power_wind",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "The Breeze Has a Budget",
+    "description": "Set up a Wind Generator with suitable height and a clear work platform. Compare generation at different elevations before relying on it.",
+    "kind": "obtain",
+    "target": "mekanismgenerators:wind_generator",
+    "count": 1,
+    "requires": [
+      "power_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanismgenerators"
+  },
+  {
+    "id": "power_casing",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "A Box of Consequences",
+    "description": "Reserve a separate reactor site. Read the installed GUI and guide for valid casing, ports, assemblies and control-rod layout.",
+    "kind": "obtain",
+    "target": "mekanismgenerators:fission_reactor_casing",
+    "count": 1,
+    "requires": [
+      "power_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanismgenerators"
+  },
+  {
+    "id": "power_port",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Label Every Port",
+    "description": "Assign separate coolant, fuel, heated coolant and waste pathways as required by your design. Check each port mode before adding fuel.",
+    "kind": "obtain",
+    "target": "mekanismgenerators:fission_reactor_port",
+    "count": 1,
+    "requires": [
+      "power_casing"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanismgenerators"
+  },
+  {
+    "id": "power_assembly",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "The Reactor Is Probably Fine",
+    "description": "Verify the formed structure, steam extraction, coolant supply and spare waste capacity before activating the reactor.",
+    "kind": "obtain",
+    "target": "mekanismgenerators:fission_fuel_assembly",
+    "count": 1,
+    "requires": [
+      "power_port"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanismgenerators"
+  },
+  {
+    "id": "power_scram",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "We Have an Off Switch",
+    "description": "Set up a shutdown signal and demonstrate it before sustained operation. Monitor temperature, coolant, waste and damage. Shut down if supply or extraction fails.",
+    "kind": "obtain",
+    "target": "mekanismgenerators:fission_reactor_logic_adapter",
+    "count": 1,
+    "requires": [
+      "power_assembly"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanismgenerators"
+  },
+  {
+    "id": "power_turbine",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Steam Is a Deliverable",
+    "description": "Build the turbine using the guide's layout. Verify its input and output capacity can handle the reactor's planned steam rate.",
+    "kind": "obtain",
+    "target": "mekanismgenerators:turbine_casing",
+    "count": 1,
+    "requires": [
+      "power_port"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanismgenerators"
+  },
+  {
+    "id": "power_valve",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "There Must Be an Outlet",
+    "description": "Connect steam and energy output. A closed-loop water design also needs sufficient condensers and a working return route.",
+    "kind": "obtain",
+    "target": "mekanismgenerators:turbine_valve",
+    "count": 1,
+    "requires": [
+      "power_turbine"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanismgenerators"
+  },
+  {
+    "id": "power_fission_test",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Your Island Is Now a Restricted Area",
+    "description": "Player checklist. At the lowest burn rate, verify stable cooling, power and waste transfer. Demonstrate an orderly shutdown under supervision.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "power_scram",
+      "power_valve"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanismgenerators"
+  },
+  {
+    "id": "power_fusion",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "The Sun Has Been Privatised",
+    "description": "Optional advanced branch. Check both fuel feeds, the ignition equipment and output handling before attempting to start a fusion reactor.",
+    "kind": "obtain",
+    "target": "mekanismgenerators:fusion_reactor_controller",
+    "count": 1,
+    "requires": [
+      "power_fission_test"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanismgenerators"
+  },
+  {
+    "id": "power_focus",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Focus on the Deliverable",
+    "description": "Check the in-game ignition procedure and laser energy requirement. Keep the beam path away from work areas.",
+    "kind": "obtain",
+    "target": "mekanismgenerators:laser_focus_matrix",
+    "count": 1,
+    "requires": [
+      "power_fusion"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanismgenerators"
+  },
+  {
+    "id": "power_hohlraum",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "The Ignition Package",
+    "description": "Prepare the correct filled ignition item and confirm fuel supply and output handling first.",
+    "kind": "obtain",
+    "target": "mekanismgenerators:hohlraum",
+    "count": 1,
+    "requires": [
+      "power_focus"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanismgenerators"
+  },
+  {
+    "id": "power_fusion_test",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Unlimited Power, Limited Judgement",
+    "description": "Player checklist. Verify regulated fuel consumption and sustained power output, then bring the system to a controlled stop.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "power_hohlraum"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "mekanismgenerators"
+  },
+  {
+    "id": "power_plug",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Power Has Gone Remote",
+    "description": "Optional wireless branch. Attach a Flux Plug to your source, assign it to a private network, and check it detects available energy.",
+    "kind": "obtain",
+    "target": "fluxnetworks:flux_plug",
+    "count": 1,
+    "requires": [
+      "power_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "fluxnetworks"
+  },
+  {
+    "id": "power_point",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Distribution Without a Cable Budget",
+    "description": "Attach a Flux Point to the load on the same network. Compare its transfer limit with available generation.",
+    "kind": "obtain",
+    "target": "fluxnetworks:flux_point",
+    "count": 1,
+    "requires": [
+      "power_plug"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "fluxnetworks"
+  },
+  {
+    "id": "power_storage",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Reserve Power Is a Line Item",
+    "description": "Add storage and check charging priority and available capacity. Disconnect the source briefly and confirm the buffer services the load.",
+    "kind": "obtain",
+    "target": "fluxnetworks:basic_flux_storage",
+    "count": 1,
+    "requires": [
+      "power_point"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "fluxnetworks"
+  },
+  {
+    "id": "power_flux_test",
+    "chapter": "IX · The Department of Nuclear Affairs",
+    "title": "Wireless Acceptance Test",
+    "description": "Player checklist. Sustain a test load through the point and confirm storage covers a brief source interruption.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "power_storage"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "fluxnetworks"
+  }
+]

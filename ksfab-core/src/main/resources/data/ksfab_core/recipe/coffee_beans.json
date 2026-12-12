@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "exdeorum"
+    }
+  ],
+  "type": "exdeorum:sieve",
+  "ingredient": {
+    "item": "minecraft:dirt"
+  },
+  "mesh": {
+    "item": "exdeorum:string_mesh"
+  },
+  "result": {
+    "id": "ksfab_core:coffee_beans",
+    "count": 1
+  },
+  "result_amount": {
+    "type": "minecraft:binomial",
+    "n": 1,
+    "p": 0.15
+  }
+}

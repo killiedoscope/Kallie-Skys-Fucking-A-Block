@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "ksfab_core:roasted_coffee_beans"
+    }
+  ],
+  "result": {
+    "id": "ksfab_core:ground_coffee",
+    "count": 1
+  }
+}

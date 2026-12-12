@@ -1,0 +1,484 @@
+[
+  {
+    "id": "magic_intro",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "An Unregulated Magical Enterprise",
+    "description": "Choose Ars Nouveau for repeatable spells or Occultism for spirit labour. Keep each experiment contained and check the guide before consuming rare ingredients.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": null
+  },
+  {
+    "id": "magic_spellbook",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "The Laws of Physics Have Been Appealed",
+    "description": "Make a Novice Spell Book. Test a simple spell against a safe target and check mana cost before adding more effects.",
+    "kind": "obtain",
+    "target": "ars_nouveau:novice_spell_book",
+    "count": 1,
+    "requires": [
+      "magic_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_scribe",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "The Department of Fine Print",
+    "description": "Use a Scribe's Table to create glyphs and configure spell parchment. Check the tier of any glyph before spending ingredients.",
+    "kind": "obtain",
+    "target": "ars_nouveau:scribes_table",
+    "count": 1,
+    "requires": [
+      "magic_spellbook"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_break",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "An Approved Procedural Break",
+    "description": "Learn Break and use it on one expendable block. Select the spell carefully around storage and island edges.",
+    "kind": "obtain",
+    "target": "ars_nouveau:glyph_break",
+    "count": 1,
+    "requires": [
+      "magic_scribe"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_harvest",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Agricultural Litigation",
+    "description": "Learn Harvest and test it on a grown crop. Keep a spare seed supply while designing a repeatable farm.",
+    "kind": "obtain",
+    "target": "ars_nouveau:glyph_harvest",
+    "count": 1,
+    "requires": [
+      "magic_scribe"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_imbue",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Extremely Scientific Crystals",
+    "description": "An Imbuement Chamber turns basic ingredients into Source Gems. Check whether the selected recipe needs additional pedestals or Source.",
+    "kind": "obtain",
+    "target": "ars_nouveau:imbuement_chamber",
+    "count": 1,
+    "requires": [
+      "magic_spellbook"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_gem",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "The Working Capital Is Purple",
+    "description": "Keep Source Gems for apparatus recipes and Source distribution rather than spending the full first batch on armour.",
+    "kind": "obtain",
+    "target": "ars_nouveau:source_gem",
+    "count": 1,
+    "requires": [
+      "magic_imbue"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_jar",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Renewable Witchcraft",
+    "description": "Put a Source Jar near a suitable generator. Leave space to inspect its level before connecting automated consumers.",
+    "kind": "obtain",
+    "target": "ars_nouveau:source_jar",
+    "count": 1,
+    "requires": [
+      "magic_gem"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_sourcelink",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Growth Forecast",
+    "description": "Place an Agronomic Sourcelink near your crops and a nearby jar. Check Source rises when crops grow.",
+    "kind": "obtain",
+    "target": "ars_nouveau:agronomic_sourcelink",
+    "count": 1,
+    "requires": [
+      "magic_jar"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_relay",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "An Invisible Pipeline",
+    "description": "Bind Source Relays to the appropriate input and output using the Dominion Wand. Verify the transfer before switching a turret on.",
+    "kind": "obtain",
+    "target": "ars_nouveau:relay",
+    "count": 1,
+    "requires": [
+      "magic_sourcelink"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_core",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "The Core of Our Concerns",
+    "description": "Place an Arcane Core under an Enchanting Apparatus. Arrange the ingredient pedestals within reach.",
+    "kind": "obtain",
+    "target": "ars_nouveau:arcane_core",
+    "count": 1,
+    "requires": [
+      "magic_gem"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_apparatus",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Human Resources, Technically",
+    "description": "Load the pedestals before placing the catalyst on the apparatus. Keep Source available when the recipe calls for it.",
+    "kind": "obtain",
+    "target": "ars_nouveau:enchanting_apparatus",
+    "count": 1,
+    "requires": [
+      "magic_core"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_parchment",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Authorised Spell in Writing",
+    "description": "Store a harmless test spell on parchment using the Scribe's Table. Review its target and effects before automating.",
+    "kind": "obtain",
+    "target": "ars_nouveau:spell_parchment",
+    "count": 1,
+    "requires": [
+      "magic_scribe"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_turret",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Magic Outside Office Hours",
+    "description": "Set up a basic turret with the parchment and a Source Jar. Use a controlled trigger to check its aim.",
+    "kind": "obtain",
+    "target": "ars_nouveau:basic_spell_turret",
+    "count": 1,
+    "requires": [
+      "magic_parchment",
+      "magic_jar"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_timer",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Periodic Irregularity",
+    "description": "Use a timer turret for a repeatable task. Provide space for overflow and confirm it stays inactive when Source runs out.",
+    "kind": "obtain",
+    "target": "ars_nouveau:timer_spell_turret",
+    "count": 1,
+    "requires": [
+      "magic_turret"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_charm",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Courier of Questionable Credentials",
+    "description": "Set up an optional Starbuncle courier. Give it a source and a receiving inventory and verify its route is clear.",
+    "kind": "obtain",
+    "target": "ars_nouveau:starbuncle_charm",
+    "count": 1,
+    "requires": [
+      "magic_apparatus"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_wixie",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Management Has Hired a Wixie",
+    "description": "Try a Wixie in a contained workspace. Supply its recipe ingredients and keep Source available.",
+    "kind": "obtain",
+    "target": "ars_nouveau:wixie_charm",
+    "count": 1,
+    "requires": [
+      "magic_apparatus"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_apprentice",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Your Permit Has Been Upgraded",
+    "description": "Upgrade to an Apprentice Spell Book after checking the pack's routes to its components. Try a Tier 2 glyph in a safe test area.",
+    "kind": "obtain",
+    "target": "ars_nouveau:apprentice_spell_book",
+    "count": 1,
+    "requires": [
+      "magic_spellbook"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_archmage",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Senior Liability Officer",
+    "description": "Optional advanced spellbook branch. Check the recipe in JEI and source Wilden components through the pack's intended encounters.",
+    "kind": "obtain",
+    "target": "ars_nouveau:archmage_spell_book",
+    "count": 1,
+    "requires": [
+      "magic_apprentice"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_ars_finish",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Quarterly Magical Output",
+    "description": "Player checklist. Run a safe turret-based crop or utility task twice and prove your own Source supply can refill its buffer.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "magic_sourcelink",
+      "magic_turret"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "ars_nouveau"
+  },
+  {
+    "id": "magic_dictionary",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Outsourcing to Another Dimension",
+    "description": "Open the Dictionary of Spirits and follow its first steps. Treat it as the authority for circle layouts and ritual ingredients.",
+    "kind": "obtain",
+    "target": "occultism:dictionary_of_spirits",
+    "count": 1,
+    "requires": [
+      "magic_intro"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "occultism"
+  },
+  {
+    "id": "magic_chalk",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Draw Up the Contract",
+    "description": "Make white chalk and preview the intended pentacle using the book. Leave enough clear floor for the exact layout.",
+    "kind": "obtain",
+    "target": "occultism:chalk_white",
+    "count": 1,
+    "requires": [
+      "magic_dictionary"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "occultism"
+  },
+  {
+    "id": "magic_pentacle",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "The Contract Has a Floor Plan",
+    "description": "Player checklist. Verify the pentacle is recognised and add the sacrificial bowls from its diagram.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "magic_chalk"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "occultism"
+  },
+  {
+    "id": "magic_binding",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Hired on a Technicality",
+    "description": "Prepare the named Foliot binding book. Check the exact ritual before putting the binding book and offerings into place.",
+    "kind": "obtain",
+    "target": "occultism:book_of_binding_bound_foliot",
+    "count": 1,
+    "requires": [
+      "magic_chalk"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "occultism"
+  },
+  {
+    "id": "magic_foliot",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "A Third Party Processes the Ore",
+    "description": "Player checklist. Summon a crusher spirit using the Dictionary of Spirits and process one spare ore sample in its safe work area.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "magic_binding",
+      "magic_pentacle"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "occultism"
+  },
+  {
+    "id": "magic_djinni",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Upgrade the Contract",
+    "description": "Prepare a Djinni binding book for a higher-tier ritual. Keep its pentacle and offerings separate from the Foliot setup.",
+    "kind": "obtain",
+    "target": "occultism:book_of_binding_bound_djinni",
+    "count": 1,
+    "requires": [
+      "magic_binding"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "occultism"
+  },
+  {
+    "id": "magic_matrix",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Your Soul Is Not Covered Under Warranty",
+    "description": "Use the guide's ritual for a Dimensional Matrix. Verify all offerings before starting and secure a permanent spot for the storage system.",
+    "kind": "obtain",
+    "target": "occultism:dimensional_matrix",
+    "count": 1,
+    "requires": [
+      "magic_djinni"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "occultism"
+  },
+  {
+    "id": "magic_storage",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Unaccountable Inventory",
+    "description": "Set up an Occultism storage controller and try a single recovery test before moving any valuables.",
+    "kind": "obtain",
+    "target": "occultism:storage_controller",
+    "count": 1,
+    "requires": [
+      "magic_matrix"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "occultism"
+  },
+  {
+    "id": "magic_wormhole",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Remote Access Has Legal Fees",
+    "description": "Link a Stable Wormhole to the correct storage target and verify you can retrieve the same test item from both points.",
+    "kind": "obtain",
+    "target": "occultism:stable_wormhole",
+    "count": 1,
+    "requires": [
+      "magic_storage"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "occultism"
+  },
+  {
+    "id": "magic_mineshaft",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Resource Procurement Without Excavation",
+    "description": "Optional mining branch. Build the Dimensional Mineshaft and consult the guide to choose a spirit with a relevant drop table.",
+    "kind": "obtain",
+    "target": "occultism:dimensional_mineshaft",
+    "count": 1,
+    "requires": [
+      "magic_djinni"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "occultism"
+  },
+  {
+    "id": "magic_miner",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "Mining in Another Department",
+    "description": "Install a compatible miner and provide room to buffer its outputs. Verify your desired resource is in that spirit's drop table.",
+    "kind": "obtain",
+    "target": "occultism:miner_foliot_unspecialized",
+    "count": 1,
+    "requires": [
+      "magic_mineshaft"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "occultism"
+  },
+  {
+    "id": "magic_occult_finish",
+    "chapter": "VII · An Unregulated Magical Enterprise",
+    "title": "The Demon Has Better Working Conditions",
+    "description": "Player checklist. Run two spirit-processing batches and route their outputs to accessible storage. Check the first batch arrives before loading the second.",
+    "kind": "acknowledge",
+    "target": "",
+    "count": 1,
+    "requires": [
+      "magic_foliot",
+      "magic_storage"
+    ],
+    "reward": null,
+    "rewardCount": 0,
+    "mod": "occultism"
+  }
+]
